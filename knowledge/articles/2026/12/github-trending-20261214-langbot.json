@@ -1,0 +1,58 @@
+{
+  "id": "github-trending-20261214-langbot",
+  "title": "langbot-app/LangBot",
+  "source": "github_trending",
+  "source_url": "https://github.com/langbot-app/LangBot",
+  "summary": "LangBot 是用 Python 实现的聊天平台 Agent 框架，把 AI Agent 直接接入 Discord、Slack、LINE、Telegram、企业微信/公众号、飞书、钉钉、QQ、WhatsApp、Matrix 等十余个渠道，并内置 Workflow、Agent、Knowledge（知识库）与插件体系。它支持对接 ChatGPT/Claude/Gemini/DeepSeek/GLM/Ollama/SiliconFlow/Kimi 等模型，也能与 Dify、n8n、Langflow、Coze 等编排平台联动。对需要在国内主流聊天渠道落地 LLM 机器人、做多渠道适配与 RAG 的团队，这是一个相对成熟的选择（当前约 2.5 万星，本周新增 4981 星）。",
+  "key_points": [
+    "一个项目覆盖十余个聊天渠道：Discord / Slack / LINE / Telegram / 企业微信与公众号 / 飞书 / 钉钉 / QQ / WhatsApp / Matrix",
+    "内置 Workflow、Agent、Knowledge（知识库/RAG）与插件体系，不只是一层渠道适配器",
+    "模型侧对接 ChatGPT、Claude、Gemini、GLM、DeepSeek、Kimi、Ollama、SiliconFlow 等多种供应商",
+    "可与 Dify、n8n、Langflow、Coze 等现有 AI 编排平台组合使用，复用已有工作流",
+    "Python 实现、社区规模较大，适合作为多渠道 bot 的落地底座，但需按自身合规要求评估数据与渠道接入方式"
+  ],
+  "tags": [
+    "agent",
+    "chatbot",
+    "rag",
+    "multi-platform",
+    "workflow"
+  ],
+  "score": 0.6,
+  "status": "analyzed",
+  "language": "en",
+  "collected_at": "2026-12-14T00:00:00Z",
+  "analyzed_at": "2026-12-14T14:55:16Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 24671,
+    "stars_this_week": 4981,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "coze",
+      "deepseek",
+      "dify",
+      "dingtalk",
+      "discord",
+      "feishu",
+      "kook",
+      "langbot",
+      "lark",
+      "line",
+      "llm",
+      "n8n",
+      "ollama",
+      "openai",
+      "plugins",
+      "qq",
+      "rag",
+      "telegram",
+      "wechat"
+    ],
+    "why_trending": "把 AI Agent 接入微信、飞书、钉钉、Telegram 等十余个聊天平台，内置工作流、知识库与插件体系。",
+    "score_1_to_10": 6,
+    "score_reason": "在“把 LLM/Agent 接进真实聊天渠道”这一实际场景上覆盖面极广，且把渠道适配、知识库、插件、第三方编排整合在一起，工程成熟度和社区规模都不错，可直接用于落地。但技术路线偏集成而非创新，涉及企业微信等中国渠道的合规与接口限制需要自行核验，属“值得了解”档。"
+  }
+}

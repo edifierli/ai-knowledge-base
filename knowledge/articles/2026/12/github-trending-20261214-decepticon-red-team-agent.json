@@ -1,0 +1,50 @@
+{
+  "id": "github-trending-20261214-decepticon-red-team-agent",
+  "title": "BitterSecurity/Decepticon",
+  "source": "github_trending",
+  "source_url": "https://github.com/BitterSecurity/Decepticon",
+  "summary": "Decepticon 是面向红队的自主渗透测试 Agent，用 LangGraph / Deep Agents 编排 16 个按 kill chain 阶段划分的专家 Agent（编排、侦察、利用、后渗透、漏洞研究，以及 AD、云、智能合约、逆向等域专家）。它强调执行真实攻击链而非扫描：每条命令跑在持久 tmux 会话中以处理 msfconsole 这类交互式工具，执行环境是隔离网络内的 Kali 容器，与管理平面分成两张 Docker 网络。项目自称在 XBOW validation-benchmarks 上通过 102/104（98.08%），并暴露 MCP server 供 Claude Code / Codex 调用；Apache-2.0，README 声明必须取得书面授权后方可使用，同时标注正在向 Rust 迁移。",
+  "key_points": [
+    "16 个按 kill chain 阶段划分的专家 Agent，每个目标使用全新上下文窗口以避免噪声累积",
+    "所有命令运行在持久 tmux 会话中并做提示符检测，原生支持 msfconsole、sliver-client、evil-winrm 等交互式工具",
+    "双网络硬化隔离：管理平面（LiteLLM、PostgreSQL、LangGraph、Skillogy）与 Kali sandbox / C2 / 靶机分离，Neo4j 双宿主保存攻击链知识图谱",
+    "自带 benchmark 表：XBOW validation-benchmarks Easy 45/45、Medium 50/51、Hard 7/8，合计 102/104",
+    "可作为 SDK（pip install decepticon）或 MCP server 集成进编码 Agent；按 tier 做 provider 回退（含订阅 OAuth 账号）"
+  ],
+  "tags": [
+    "agent",
+    "security",
+    "pentest",
+    "langgraph",
+    "mcp"
+  ],
+  "score": 0.7,
+  "status": "analyzed",
+  "language": "en",
+  "collected_at": "2026-12-14T00:00:00Z",
+  "analyzed_at": "2026-12-14T14:55:16Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 13218,
+    "stars_this_week": 3924,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "ai",
+      "ai-penetration-testing",
+      "autonomous-exploit-testing",
+      "cybersecurity",
+      "generative-ai",
+      "hacking",
+      "langchain",
+      "langgraph",
+      "llm",
+      "pentest",
+      "pentesting"
+    ],
+    "why_trending": "面向红队的自主渗透测试 Agent，基于 LangChain / LangGraph 构建，代表安全领域的 Agent 化趋势。",
+    "score_1_to_10": 7,
+    "score_reason": "把 Agent 编排用于红队是明确的垂直落地方向，该项目的工程细节（持久会话、网络隔离、按阶段分配上下文、模型 tier 回退、知识图谱）比其他“nmap + 报告”的演示扎实得多，且有可查的 benchmark 结果。扣分：benchmark 为自报、无第三方复现，且项目在向 Rust 迁移，成熟度与合规风险都需要团队自行评估。"
+  }
+}

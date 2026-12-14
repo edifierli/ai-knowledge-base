@@ -1,0 +1,42 @@
+{
+  "id": "github-trending-20261214-hindsight-agent-memory",
+  "title": "hindsightai/hindsight",
+  "source": "github_trending",
+  "source_url": "https://github.com/hindsightai/hindsight",
+  "summary": "Hindsight 是一个主打“会学习”的 Agent 记忆系统（MIT），把记忆分成 world facts、experiences、observations 与 mental models，并以 retain / recall / reflect 三个操作读写。recall 会并行执行语义、BM25 关键词、图关系与时间四种检索，再用 RRF 与 cross-encoder 重排；README 声称其在 LongMemEval 上达到 SOTA，且结果被 Virginia Tech 与 Washington Post 的研究者独立复现。它提供 60+ 集成（Claude Code、LangGraph、n8n、Dify 等）、两行代码的 LiteLLM 包装以及内置 MCP server，可直接给现有 Agent 加上长期记忆。",
+  "key_points": [
+    "记忆被建模为 world facts / experiences / observations / mental models，而非扁平向量库，支持观察在证据累积下被“修正”而非覆盖",
+    "recall 并行跑语义、BM25、图（实体/时间/因果）与时间过滤四种检索，经 RRF 融合与 cross-encoder 重排后按 token 预算裁剪",
+    "记忆按 bank 严格隔离，bank 带 disposition 特质并支持模板；另有 Memory Defense 在 retain 阶段扫描密钥与 PII",
+    "自带小模型 hs-decide-1-flash（0.8B）、hs-rerank-1、hs-embed-1，把检索内部的判断交给小模型以减少 LLM 调用",
+    "接入成本低：wrap_openai/wrap_anthropic 两行包装、每 bank 一个内置 MCP endpoint、60+ 现成集成与 coding agents 一键安装"
+  ],
+  "tags": [
+    "agent-memory",
+    "agent",
+    "retrieval",
+    "rag",
+    "mcp"
+  ],
+  "score": 0.9,
+  "status": "analyzed",
+  "language": "en",
+  "collected_at": "2026-12-14T00:00:00Z",
+  "analyzed_at": "2026-12-14T14:55:16Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 73011,
+    "stars_this_week": 7709,
+    "language": "Python",
+    "topics": [
+      "agentic-ai",
+      "agents",
+      "ai-memory",
+      "memory"
+    ],
+    "why_trending": "主打“会学习”的 Agent 记忆层，直击 Agent 长期记忆与经验复用的核心痛点。",
+    "score_1_to_10": 9,
+    "score_reason": "长期记忆是当前 Agent 落地的核心瓶颈之一。该项目把记忆当作一等公民给出完整方法论（多种记忆类型 + 三操作 + 观察/心智模型），有学术论文与第三方复现的 benchmark 证据，同时具备 60+ 集成、MCP、Docker/Helm/嵌入式部署等工程完备度，直接改变团队“Agent 记忆层怎么选”的判断，属可广泛采用的基础设施级别项目。"
+  }
+}

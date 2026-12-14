@@ -1,0 +1,58 @@
+{
+  "id": "github-trending-20261214-context-mode",
+  "title": "mksglu/context-mode",
+  "source": "github_trending",
+  "source_url": "https://github.com/mksglu/context-mode",
+  "summary": "Context Mode 是一个本地插件，通过 PreToolUse / PostToolUse hook 把 Read、WebFetch、Bash 等工具的大段输出挡在编码 Agent 的上下文窗口之外，完整内容落进本机 SQLite（FTS5）索引，Agent 只拿到它要的那一小段。它还提供“Code Mode”：Agent 发一段短脚本在沙箱里处理数据，只有脚本打印的结果进入上下文。仓库自带 bench 声称，在 36 条原始输出 ≥10KB 的场景中中位节省 99.4% 的字节数；插件兼容 Claude Code、Codex、Gemini CLI、OpenCode、Copilot CLI 等 11 种 Agent，提供 9 个 ctx_* MCP 工具（execute/index/search/resume/stats 等）。插件免费、零遥测、数据全部留在本机，但采用 source-available 的 ELv2 许可而非 OSI 开源。",
+  "key_points": [
+    "hook 拦截大 Read / curl / WebFetch，返回精确的 ctx_execute 或 ctx_index 调用提示，把输出留在本地而不是上下文",
+    "Code Mode：Agent 写脚本在沙箱里算，只回传 stdout，官方 try-it 示例中 1MB JSON 只回传 254 B",
+    "输出按 4KB 分块写入两个 SQLite FTS5 表（Porter 词干 + trigram），BM25 加 RRF 融合检索，实测 ctx_search 中位 1.62ms",
+    "压缩点（compaction）后用最多 2KB 的状态块 + ctx_resume/ctx_search 恢复会话，40 次工具输出的会话从 442,893 B 压到 2,019 B",
+    "兼容 11 种编码 Agent，含 ctx_stats 用量自证与 ctx_doctor 自检；但许可为 ELv2，托管版 Gateway 是另收费的商业服务"
+  ],
+  "tags": [
+    "context-engineering",
+    "coding-agent",
+    "mcp",
+    "claude-code",
+    "sqlite-fts5"
+  ],
+  "score": 0.8,
+  "status": "analyzed",
+  "language": "en",
+  "collected_at": "2026-12-14T00:00:00Z",
+  "analyzed_at": "2026-12-14T14:55:16Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 39993,
+    "stars_this_week": 3596,
+    "language": "JavaScript",
+    "topics": [
+      "antigravity",
+      "claude",
+      "claude-code",
+      "claude-code-hooks",
+      "claude-code-plugins",
+      "claude-code-skill",
+      "codex",
+      "codex-cli",
+      "context-mode",
+      "copilot",
+      "cursor-plugin",
+      "kiro",
+      "mcp",
+      "mcp-server",
+      "mcp-tools",
+      "openclaw",
+      "opencode",
+      "pi-agent",
+      "skills",
+      "zed-extension"
+    ],
+    "why_trending": "本地插件把工具输出移出编码 Agent 的上下文窗口并用 SQLite FTS5 检索，宣称最高减少约 99% 上下文字节数，兼容多种编码 Agent。",
+    "score_1_to_10": 8,
+    "score_reason": "上下文膨胀是所有编码 Agent 的共性痛点，该项目给出可复现、带完整 bench 数据（方法、fixture、sha256 均可复跑）的工程方案，且已跨 11 种 Agent 落地。扣分项：99.4% 这类数字是特定场景中位数，跨 Agent 的 best practice 仍需团队自行验证，且 ELv2 许可与商业 Gateway 的边界需要评估。"
+  }
+}

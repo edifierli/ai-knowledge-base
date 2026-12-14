@@ -1,0 +1,37 @@
+{
+  "id": "github-trending-20261214-strata-local-inference",
+  "title": "Niko1221/Strata",
+  "source": "github_trending",
+  "source_url": "https://github.com/Niko1221/Strata",
+  "summary": "Strata 是免费开源的本地推理引擎与桌面客户端，主打“一键安装”：Windows、Linux、macOS 各有独立安装包，首次启动会按你的显卡自动下载对应引擎，提供桌面聊天/代码预览窗口与终端 `strata launch` 两种用法。README 列出对 NVIDIA RTX 20–50 系、AMD RX 6000/7000/9000 系、Intel Arc（Linux）、Apple Silicon、AMD Strix Halo、NVIDIA DGX Spark 的支持，并推荐 Qwen4-35B-A3B、Qwen3.8-Flash-Next、Tencent Hy4-Flash 等模型。`strata connect` 可把本地模型通过 OpenAI/Anthropic 兼容 API 接到 Claude Code、Codex CLI、OpenCode、oh-my-pi、Pi、Hermes Agent 等工具；MIT 许可。",
+  "key_points": [
+    "面向 Windows / Linux / macOS 的独立安装包，首次启动按显卡自动下载引擎，无需账号",
+    "硬件覆盖面广：NVIDIA RTX 20–50、AMD RX 6000（实验）/7000/9000、Intel Arc、Apple Silicon、Strix Halo、DGX Spark",
+    "同时提供桌面 app 与终端 app（strata launch 可看模型活动、速度、内存占用与请求记录）",
+    "strata connect 一键把本地模型接到 Claude Code、Codex CLI、OpenCode、Pi、Hermes Agent 等，并暴露 OpenAI / Anthropic 兼容 API",
+    "MIT 许可，附 Docker 与源码构建路径，支持多语言 README"
+  ],
+  "tags": [
+    "local-llm",
+    "inference",
+    "desktop-app",
+    "coding-agent",
+    "openai-compatible"
+  ],
+  "score": 0.6,
+  "status": "analyzed",
+  "language": "en",
+  "collected_at": "2026-12-14T00:00:00Z",
+  "analyzed_at": "2026-12-14T14:55:16Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 63220,
+    "stars_this_week": 9653,
+    "language": "C++",
+    "topics": [],
+    "why_trending": "面向 Windows / Linux / Mac 的一键安装本地推理引擎，覆盖 Intel、AMD、NVIDIA 与 Apple 全平台硬件。",
+    "score_1_to_10": 6,
+    "score_reason": "降低了“在自己机器上跑大模型”的门槛，硬件矩阵与安装体验是其主要价值，对需要私有化/离线跑模型的个人与小团队实用。但同类项目（如 magnitude）本周同时上榜且在 MoE 分层流式、kernel 调优等推理技术上更前沿，Strata 的核心贡献偏集成与易用性，故给 6。"
+  }
+}

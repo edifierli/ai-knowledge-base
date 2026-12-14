@@ -1,0 +1,37 @@
+{
+  "id": "github-trending-20261214-magnitude-inference-engine",
+  "title": "magnitudedev/magnitude",
+  "source": "github_trending",
+  "source_url": "https://github.com/magnitudedev/magnitude",
+  "summary": "Magnitude 是 Apache-2.0 的开源推理引擎，把模型按层级分摊到 GPU 显存、系统内存与 NVMe SSD：共享层和常用专家驻留显存，较热的放内存，其余放盘，并在每个 token 预测、预取即将用到的专家。它会在下载模型时针对你的实际芯片编译调优 kernel，并为模型搭配最优的 speculative decoding drafter，目标是让普通 Mac / PC 跑起稀疏 MoE 大模型。项目提供桌面应用、CLI 与 Docker，并可一键把 Pi、OpenCode、Hermes、Codex、Claude Code、Cline 等编码 Agent 指向本地模型，README 强调模型与提示词不出本机。",
+  "key_points": [
+    "针对稀疏 MoE 做三层分页：VRAM → 系统 RAM → NVMe SSD，按 token 预测并预取专家，使模型体积可超过可用内存",
+    "按实际芯片自动做 kernel 编译与调优，并为每个模型匹配最佳 speculative decoding drafter",
+    "面向并发 Agent 设计：可伸缩的 KV 内存与共享 prefix cache",
+    "支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU，macOS / Linux / Windows 均有安装包与 headless CLI",
+    "一键接入 Pi、OpenCode、Hermes、OpenClaw、Codex、Claude Code、Cline，其他工具走 OpenAI 兼容 API；Apache-2.0 且完全离线可用"
+  ],
+  "tags": [
+    "local-llm",
+    "inference",
+    "moe",
+    "quantization",
+    "coding-agent"
+  ],
+  "score": 0.8,
+  "status": "analyzed",
+  "language": "en",
+  "collected_at": "2026-12-14T00:00:00Z",
+  "analyzed_at": "2026-12-14T14:55:16Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 19410,
+    "stars_this_week": 8800,
+    "language": "Rust",
+    "topics": [],
+    "why_trending": "把模型分摊到 GPU、内存与 SSD 的开源推理引擎，让普通 Mac / PC 也能运行大模型，契合本地推理热潮。",
+    "score_1_to_10": 8,
+    "score_reason": "本地推理是本周的热点方向，而该项目在“用整机内存 + SSD 跑超稀疏 MoE”这一具体工程问题上给出了完整方案（分层存储、预取、按芯片调优 kernel、speculative decoding），并直接对接编码 Agent，可操作性强。benchmark 由项目自报，尚未看到第三方横向复现，因此未给到 9 档。"
+  }
+}

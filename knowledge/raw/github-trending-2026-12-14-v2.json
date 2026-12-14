@@ -1,0 +1,306 @@
+{
+  "source": "github_trending",
+  "skill": "github-trending",
+  "collected_at": "2026-12-14T15:20:00Z",
+  "items": [
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "summary": "all-uncensored-ai 用一条命令检测设备、挑选排名靠前的模型并在 Ollama 中安装与调优，在电脑或手机上运行无审查（abliterated）本地模型，强调免费、离线与隐私。本周星数最高，反映本地私有化推理的热度。",
+      "stars": 6567,
+      "language": "Python",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ]
+    },
+    {
+      "name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "summary": "sleepytoken 用 Rust 实现，在你睡觉时消耗剩余的 AI token 额度，把笔记里的想法自动变成项目，支持 Claude Code、Codex、Gemini CLI 等编码 Agent。属于“用闲置额度跑夜间自动化编码”的新玩法。",
+      "stars": 1451,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini-cli",
+        "grok",
+        "llm",
+        "overnight",
+        "productivity",
+        "rust",
+        "tokens"
+      ]
+    },
+    {
+      "name": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "summary": "banana3-25d-parallax 是一个 Antigravity Agent Skill，基于 Nano Banana 3 的原生 RGBA 图层分解，把单张平面图片转换成 60fps 的 2.5D 视差视频并自动补全遮挡区域。展示了 Agent Skill 在 AI 图像/视频生成中的实际落地方式。",
+      "stars": 1133,
+      "language": "Python",
+      "topics": [
+        "2-5d",
+        "agent-skills",
+        "ai-video",
+        "antigravity",
+        "ffmpeg",
+        "image-to-video",
+        "nano-banana",
+        "nano-banana-3",
+        "opencv",
+        "parallax",
+        "rgba"
+      ]
+    },
+    {
+      "name": "mikutyan4/P-Accept",
+      "url": "https://github.com/mikutyan4/P-Accept",
+      "summary": "P-Accept 为 ICLR、NeurIPS、ICML 等顶会估算论文录用概率与投稿定位，提供本地 Web GUI 以及 Codex/Claude/Gemini 的 Agent Skill。对希望量化评估论文命中率的科研人员有参考价值。",
+      "stars": 1050,
+      "language": "Python",
+      "topics": [
+        "academic-writing",
+        "agent-skill",
+        "calibration",
+        "iclr",
+        "llm-evaluation",
+        "neurips",
+        "peer-review",
+        "research-tools"
+      ]
+    },
+    {
+      "name": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "summary": "GeminiDock 把 macOS 上本机的 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，可供 Antigravity、Codex、Claude Code、Cursor 直接调用。是复用本地订阅型 AI 客户端作为子代理的一种实用做法。",
+      "stars": 758,
+      "language": "Python",
+      "topics": [
+        "ai-coding",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini",
+        "geminidock",
+        "macos",
+        "mcp",
+        "subagent",
+        "swift"
+      ]
+    },
+    {
+      "name": "anomalyco/baku",
+      "url": "https://github.com/anomalyco/baku",
+      "summary": "baku 是 Agent 优先的无头 Blender：常驻守护进程、CLI 与 MCP，并用 JavaScript 而非 Python 提供 bpy API。让编码 Agent 能以程序化方式驱动 3D 建模与渲染流程。",
+      "stars": 559,
+      "language": "Rust",
+      "topics": []
+    },
+    {
+      "name": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "summary": "nb3-pixel-character-craft 是开源的 Nano Banana 3 Agent Skill，用于生成真正的像素风 2D 游戏角色精灵图，附带 CC0 双骨骼 IK 人体模具、无损网格提取与自动镜像拼图工具。体现 Agent Skill 正在渗透游戏美术生产环节。",
+      "stars": 557,
+      "language": "Python",
+      "topics": [
+        "agent-skill",
+        "cc0",
+        "gamedev",
+        "godot",
+        "indie-game",
+        "isometric",
+        "nano-banana-3",
+        "pixel-art",
+        "sprite-sheet",
+        "top-down"
+      ]
+    },
+    {
+      "name": "Exploit-Garbage/Plumb",
+      "url": "https://github.com/Exploit-Garbage/Plumb",
+      "summary": "Plumb 是面向闭源自托管软件的自主多 Agent 0-day 漏洞研究系统，支持真实部署、实时 RCE 验证并保留完整推理轨迹。是 LLM Agent 在安全研究/红队方向的高关注度尝试。",
+      "stars": 536,
+      "language": "Python",
+      "topics": [
+        "0day",
+        "ai-security",
+        "appsec",
+        "autonomous-agents",
+        "codex",
+        "cybersecurity",
+        "exploit-development",
+        "llm-agents",
+        "multi-agent",
+        "offensive-security",
+        "rce",
+        "reverse-engineering",
+        "security-research",
+        "vulnerability-research",
+        "zero-day"
+      ]
+    },
+    {
+      "name": "ThinkOffApp/tensorfold-iphone",
+      "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+      "summary": "TensorFold for iPhone 在 8GB 内存的 iPhone 上离线运行 Qwen4-35B-A3B（MoE）实现语音与文本对话（预览版），App 采用 AGPL-3.0、引擎为 Apache-2.0。代表端侧大模型推理的极限探索。",
+      "stars": 400,
+      "language": "Swift",
+      "topics": [
+        "apple-silicon",
+        "ios",
+        "iphone",
+        "llm",
+        "local-llm",
+        "metal",
+        "mixture-of-experts",
+        "offline-ai",
+        "on-device-ai",
+        "qwen",
+        "qwen4",
+        "swift",
+        "tensorfold"
+      ]
+    },
+    {
+      "name": "bubugx/lumo",
+      "url": "https://github.com/bubugx/lumo",
+      "summary": "Lumo 是本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署，桌面端基于 Tauri 并集成 MCP，可对接 Claude Code、Codex。适合关注可自托管 AI 工作台的团队参考。",
+      "stars": 308,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "desktop-app",
+        "local-first",
+        "mcp",
+        "tauri"
+      ]
+    },
+    {
+      "name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "summary": "omega 是 future-agi 开源的 Agent 框架（Apache-2.0），面向长时运行、可自我改进的自主 Agent 与 Agent 团队，支持多 Agent 协作与 MCP。适合跟进 Agent 框架的演进方向。",
+      "stars": 236,
+      "language": "TypeScript",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
+      ]
+    },
+    {
+      "name": "HyunSeob/droidpod",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "summary": "droidpod 用一个 APK 把闲置 Android 手机变成远程 MCP 服务器，无需电脑与 root，让 AI Agent 可以真正操作一台手机。为 Agent 提供移动端工具能力的新思路。",
+      "stars": 234,
+      "language": "Java",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "ai-agents",
+        "android",
+        "android-automation",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "oauth2",
+        "remote-mcp",
+        "self-hosted",
+        "streamable-http",
+        "tailscale",
+        "tsnet"
+      ]
+    },
+    {
+      "name": "MANMAY01-bug/local-llm-chat-ui",
+      "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+      "summary": "local-llm-chat-ui 是便携式 Windows 可执行程序，选中 .gguf 模型文件即可在 localhost 获得浏览器聊天界面，无需安装、云服务或 API Key。面向本地 GGUF 模型的最低门槛试用方式。",
+      "stars": 224,
+      "language": "CMake",
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "chatbot",
+        "desktop-ai",
+        "edge-ai",
+        "ggml",
+        "gguf-models",
+        "ggufs",
+        "gpt",
+        "llama-cpp",
+        "llm",
+        "llm-inference",
+        "local-ai",
+        "local-first",
+        "local-first-ai",
+        "local-llms",
+        "mistral-ai",
+        "offline-ai",
+        "open-source",
+        "portable-ai"
+      ]
+    },
+    {
+      "name": "Generated-Computers/GCPU",
+      "url": "https://github.com/Generated-Computers/GCPU",
+      "summary": "GCPU 提出“完全运行在 GPU 内部的 AI Agent 操作系统”，涉及 Agent 沙箱、推理引擎与推理服务（Apache-2.0，Python）。是对 Agent 运行时与隔离机制的一种激进设想，值得关注其后续进展。",
+      "stars": 200,
+      "language": "Python",
+      "topics": [
+        "agents",
+        "coding-agents",
+        "inference",
+        "inference-engine",
+        "inference-server",
+        "llm",
+        "safety-critical-systems",
+        "sandboxing",
+        "superintelligence"
+      ]
+    },
+    {
+      "name": "ThinkOffApp/tensorfold-android",
+      "url": "https://github.com/ThinkOffApp/tensorfold-android",
+      "summary": "TensorFold for Android 让 Qwen4-35B-A3B 在手机 GPU（Vulkan）上完整运行，实现离线语音与文本对话，App 为 AGPL-3.0、引擎为 Apache-2.0。与 iPhone 版同属 TensorFold 端侧推理方案。",
+      "stars": 149,
+      "language": "Java",
+      "topics": [
+        "adreno",
+        "android",
+        "llm",
+        "local-llm",
+        "mixture-of-experts",
+        "offline-ai",
+        "on-device-ai",
+        "qwen",
+        "qwen4",
+        "snapdragon",
+        "tensorfold",
+        "vulkan"
+      ]
+    }
+  ]
+}

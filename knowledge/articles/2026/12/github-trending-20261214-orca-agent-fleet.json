@@ -1,0 +1,58 @@
+{
+  "id": "github-trending-20261214-orca-agent-fleet",
+  "title": "stablyai/orca",
+  "source": "github_trending",
+  "source_url": "https://github.com/stablyai/orca",
+  "summary": "Orca 是 MIT 开源的 Agent 编排工作台，用你自己已有的 Claude Code、Codex 等 CLI 订阅驱动一批 bot，提供桌面端（macOS/Windows/Linux）、移动端与远程运行时。核心机制是 coordinator 把大任务拆给多个 worker Agent，每条在独立 git worktree 中并行执行再把结果汇总；也可以在 Slack、Linear、GitHub 里给 bot 派活，让它带 PR 回来。README 强调它能运行“任何终端里能跑的 CLI agent”，bot 的“人格”与记忆以明文 SOUL.md / MEMORY.md 管理，并支持 diff 逐行批注、定时触发与 computer use。",
+  "key_points": [
+    "用已有的 Claude Code / Codex 订阅驱动 bot 集群，README 列出 30+ 可接入的 CLI Agent（含 OpenCode、Gemini CLI、Copilot、Amp、Cline 等）",
+    "编排模型：coordinator Agent 拆任务 → worker Agent 在各自 worktree 并行执行 → 结果回流到人评审",
+    "同一会话可在 Chat UI 与原生 CLI 之间切换而不丢上下文，并提供 CLI 让 Agent 自己创建 worktree、启动 worker",
+    "三端与远程：Remote Orca Server、任意 SSH 主机或 per-workspace 云 VM，笔记本休眠时 Agent 继续跑",
+    "并发安全靠 Parallel Worktrees 隔离；bot 的 SOUL.md / MEMORY.md 为纯 Markdown，可审计可编辑；MIT 许可"
+  ],
+  "tags": [
+    "agent-orchestration",
+    "coding-agent",
+    "claude-code",
+    "worktrees",
+    "agent-ide"
+  ],
+  "score": 0.8,
+  "status": "analyzed",
+  "language": "en",
+  "collected_at": "2026-12-14T00:00:00Z",
+  "analyzed_at": "2026-12-14T14:55:16Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 182182,
+    "stars_this_week": 19830,
+    "language": "TypeScript",
+    "topics": [
+      "agent-ide",
+      "ai-agents",
+      "automation",
+      "bot",
+      "claude-code",
+      "codex",
+      "ghostty",
+      "grok-bot",
+      "hermes-agent",
+      "mobile-app",
+      "muse",
+      "openclaw",
+      "opencode",
+      "orchestration",
+      "pi",
+      "runtime",
+      "swarm",
+      "terminal",
+      "worktrees",
+      "yc-backed"
+    ],
+    "why_trending": "用自己已有的 Claude Code / Codex 等订阅驱动多 Bot 与多 Agent 编排（桌面端 + 移动端 + 远程运行时），本周新增近 2 万星登顶周榜。",
+    "score_1_to_10": 8,
+    "score_reason": "多 Agent 并行 + worktree 隔离 + 复用已有订阅，是当前编码 Agent 落地上最实际的一组诉求；README 给出的能力矩阵（编排、远程运行时、评审、定时触发、移动端）相当具体，对正在搭团队级 Agent 工作流的工程师有直接参考价值。扣分原因是生态依赖强（大量第三方 Agent 品牌）、且缺少独立的效果对比数据。"
+  }
+}

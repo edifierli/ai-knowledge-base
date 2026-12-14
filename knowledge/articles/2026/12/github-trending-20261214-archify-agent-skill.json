@@ -1,0 +1,58 @@
+{
+  "id": "github-trending-20261214-archify-agent-skill",
+  "title": "tt-a1i/archify",
+  "source": "github_trending",
+  "source_url": "https://github.com/tt-a1i/archify",
+  "summary": "Archify 是一个 Agent Skill，让 Claude Code、Codex、Cursor、OpenCode、Copilot 等编码 Agent 把想法、方案或代码库转成可交互的 HTML 图表，支持 10 种图表类型、4 种风格的单页解答（Explainer）、架构诊断以及 PR 走查与 1080p 故事视频导出。内置的 Architecture Diagnosis 能直接读仓库给出依赖环、紧耦合模块、复杂度热点与分层违规，支持 JS/TS、Python、Java、Go、Rust、C/C++，每条结论都链接回源码。产物是自包含的离线 HTML，方便分享与在链接中定位到具体节点或路径；仓库当前以 Apache-2.0 为主许可（早期版本保留 MIT）。",
+  "key_points": [
+    "作为 skill 安装到 Claude Code / Codex / OpenCode / Cursor / Copilot / DSH，产出一份可交互的单文件 HTML，可离线打开与分享",
+    "Architecture Diagnosis 内置代码分析：输出依赖星图与可旋转 3D 模型，标出依赖环、耦合与热点，并附可交回 Agent 的修复任务",
+    "Explainer 模式把答案做成“结论先行 + 每个问题一个面板”，面板中的图表会随阅读点亮对应步骤，引用编号来源",
+    "PR walkthrough 会把改动标在图上，并可把明/暗两套图贴到 GitHub PR / GitLab MR；Story 模式可导出 1080p 60fps WebM/MP4",
+    "输出是带类型 schema 的可编辑源（JSON），支持对话式继续修改（加节点、改布局、换主题）"
+  ],
+  "tags": [
+    "agent-skill",
+    "coding-agent",
+    "code-analysis",
+    "visualization",
+    "diagram"
+  ],
+  "score": 0.6,
+  "status": "analyzed",
+  "language": "en",
+  "collected_at": "2026-12-14T00:00:00Z",
+  "analyzed_at": "2026-12-14T14:55:16Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 110080,
+    "stars_this_week": 5253,
+    "language": "JavaScript",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "architecture-diagram",
+      "claude-code",
+      "claude-skills",
+      "code-analysis",
+      "codex",
+      "coding-agents",
+      "deepseek-harness",
+      "developer-tools",
+      "diagrams",
+      "diagrams-as-code",
+      "dsh-plugin",
+      "flowchart",
+      "llm",
+      "mermaid",
+      "opencode",
+      "software-architecture",
+      "system-design",
+      "visualization"
+    ],
+    "why_trending": "面向 Claude Code、Codex、Cursor 等编码 Agent 的技能，可把想法、方案或代码库转成交互式架构图和 PR 讲解。",
+    "score_1_to_10": 6,
+    "score_reason": "把“读代码 → 出架构图 / PR 讲解”做成了可直接安装的 Agent Skill，代码分析带源码级证据，工程完成度不错，适合作为开发流程里的辅助工具。但本质上属于文档效率工具，不涉及模型或 Agent 核心能力，短期不改变技术路线判断，按“值得了解”给 6。"
+  }
+}

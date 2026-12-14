@@ -1,0 +1,48 @@
+{
+  "id": "github-trending-20261214-openui-generative-ui",
+  "title": "thesysdev/openui",
+  "source": "github_trending",
+  "source_url": "https://github.com/thesysdev/openui",
+  "summary": "OpenUI 由 thesysdev 提出，定位为“生成式 UI 的开放标准”，核心是 OpenUI Lang：一种为流式输出设计的紧凑语言，让模型生成结构化 UI，再由渲染器随 token 逐步渲染。仓库自带 benchmarks，7 个 UI 场景下 token 总量比两种 JSON 方案少约 52%（README 宣称最多 67%）。它提供框架无关的核心加 React / Vue / Svelte / Angular / SwiftUI / Jetpack Compose 运行时，还能从组件库生成系统提示、用 Zod 约束组件契约，并通过 @openuidev/channels 把输出编译成 Slack / Teams / Discord / Telegram / WhatsApp 的原生交互消息；MIT 许可。",
+  "key_points": [
+    "OpenUI Lang：为流式设计的紧凑 UI 语言，benchmarks 中 7 个场景总 token 从 10180/9948 降到 4800",
+    "从你的组件库自动生成 system prompt，把模型输出限制在已注册组件内，组件契约用 Zod 定义",
+    "一套核心多端渲染：React、Vue、Svelte、Angular、SwiftUI、Jetpack Compose，另有 browser-bundle 支持 CDN/iframe 嵌入",
+    "@openuidev/channels 把同一份输出转成 Slack Block Kit、Teams Adaptive Cards、Discord Components V2 等平台原生消息",
+    "与 Agent 生态衔接：@openuidev/langchain 通过 AG-UI 流式输出，支持 LangChain/LangGraph、assistant-ui，另有 A2UI 协议客户端"
+  ],
+  "tags": [
+    "generative-ui",
+    "llm",
+    "tooling",
+    "agent",
+    "streaming"
+  ],
+  "score": 0.7,
+  "status": "analyzed",
+  "language": "en",
+  "collected_at": "2026-12-14T00:00:00Z",
+  "analyzed_at": "2026-12-14T14:55:16Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 23605,
+    "stars_this_week": 4643,
+    "language": "TypeScript",
+    "topics": [
+      "ag-ui",
+      "agent",
+      "agents",
+      "ai",
+      "generative-ui",
+      "javascript",
+      "langchain",
+      "llm",
+      "mastra",
+      "react"
+    ],
+    "why_trending": "提供生成式 UI 开放标准，让 LLM 输出直接渲染为可交互界面，连接前端与 Agent 生态。",
+    "score_1_to_10": 7,
+    "score_reason": "把“模型输出直接变成可交互界面”抽象成语言 + 标准，并给出跨 6 个前端平台与 5 个聊天渠道的实现，思路与代码完整度都高，对做 Agent 前端（尤其多渠道 bot）的团队可直接借鉴。定位上更像一个需要采纳的新协议，且与 README 中提到的 Vercel/Google 方案存在竞争，短期不影响大多数团队的技术选型，故给 7。"
+  }
+}

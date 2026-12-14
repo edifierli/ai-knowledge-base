@@ -1,0 +1,37 @@
+{
+  "id": "github-trending-20261214-icm-architect",
+  "title": "RinDig/icm-architect",
+  "source": "github_trending",
+  "source_url": "https://github.com/RinDig/icm-architect",
+  "summary": "icm-architect 是一个遵循 Agent Skills 规范的技能，把“文件夹结构即 Agent 架构”的 ICM（Interpretable Context Methodology）方法论落地：用编号文件夹表达步骤顺序、用层级表达上下文作用域、用纯 Markdown 表达状态，主张“一个 Agent 在对的时机读对的文件”就可以替代多 Agent 编排框架。它有两种模式：Build（从你的描述抽取已有结构并脚手架化工作区）和 Restructure（审计现有目录，把文件分类为 catalog/contract/factory/product/dead 后提议迁移并验证）。仓库以方法论文档与模板为主（SKILL.md、references、assets/templates）外加可选的标准库 Python 校验脚本，并关联 arXiv 论文；MIT 许可，工作区以 AGENTS.md 为入口，不绑定任何厂商。",
+  "key_points": [
+    "以结构替代编排代码：编号文件夹承载时序、层级承载上下文作用域、Markdown 承载状态，人类可直接打开任一目录看到系统状态",
+    "两种模式：Build 从描述中抽取阶段与检查点并生成最小可用工作区；Restructure 审计现有目录、给出迁移映射后再迁移与校验",
+    "三种原语 sequence / shelf / catalog 组合出 Pipeline、Record library、Knowledge bundle、Context map、System map 等可嵌套形态",
+    "每个步骤以 check（人或脚本或小模型）收尾，并用 walk test 验证：无记忆的 Agent 仅凭文件即可定位方向、行动并汇报状态",
+    "写成标准 Agent Skills 格式，可装进 Codex、Claude Code、Gemini CLI、Cursor、Copilot；MIT 许可，配套公开论文"
+  ],
+  "tags": [
+    "agent-skill",
+    "context-engineering",
+    "methodology",
+    "agent",
+    "prompt-engineering"
+  ],
+  "score": 0.6,
+  "status": "analyzed",
+  "language": "en",
+  "collected_at": "2026-12-14T00:00:00Z",
+  "analyzed_at": "2026-12-14T14:55:16Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 12215,
+    "stars_this_week": 5251,
+    "language": "Python",
+    "topics": [],
+    "why_trending": "把“文件夹结构即 Agent 架构”的理念打包成 Agent Skill，可将任意流程或现有目录重构为 ICM 工作区。",
+    "score_1_to_10": 6,
+    "score_reason": "提出了一种与“多 Agent + 编排框架”相反的设计取向——用可人类审阅的文件结构承载 Agent 流程，思路有启发性，且给出可复用的原语、验证方法（walk test）与论文出处。但仓库以文档和模板为主（提交数很少），缺乏大规模实证效果数据，现阶段更适合作为方法论借鉴而非直接依赖，故给 6。"
+  }
+}
