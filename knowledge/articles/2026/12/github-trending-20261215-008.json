@@ -1,0 +1,47 @@
+{
+  "id": "github-trending-20261215-008",
+  "title": "DietrichGebert/ponytail",
+  "source": "github_trending",
+  "source_url": "https://github.com/DietrichGebert/ponytail",
+  "summary": "ponytail 是一个面向 AI 编程代理的提示词/技能插件，让代理以“最懒的资深开发者”思维工作，强调 YAGNI 与“最好的代码是没写的代码”。它通过 Claude Code 插件、Cursor 规则等形式约束代理少写代码、避免过度设计，对提升 AI 编码的简洁性与可维护性有参考价值。",
+  "key_points": [
+    "定位为 AI agent 的“懒惰资深开发者”思维技能，核心原则是 YAGNI 与最小实现。",
+    "以 Claude Code 插件和 Cursor 规则形式分发，属于 prompt-engineering 与 agent-skills 类工具。",
+    "主张“最好的代码是没写的代码”，用于抑制代理过度工程化与冗余代码生成。",
+    "面向开发者工具场景，可降低 AI 生成代码的维护成本与审查负担。"
+  ],
+  "tags": [
+    "ai-agents",
+    "prompt-engineering",
+    "claude-code",
+    "developer-tools",
+    "yagni"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-14T17:44:57Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:23Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 213504,
+    "forks": 12662,
+    "language": "JavaScript",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "cursor-rules",
+      "developer-tools",
+      "llm",
+      "prompt-engineering",
+      "yagni"
+    ],
+    "github_id": 1266797999,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}

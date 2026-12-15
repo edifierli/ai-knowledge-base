@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261215-003",
+  "title": "Plurnk agent beats the popular harnesses and frontier models",
+  "source": "hacker_news",
+  "source_url": "https://github.com/plurnk/plurnk-bench/releases/tag/evidence-2026-12-14-appworld-v13-rtx5070",
+  "summary": "这是一条 Hacker News 上的低热度链接，指向 GitHub 上 plurnk-bench 项目的发布页，声称 Plurnk agent 在 AppWorld v13 基准上击败了主流 agent harness 与前沿模型。该条目本身几乎没有正文与讨论，仅提供链接和 1 个积分，因此其结论缺乏可验证的细节支撑，技术价值有限，但涉及 agent 评测与 harness 对比这一热门方向。",
+  "key_points": [
+    "条目仅为 GitHub release 链接，无正文说明、无 HN 评论，信息量极少。",
+    "声称 Plurnk agent 在 AppWorld v13 基准上优于流行 harness 与前沿模型，但未给出可核验数据。",
+    "发布标签含 rtx5070，暗示评测在消费级 GPU 上运行，可能强调低成本本地部署。",
+    "AppWorld 是 agent 工具调用与任务完成评测集，此类对比对 agent 工程选型有参考意义。",
+    "热度仅 1 分且零评论，社区尚未验证或复现该结果。"
+  ],
+  "tags": [
+    "agent",
+    "benchmark",
+    "evaluation",
+    "llm",
+    "appworld"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-15T11:20:56Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:10Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://github.com/plurnk/plurnk-bench/releases/tag/evidence-2026-12-14-appworld-v13-rtx5070 Comments URL: https://news.ycombinator.com/item?id=50903482 Points: 1 # Comments: 0",
+    "pub_date_raw": "Tue, 15 Dec 2026 11:20:56 +0000"
+  }
+}

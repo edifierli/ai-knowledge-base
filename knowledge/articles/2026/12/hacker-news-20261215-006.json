@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261215-006",
+  "title": "Show HN: Postmote – Email inboxes that AI agents create and read on their own",
+  "source": "hacker_news",
+  "source_url": "https://postmote.com/",
+  "summary": "Postmote 是一个面向 AI 智能体的独立邮箱服务，让智能体自行创建和读取专属收件箱，从而避免把人类主邮箱的访问权限交给智能体，也避免智能体在任务中途停下来等待用户查收验证码或代码。它针对智能体工作流中的身份隔离与异步通信痛点，属于 agent 基础设施方向的小型实验性产品。",
+  "key_points": [
+    "为 AI 智能体提供可自主创建和读取的独立邮箱，与人类主邮箱隔离",
+    "解决智能体需要接收验证码、链接或代码时被迫中断任务等待用户的问题",
+    "降低把个人邮箱凭证暴露给智能体的安全风险",
+    "当前为个人开发者发布的早期项目，HN 上尚无讨论与验证"
+  ],
+  "tags": [
+    "agent",
+    "email",
+    "ai-infrastructure",
+    "security",
+    "show-hn"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-15T11:03:00Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:19Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Hey HN, I built postmote because I didn't wanna give agents access to my inbox and wanted to avoid agents stopping a task to as \"can you check your inbox give me the code ?\". Try it out lemme know what you think. Comments URL: https://news.ycombinator.com/item?id=50903370 Points: 1 # Comments: 0",
+    "pub_date_raw": "Tue, 15 Dec 2026 11:03:00 +0000"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "github-trending-20261215-009",
+  "title": "anthropics/skills",
+  "source": "github_trending",
+  "source_url": "https://github.com/anthropics/skills",
+  "summary": "Anthropic 在 GitHub 上公开的 Agent Skills 仓库，用于承载和分享面向 AI Agent 的技能定义与示例。该仓库为开发者提供了构建可复用 Agent 能力的官方参考，有助于推动 Agent 技能格式与生态的标准化。",
+  "key_points": [
+    "Anthropic 官方公开的 Agent Skills 仓库，主题标签为 agent-skills",
+    "提供可复用的 Agent 技能定义与示例，供开发者参考和扩展",
+    "有助于统一 Agent 技能的描述格式，促进跨工具与跨平台的互操作",
+    "作为官方仓库，可能成为 Agent 技能生态的事实参考实现"
+  ],
+  "tags": [
+    "agent",
+    "agent-skills",
+    "anthropic",
+    "llm",
+    "open-source"
+  ],
+  "score": 7,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-04T17:29:03Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:26Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 208261,
+    "forks": 24395,
+    "language": "Python",
+    "topics": [
+      "agent-skills"
+    ],
+    "github_id": 1061953414,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}

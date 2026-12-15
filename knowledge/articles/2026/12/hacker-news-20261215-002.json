@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261215-002",
+  "title": "The centaur phase is over. The AI labs have set Talos in motion",
+  "source": "hacker_news",
+  "source_url": "https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai",
+  "summary": "这是一篇来自 Substack 的评论文章，标题主张“半人马阶段”（人类与 AI 协作的过渡期）已经结束，AI 实验室正在推动某种名为 Talos 的自动化进程。由于正文未提供，无法核实其具体论据，但该文涉及 AI 能力演进与人类角色变化这一高关注度议题。",
+  "key_points": [
+    "文章标题提出“半人马阶段已结束”，暗示人机协作模式正在被更自主的 AI 系统取代。",
+    "提及 AI 实验室“启动 Talos”，可能指代某种自动化或代理化系统的部署。",
+    "来源为 Hacker News 链接，但仅 2 分且无评论，社区关注度极低。",
+    "正文内容缺失，无法验证其技术细节或论证质量。"
+  ],
+  "tags": [
+    "ai-agents",
+    "automation",
+    "ai-labs",
+    "human-ai-collaboration",
+    "opinion"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-15T11:23:44Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:08Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai Comments URL: https://news.ycombinator.com/item?id=50903498 Points: 2 # Comments: 0",
+    "pub_date_raw": "Tue, 15 Dec 2026 11:23:44 +0000"
+  }
+}

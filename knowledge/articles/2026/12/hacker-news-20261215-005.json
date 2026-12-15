@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261215-005",
+  "title": "How Can I Prove This Wasn't Written by an LLM?",
+  "source": "hacker_news",
+  "source_url": "https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/",
+  "summary": "这是一篇来自 Hacker News 的讨论帖，标题为《How Can I Prove This Wasn't Written by an LLM?》，探讨如何证明一段文本并非由大语言模型生成。该话题涉及 AI 生成内容检测、作者身份验证与学术/出版诚信，在 LLM 普及背景下具有现实意义。由于仅提供链接与极少的互动数据，具体论证细节需查阅原文。",
+  "key_points": [
+    "文章聚焦于如何证明文本非 LLM 生成这一身份验证难题",
+    "涉及 AI 内容检测工具的可靠性与误判风险",
+    "关联学术诚信、出版审查与作者署名真实性等场景",
+    "Hacker News 讨论热度较低（2 分、1 条评论），属小众话题"
+  ],
+  "tags": [
+    "llm",
+    "ai-detection",
+    "content-authenticity",
+    "provenance",
+    "hacker-news"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-15T11:09:00Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:16Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/ Comments URL: https://news.ycombinator.com/item?id=50903407 Points: 2 # Comments: 1",
+    "pub_date_raw": "Tue, 15 Dec 2026 11:09:00 +0000"
+  }
+}

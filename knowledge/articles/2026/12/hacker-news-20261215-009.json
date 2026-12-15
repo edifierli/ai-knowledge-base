@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261215-009",
+  "title": "Ipse: Life as local Markdown files, for any AI via MCP",
+  "source": "hacker_news",
+  "source_url": "https://github.com/Loren844/ipse",
+  "summary": "Ipse 是一个开源项目，将个人生活数据以本地 Markdown 文件形式存储，并通过 MCP（Model Context Protocol）向任意 AI 助手开放访问。它试图用纯文本、可移植的本地文件替代封闭的个人知识库，让用户对自己的数据保持控制权，同时让 AI 能读取和利用这些上下文。该方向契合当前 MCP 生态与本地优先（local-first）AI 记忆的趋势，但项目热度很低，成熟度有待观察。",
+  "key_points": [
+    "以本地 Markdown 文件作为个人生活数据的存储格式，强调可读性与可移植性",
+    "通过 MCP 协议向任意 AI 客户端暴露这些数据，实现跨模型的上下文共享",
+    "主打用户数据自主权与本地优先，避免依赖专有云服务",
+    "项目在 Hacker News 上仅获 2 分且无评论，社区关注度与验证程度较低"
+  ],
+  "tags": [
+    "mcp",
+    "local-first",
+    "markdown",
+    "personal-knowledge",
+    "ai-memory"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-15T10:13:57Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:27Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://github.com/Loren844/ipse Comments URL: https://news.ycombinator.com/item?id=50903075 Points: 2 # Comments: 0",
+    "pub_date_raw": "Tue, 15 Dec 2026 10:13:57 +0000"
+  }
+}

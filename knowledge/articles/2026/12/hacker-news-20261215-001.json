@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261215-001",
+  "title": "Show HN: CADground – open-source 3D agent harness for real world scans",
+  "source": "hacker_news",
+  "source_url": "https://github.com/flatlogic/cadground",
+  "summary": "CADground 是 Flatlogic 开源的一个面向真实世界扫描的 3D 智能体工具框架，为 AI 智能体提供“虚拟无人机”能力，使其能在三维空间中导航、测量、拍照、巡检，并将物体重建为可编辑的 CAD 模型。其首个落地场景是通信基站巡检，例如重建天线三维模型、测量方位角、发现缺陷。该项目以“扫描优先”为设计理念，区别于近期常见的 3D 智能体集成方案，对工业巡检与逆向建模类应用具有参考价值。",
+  "key_points": [
+    "为 AI 智能体提供虚拟无人机，可在三维空间中导航、测量、拍照与巡检",
+    "支持将真实扫描数据重建为可编辑的 CAD 模型",
+    "典型应用场景为通信基站巡检，包括天线重建、方位角测量与缺陷检测",
+    "采用扫描优先（scan-first）路线，强调对真实世界的测量与重建",
+    "项目已开源，代码托管于 GitHub，可供社区复用与扩展"
+  ],
+  "tags": [
+    "3d-agent",
+    "cad",
+    "point-cloud",
+    "inspection",
+    "open-source"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-15T11:42:08Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:04Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Hey Hacker News community! We are happy to open source CADground, one of the projects we have been working on internally for a long time. It's basically an open-source 3D agent harness for real-world scans. Meaning it gives your AI agent a virtual drone to navigate a 3D space, take measurements, photos, do inspections and even reconstruct objects as editable CAD models. The original use case for us, where it brings a lot of value, is inspecting cell towers. Reconstructing 3D models of antennas, measuring their azimuths, finding defects, etc. I know there have been quite a few 3D integrations for AI agents introduced recently. We come at it from a slightly different angle. CADground is scan-first. It's about measuring and reconstructing the real world using this virtual drone approach. Happy to hear your feedback! Comments URL: https://news.ycombinator.com/item?id=50903628 Points: 1 # Comments: 0",
+    "pub_date_raw": "Tue, 15 Dec 2026 11:42:08 +0000"
+  }
+}

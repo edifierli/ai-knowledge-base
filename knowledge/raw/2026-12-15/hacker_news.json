@@ -1,0 +1,142 @@
+[
+  {
+    "source": "hacker_news",
+    "title": "Show HN: CADground – open-source 3D agent harness for real world scans",
+    "source_url": "https://github.com/flatlogic/cadground",
+    "content": "Hey Hacker News community! We are happy to open source CADground, one of the projects we have been working on internally for a long time. It's basically an open-source 3D agent harness for real-world scans. Meaning it gives your AI agent a virtual drone to navigate a 3D space, take measurements, photos, do inspections and even reconstruct objects as editable CAD models. The original use case for us, where it brings a lot of value, is inspecting cell towers. Reconstructing 3D models of antennas, measuring their azimuths, finding defects, etc. I know there have been quite a few 3D integrations for AI agents introduced recently. We come at it from a slightly different angle. CADground is scan-first. It's about measuring and reconstructing the real world using this virtual drone approach. Happy to hear your feedback! Comments URL: https://news.ycombinator.com/item?id=50903628 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-15T11:42:08Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Hey Hacker News community! We are happy to open source CADground, one of the projects we have been working on internally for a long time. It's basically an open-source 3D agent harness for real-world scans. Meaning it gives your AI agent a virtual drone to navigate a 3D space, take measurements, photos, do inspections and even reconstruct objects as editable CAD models. The original use case for us, where it brings a lot of value, is inspecting cell towers. Reconstructing 3D models of antennas, measuring their azimuths, finding defects, etc. I know there have been quite a few 3D integrations for AI agents introduced recently. We come at it from a slightly different angle. CADground is scan-first. It's about measuring and reconstructing the real world using this virtual drone approach. Happy to hear your feedback! Comments URL: https://news.ycombinator.com/item?id=50903628 Points: 1 # Comments: 0",
+      "pub_date_raw": "Tue, 15 Dec 2026 11:42:08 +0000"
+    },
+    "collected_at": "2026-12-15T11:44:28Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "The centaur phase is over. The AI labs have set Talos in motion",
+    "source_url": "https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai",
+    "content": "Article URL: https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai Comments URL: https://news.ycombinator.com/item?id=50903498 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-15T11:23:44Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai Comments URL: https://news.ycombinator.com/item?id=50903498 Points: 2 # Comments: 0",
+      "pub_date_raw": "Tue, 15 Dec 2026 11:23:44 +0000"
+    },
+    "collected_at": "2026-12-15T11:44:28Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Plurnk agent beats the popular harnesses and frontier models",
+    "source_url": "https://github.com/plurnk/plurnk-bench/releases/tag/evidence-2026-12-14-appworld-v13-rtx5070",
+    "content": "Article URL: https://github.com/plurnk/plurnk-bench/releases/tag/evidence-2026-12-14-appworld-v13-rtx5070 Comments URL: https://news.ycombinator.com/item?id=50903482 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-15T11:20:56Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://github.com/plurnk/plurnk-bench/releases/tag/evidence-2026-12-14-appworld-v13-rtx5070 Comments URL: https://news.ycombinator.com/item?id=50903482 Points: 1 # Comments: 0",
+      "pub_date_raw": "Tue, 15 Dec 2026 11:20:56 +0000"
+    },
+    "collected_at": "2026-12-15T11:44:28Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Human-Voice – Zero-dependency ESLint and unit tests for AI writing and PPTs",
+    "source_url": "https://github.com/xzciqee081023/human-voice-skill",
+    "content": "Article URL: https://github.com/xzciqee081023/human-voice-skill Comments URL: https://news.ycombinator.com/item?id=50903441 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-15T11:14:53Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://github.com/xzciqee081023/human-voice-skill Comments URL: https://news.ycombinator.com/item?id=50903441 Points: 1 # Comments: 0",
+      "pub_date_raw": "Tue, 15 Dec 2026 11:14:53 +0000"
+    },
+    "collected_at": "2026-12-15T11:44:28Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "How Can I Prove This Wasn't Written by an LLM?",
+    "source_url": "https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/",
+    "content": "Article URL: https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/ Comments URL: https://news.ycombinator.com/item?id=50903407 Points: 2 # Comments: 1",
+    "language": "en",
+    "published_at": "2026-12-15T11:09:00Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/ Comments URL: https://news.ycombinator.com/item?id=50903407 Points: 2 # Comments: 1",
+      "pub_date_raw": "Tue, 15 Dec 2026 11:09:00 +0000"
+    },
+    "collected_at": "2026-12-15T11:44:28Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Postmote – Email inboxes that AI agents create and read on their own",
+    "source_url": "https://postmote.com/",
+    "content": "Hey HN, I built postmote because I didn't wanna give agents access to my inbox and wanted to avoid agents stopping a task to as \"can you check your inbox give me the code ?\". Try it out lemme know what you think. Comments URL: https://news.ycombinator.com/item?id=50903370 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-15T11:03:00Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Hey HN, I built postmote because I didn't wanna give agents access to my inbox and wanted to avoid agents stopping a task to as \"can you check your inbox give me the code ?\". Try it out lemme know what you think. Comments URL: https://news.ycombinator.com/item?id=50903370 Points: 1 # Comments: 0",
+      "pub_date_raw": "Tue, 15 Dec 2026 11:03:00 +0000"
+    },
+    "collected_at": "2026-12-15T11:44:28Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Cubicle – See all your AI chats and coding agents as one office",
+    "source_url": "https://github.com/ShakedBraimok/cubicle",
+    "content": "Article URL: https://github.com/ShakedBraimok/cubicle Comments URL: https://news.ycombinator.com/item?id=50903335 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-15T10:55:31Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://github.com/ShakedBraimok/cubicle Comments URL: https://news.ycombinator.com/item?id=50903335 Points: 1 # Comments: 0",
+      "pub_date_raw": "Tue, 15 Dec 2026 10:55:31 +0000"
+    },
+    "collected_at": "2026-12-15T11:44:28Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+    "source_url": "https://news.ycombinator.com/item?id=50903238",
+    "content": "For the first time in two years, I'm about to interview candidates for a new position at our company. The position is in software development. While I've done this many times before and was pretty good at it, I'm not sure what to do in the age of AI. Previously, I would give the candidate an assignment to complete. They would have about 45 minutes to design a solution, which we would then discuss. After that, they would have three hours to complete the task to the best of their abilities, and we would review their work. I strongly believe that the test should reflect the actual day to day work. That's why I've never given candidates LeetCode challenges. I've always found them stupid in my line of work. Now I'm not sure what to do. Writing code and designing solutions are things LLMs can do, and I suspect that every candidate will come up with pretty much the same solution. So, am I left with nothing but their ability to explain their solution (under the pressure of a test that isn't exactly \"fair\"). What are you doing? Comments URL: https://news.ycombinator.com/item?id=50903238 Points: 2 # Comments: 1",
+    "language": "en",
+    "published_at": "2026-12-15T10:40:41Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "For the first time in two years, I'm about to interview candidates for a new position at our company. The position is in software development. While I've done this many times before and was pretty good at it, I'm not sure what to do in the age of AI. Previously, I would give the candidate an assignment to complete. They would have about 45 minutes to design a solution, which we would then discuss. After that, they would have three hours to complete the task to the best of their abilities, and we would review their work. I strongly believe that the test should reflect the actual day to day work. That's why I've never given candidates LeetCode challenges. I've always found them stupid in my line of work. Now I'm not sure what to do. Writing code and designing solutions are things LLMs can do, and I suspect that every candidate will come up with pretty much the same solution. So, am I left with nothing but their ability to explain their solution (under the pressure of a test that isn't exactly \"fair\"). What are you doing? Comments URL: https://news.ycombinator.com/item?id=50903238 Points: 2 # Comments: 1",
+      "pub_date_raw": "Tue, 15 Dec 2026 10:40:41 +0000"
+    },
+    "collected_at": "2026-12-15T11:44:28Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Ipse: Life as local Markdown files, for any AI via MCP",
+    "source_url": "https://github.com/Loren844/ipse",
+    "content": "Article URL: https://github.com/Loren844/ipse Comments URL: https://news.ycombinator.com/item?id=50903075 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-15T10:13:57Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://github.com/Loren844/ipse Comments URL: https://news.ycombinator.com/item?id=50903075 Points: 2 # Comments: 0",
+      "pub_date_raw": "Tue, 15 Dec 2026 10:13:57 +0000"
+    },
+    "collected_at": "2026-12-15T11:44:28Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Save agent costs by better managing the context",
+    "source_url": "https://contextwaise.com/demo",
+    "content": "Article URL: https://contextwaise.com/demo Comments URL: https://news.ycombinator.com/item?id=50903033 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-15T10:07:42Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://contextwaise.com/demo Comments URL: https://news.ycombinator.com/item?id=50903033 Points: 1 # Comments: 0",
+      "pub_date_raw": "Tue, 15 Dec 2026 10:07:42 +0000"
+    },
+    "collected_at": "2026-12-15T11:44:28Z"
+  }
+]

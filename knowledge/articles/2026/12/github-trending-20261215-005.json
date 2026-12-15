@@ -1,0 +1,36 @@
+{
+  "id": "github-trending-20261215-005",
+  "title": "multica-ai/andrej-karpathy-skills",
+  "source": "github_trending",
+  "source_url": "https://github.com/multica-ai/andrej-karpathy-skills",
+  "summary": "该项目提供一个单文件 CLAUDE.md，用于改善 Claude Code 的编码行为，内容源自 Andrej Karpathy 对 LLM 编程常见陷阱的观察。它把资深工程师的实践经验转化为可直接放入项目的代理指令，降低 AI 编码代理出错概率，对使用 Claude Code 的开发者具有较高实用价值。",
+  "key_points": [
+    "以单个 CLAUDE.md 文件形式提供，接入成本极低，可直接放入项目根目录生效。",
+    "内容提炼自 Andrej Karpathy 关于 LLM 编程陷阱的公开观察，强调避免过度自信、臆测和盲目改动。",
+    "面向 Claude Code 等编码代理，属于提示词/规则工程实践，而非模型或框架代码。",
+    "可作为团队统一的 AI 编码规范基线，便于复用和二次定制。"
+  ],
+  "tags": [
+    "claude-code",
+    "coding-agent",
+    "prompt-engineering",
+    "developer-tools",
+    "llm"
+  ],
+  "score": 7,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-04-20T10:05:04Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:15Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 241341,
+    "forks": 24003,
+    "language": null,
+    "topics": [],
+    "github_id": 1142983825,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}

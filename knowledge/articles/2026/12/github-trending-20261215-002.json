@@ -1,0 +1,45 @@
+{
+  "id": "github-trending-20261215-002",
+  "title": "obra/superpowers",
+  "source": "github_trending",
+  "source_url": "https://github.com/obra/superpowers",
+  "summary": "obra/superpowers 是一个面向 AI 编程代理的技能框架与软件开发方法论，强调以子代理驱动开发（subagent-driven development）和头脑风暴等技能来组织 SDLC 流程。它试图把“代理能力”沉淀为可复用的技能模块，为 AI 辅助编码提供结构化工作流，对探索 agent 工程化与开发流程自动化具有参考价值。",
+  "key_points": [
+    "提供 agentic skills 框架，将代理能力封装为可复用技能模块",
+    "提出以子代理驱动开发为核心的软件开发方法论，覆盖 SDLC 各阶段",
+    "包含 brainstorming、coding 等技能主题，强调结构化协作流程",
+    "定位为可落地的实践方案而非纯理论，适合作为 agent 工作流设计参考"
+  ],
+  "tags": [
+    "agent",
+    "skills-framework",
+    "sdlc",
+    "subagent",
+    "ai-coding"
+  ],
+  "score": 7,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-12T00:33:23Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:06Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 338121,
+    "forks": 30190,
+    "language": "Shell",
+    "topics": [
+      "ai",
+      "brainstorming",
+      "coding",
+      "obra",
+      "sdlc",
+      "skills",
+      "subagent-driven-development",
+      "superpowers"
+    ],
+    "github_id": 1073224795,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "github-trending-20261215-007",
+  "title": "firecrawl/firecrawl",
+  "source": "github_trending",
+  "source_url": "https://github.com/firecrawl/firecrawl",
+  "summary": "Firecrawl 是一个面向 AI 智能体的网页抓取与知识基础设施项目，可将网页内容转换为适合 LLM 使用的 Markdown 数据，并提供搜索与数据提取能力。它试图解决智能体获取实时网络信息与外部知识的关键瓶颈，是当前 AI Agent 生态中较受关注的数据接入层工具。",
+  "key_points": [
+    "定位为 AI 智能体的知识基础设施，连接智能体与网页及外部知识库",
+    "核心能力包括网页抓取、爬取、搜索与结构化数据提取",
+    "支持 HTML 转 Markdown，输出格式适配 LLM 上下文使用",
+    "覆盖 ai-crawler、ai-scraping、web-search 等多个热门方向，GitHub 趋势榜受关注"
+  ],
+  "tags": [
+    "ai-agents",
+    "web-scraping",
+    "llm",
+    "data-extraction",
+    "rag"
+  ],
+  "score": 8,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-15T11:39:05Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:20Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 220561,
+    "forks": 11622,
+    "language": "TypeScript",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "ai-crawler",
+      "ai-scraping",
+      "ai-search",
+      "crawler",
+      "data-extraction",
+      "html-to-markdown",
+      "llm",
+      "markdown",
+      "scraper",
+      "scraping",
+      "web-crawler",
+      "web-data",
+      "web-data-extraction",
+      "web-scraper",
+      "web-scraping",
+      "web-search",
+      "webscraping"
+    ],
+    "github_id": 787076358,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}

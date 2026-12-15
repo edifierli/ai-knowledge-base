@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261215-010",
+  "title": "Show HN: Save agent costs by better managing the context",
+  "source": "hacker_news",
+  "source_url": "https://contextwaise.com/demo",
+  "summary": "这是一个在 Hacker News 上发布的 Show HN 项目，名为 Contextwaise，主打通过更好地管理上下文来降低 AI agent 的运行成本。其核心思路是优化 agent 在调用大模型时携带的上下文内容，从而减少 token 消耗与费用。该项目目前仅有演示页面且几乎无讨论，技术细节与效果尚待验证，但对关注 agent 成本优化的开发者有一定参考价值。",
+  "key_points": [
+    "项目定位为通过上下文管理降低 agent 调用成本",
+    "提供在线 demo 页面，但缺少详细技术文档",
+    "Hacker News 上仅 1 分、0 评论，社区关注度极低",
+    "上下文压缩/裁剪是 LLM agent 降本的常见方向，需关注其具体实现与效果"
+  ],
+  "tags": [
+    "agent",
+    "context-management",
+    "cost-optimization",
+    "llm",
+    "show-hn"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-15T10:07:42Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:30Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://contextwaise.com/demo Comments URL: https://news.ycombinator.com/item?id=50903033 Points: 1 # Comments: 0",
+    "pub_date_raw": "Tue, 15 Dec 2026 10:07:42 +0000"
+  }
+}

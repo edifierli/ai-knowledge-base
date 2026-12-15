@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261215-004",
+  "title": "Human-Voice – Zero-dependency ESLint and unit tests for AI writing and PPTs",
+  "source": "hacker_news",
+  "source_url": "https://github.com/xzciqee081023/human-voice-skill",
+  "summary": "Human-Voice 是一个零依赖的开源工具，提供类似 ESLint 的规则检查与单元测试，用于检测 AI 生成的写作内容和 PPT 中的“机器味”表达。它把代码质量工具的思路迁移到文本与演示文稿审查上，为 AI 内容治理提供轻量、可自动化的检查手段。项目在 Hacker News 上仅获 1 分且无评论，关注度很低，实际成熟度与效果尚待验证。",
+  "key_points": [
+    "定位为面向 AI 写作与 PPT 的“ESLint + 单元测试”式检查工具",
+    "强调零依赖，便于直接集成到现有工作流或 CI 流程",
+    "核心价值在于自动识别 AI 生成文本中的模板化、机械化表达",
+    "来源为 Hacker News，仅 1 分、0 评论，社区验证与影响力有限",
+    "属于 AI 内容质量治理与可解释性检测这一细分方向"
+  ],
+  "tags": [
+    "ai-writing",
+    "linting",
+    "testing",
+    "content-quality",
+    "zero-dependency"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-15T11:14:53Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:13Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://github.com/xzciqee081023/human-voice-skill Comments URL: https://news.ycombinator.com/item?id=50903441 Points: 1 # Comments: 0",
+    "pub_date_raw": "Tue, 15 Dec 2026 11:14:53 +0000"
+  }
+}

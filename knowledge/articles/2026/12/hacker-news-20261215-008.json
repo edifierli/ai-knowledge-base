@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261215-008",
+  "title": "Ask HN: How to interview a new Software Developer candidate in the AI age?",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=50903238",
+  "summary": "这是一条 Hacker News 上的 Ask HN 提问，讨论在 AI 时代如何面试软件开发者。提问者过去采用 45 分钟设计加 3 小时编码的实战型作业，但担心 LLM 让候选人的方案趋同，使传统考核失效。该问题反映了 AI 辅助编程普及后招聘评估方式需要重新设计的现实挑战，对技术团队和面试官具有参考价值。",
+  "key_points": [
+    "提问者反对 LeetCode 式题目，主张考核应贴近真实日常工作。",
+    "传统 45 分钟设计加 3 小时编码的作业在 LLM 时代可能失去区分度。",
+    "候选人可能借助 LLM 产出高度相似的解决方案，难以评估真实能力。",
+    "核心疑问是是否只能依赖候选人对方案的讲解能力，以及如何在压力测试下保持公平。",
+    "该讨论触及 AI 时代软件工程师招聘评估标准重构的普遍问题。"
+  ],
+  "tags": [
+    "hiring",
+    "interviewing",
+    "llm",
+    "software-engineering",
+    "ai-assisted-coding"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-15T10:40:41Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:25Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "For the first time in two years, I'm about to interview candidates for a new position at our company. The position is in software development. While I've done this many times before and was pretty good at it, I'm not sure what to do in the age of AI. Previously, I would give the candidate an assignment to complete. They would have about 45 minutes to design a solution, which we would then discuss. After that, they would have three hours to complete the task to the best of their abilities, and we would review their work. I strongly believe that the test should reflect the actual day to day work. That's why I've never given candidates LeetCode challenges. I've always found them stupid in my line of work. Now I'm not sure what to do. Writing code and designing solutions are things LLMs can do, and I suspect that every candidate will come up with pretty much the same solution. So, am I left with nothing but their ability to explain their solution (under the pressure of a test that isn't exactly \"fair\"). What are you doing? Comments URL: https://news.ycombinator.com/item?id=50903238 Points: 2 # Comments: 1",
+    "pub_date_raw": "Tue, 15 Dec 2026 10:40:41 +0000"
+  }
+}

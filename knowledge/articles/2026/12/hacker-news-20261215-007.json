@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261215-007",
+  "title": "Show HN: Cubicle – See all your AI chats and coding agents as one office",
+  "source": "hacker_news",
+  "source_url": "https://github.com/ShakedBraimok/cubicle",
+  "summary": "Cubicle 是一个在 Hacker News 上展示的开源项目，旨在把用户分散在多个 AI 聊天工具和编码代理中的会话统一呈现为一个“办公室”视图。它试图解决多代理、多会话并行工作时上下文分散、难以总览的问题，对重度使用 AI 编码代理的开发者有一定参考价值。",
+  "key_points": [
+    "项目将多个 AI 聊天与编码代理会话聚合为单一办公室式界面",
+    "目标是缓解多工具、多会话并行时的上下文分散与切换成本",
+    "以 GitHub 开源形式发布，便于开发者自行部署和二次开发",
+    "HN 上仅 1 分且无评论，社区关注度和验证程度都很低",
+    "实际可用性取决于对各聊天工具和代理的集成覆盖范围"
+  ],
+  "tags": [
+    "ai-agents",
+    "coding-agent",
+    "developer-tools",
+    "multi-agent",
+    "open-source"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-15T10:55:31Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:22Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://github.com/ShakedBraimok/cubicle Comments URL: https://news.ycombinator.com/item?id=50903335 Points: 1 # Comments: 0",
+    "pub_date_raw": "Tue, 15 Dec 2026 10:55:31 +0000"
+  }
+}

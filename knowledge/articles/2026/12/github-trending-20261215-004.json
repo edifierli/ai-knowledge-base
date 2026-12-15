@@ -1,0 +1,50 @@
+{
+  "id": "github-trending-20261215-004",
+  "title": "NousResearch/hermes-agent",
+  "source": "github_trending",
+  "source_url": "https://github.com/NousResearch/hermes-agent",
+  "summary": "NousResearch 开源的 hermes-agent 是一个通用 AI Agent 项目，主打“随你成长”的可扩展代理框架，兼容 Anthropic、OpenAI 等多家模型与 Claude Code、Codex 等编码代理生态。该项目登上 GitHub Trending，反映社区对开源、模型无关的 Agent 基础设施关注度持续上升。",
+  "key_points": [
+    "NousResearch 推出的开源 AI Agent 项目，定位为可随用户需求演进的通用代理框架。",
+    "标签显示其支持 Anthropic、OpenAI 等多模型后端，并关联 Claude Code、Codex 等编码代理场景。",
+    "项目以 hermes 系列命名，体现 Nous Research 在开源 LLM 与 Agent 工具链上的持续布局。",
+    "登上 GitHub Trending，说明其在开源 Agent 生态中具备较高社区关注度。"
+  ],
+  "tags": [
+    "ai-agent",
+    "llm",
+    "open-source",
+    "multi-model",
+    "coding-agent"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-15T11:43:20Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:12Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 272588,
+    "forks": 62495,
+    "language": "Python",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "anthropic",
+      "chatgpt",
+      "claude",
+      "claude-code",
+      "codex",
+      "hermes",
+      "hermes-agent",
+      "llm",
+      "nous-research",
+      "openai"
+    ],
+    "github_id": 1024554267,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}

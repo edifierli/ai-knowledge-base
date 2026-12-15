@@ -1,0 +1,36 @@
+{
+  "id": "github-trending-20261215-001",
+  "title": "mattpocock/skills",
+  "source": "github_trending",
+  "source_url": "https://github.com/mattpocock/skills",
+  "summary": "这是 Matt Pocock 公开的个人 .agents 目录中的 AI 编码代理技能（skills）集合，属于面向真实工程场景的 agent 提示词/工作流配置仓库。它因 GitHub Trending 而受到关注，反映了开发者将个人 agent 配置沉淀为可复用、可分享资产的趋势，对构建编码类 agent 工作流有参考价值。",
+  "key_points": [
+    "仓库内容为作者 .agents 目录下的 agent skills 配置，面向真实工程实践而非玩具示例",
+    "属于 AI 编码代理（coding agent）的提示词与工作流资产，可直接借鉴或复用",
+    "由知名 TypeScript 教育者 Matt Pocock 维护，具备一定社区影响力与可信度",
+    "登上 GitHub Trending，说明 agent 技能/配置共享正成为开发者关注的新兴实践"
+  ],
+  "tags": [
+    "agent",
+    "coding-agent",
+    "prompt-engineering",
+    "developer-tools",
+    "github-trending"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-15T09:21:39Z",
+  "collected_at": "2026-12-15T11:44:28Z",
+  "analyzed_at": "2026-12-15T11:45:02Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 347688,
+    "forks": 29539,
+    "language": "Shell",
+    "topics": [],
+    "github_id": 1148788086,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}
