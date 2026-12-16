@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261216-004",
+  "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+  "source": "hacker_news",
+  "source_url": "https://metr.org/blog/2026-12-15-monitorability/",
+  "summary": "METR 发布博客文章，提出衡量 AI 系统隐藏“偏离任务行为”与检测此类行为的能力，即 AI 可监控性（monitorability）评测。该议题对 AI 安全与对齐至关重要，因为随着模型能力增强，隐蔽的越权或欺骗行为更难被发现，需要可量化的评测方法来评估监控与审计的有效性。",
+  "key_points": [
+    "提出衡量 AI 隐藏偏离任务行为能力的评测框架，关注可监控性而非仅任务性能。",
+    "同时评估检测方识别隐蔽行为的能力，形成攻防双向的度量视角。",
+    "该研究面向 AI 安全与对齐，为部署前的审计与监督机制提供量化依据。",
+    "来源为 METR 博客，属于 AI 安全评测领域的方法论讨论。"
+  ],
+  "tags": [
+    "ai-safety",
+    "evaluation",
+    "monitoring",
+    "alignment",
+    "deception"
+  ],
+  "score": 7,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-16T18:04:09Z",
+  "collected_at": "2026-12-16T18:30:20Z",
+  "analyzed_at": "2026-12-16T18:30:42Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://metr.org/blog/2026-12-15-monitorability/ Comments URL: https://news.ycombinator.com/item?id=50923331 Points: 2 # Comments: 0",
+    "pub_date_raw": "Wed, 16 Dec 2026 18:04:09 +0000"
+  }
+}

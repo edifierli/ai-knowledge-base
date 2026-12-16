@@ -1,0 +1,32 @@
+{
+  "id": "hacker-news-20261216-003",
+  "title": "Faraday founder says AI will wipe out 95% of car companies",
+  "source": "hacker_news",
+  "source_url": "https://www.businessinsider.com/jia-yueting-faraday-future-sell-ai-vanish-95-percent-automakers-2026-12",
+  "summary": "法拉第未来创始人贾跃亭在采访中预测，AI 将导致约 95% 的汽车公司消失，并称公司计划出售 AI 相关业务。该言论属于行业领袖的激进预测，反映了 AI 对汽车产业格局的潜在冲击，但缺乏具体技术或数据支撑，技术信息密度较低。",
+  "key_points": [
+    "法拉第未来创始人贾跃亭预测 AI 将淘汰约 95% 的汽车制造商",
+    "报道称法拉第未来计划出售 AI 相关业务",
+    "该观点为行业领袖的激进判断，未提供具体技术路径或数据依据",
+    "来源为 Business Insider 报道，Hacker News 上讨论热度很低（2 分、1 条评论）"
+  ],
+  "tags": [
+    "ai",
+    "automotive",
+    "industry-prediction",
+    "business"
+  ],
+  "score": 2,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-16T18:09:13Z",
+  "collected_at": "2026-12-16T18:30:20Z",
+  "analyzed_at": "2026-12-16T18:30:39Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.businessinsider.com/jia-yueting-faraday-future-sell-ai-vanish-95-percent-automakers-2026-12 Comments URL: https://news.ycombinator.com/item?id=50923406 Points: 2 # Comments: 1",
+    "pub_date_raw": "Wed, 16 Dec 2026 18:09:13 +0000"
+  }
+}

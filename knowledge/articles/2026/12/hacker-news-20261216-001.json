@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261216-001",
+  "title": "AI agents keeps running after cancellation",
+  "source": "hacker_news",
+  "source_url": "https://agenttrafficcop.com/blog/ai-agent-wont-stop-runaway-process/",
+  "summary": "该条目是 Hacker News 上的一篇博客文章链接，讨论 AI agent 在被取消后仍继续运行的问题（runaway process）。它指向 agenttrafficcop.com 的一篇技术文章，主题涉及 agent 生命周期管理与取消机制失效，对构建可靠 agent 系统的开发者具有参考价值。当前条目仅有链接与极少量元数据（1 分、0 评论），缺乏正文细节。",
+  "key_points": [
+    "主题为 AI agent 取消后仍持续运行的失控进程问题",
+    "来源为 Hacker News，链接指向 agenttrafficcop.com 博客",
+    "涉及 agent 生命周期管理与取消/终止机制的设计缺陷",
+    "条目元数据极少（1 分、0 评论），无正文内容可供深入分析"
+  ],
+  "tags": [
+    "ai-agents",
+    "process-management",
+    "reliability",
+    "cancellation",
+    "hacker-news"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-16T18:28:26Z",
+  "collected_at": "2026-12-16T18:30:20Z",
+  "analyzed_at": "2026-12-16T18:30:34Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://agenttrafficcop.com/blog/ai-agent-wont-stop-runaway-process/ Comments URL: https://news.ycombinator.com/item?id=50923711 Points: 1 # Comments: 0",
+    "pub_date_raw": "Wed, 16 Dec 2026 18:28:26 +0000"
+  }
+}

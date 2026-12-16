@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261216-009",
+  "title": "States sue AI companies to block 'out-of-control' models",
+  "source": "hacker_news",
+  "source_url": "https://www.cnn.com/2026/12/16/business/states-sue-ai-companies",
+  "summary": "该条目是 Hacker News 上一条指向 CNN 报道的链接，标题称美国多州起诉 AI 公司，要求阻止“失控”的模型。正文仅包含链接与极少的互动数据（2 分、1 条评论），没有实质内容可供分析。其价值主要在于提示 AI 监管与法律责任正从政策讨论转向司法诉讼，但具体指控、涉事公司与法律依据均无法从现有信息确认。",
+  "key_points": [
+    "标题显示多州联合对 AI 公司提起法律诉讼，诉求是阻止“失控”模型。",
+    "来源为 CNN 商业频道，经 Hacker News 转载，但条目本身无正文内容。",
+    "Hacker News 互动量极低（2 分、1 条评论），尚未形成技术社区讨论。",
+    "缺乏涉事公司、具体模型、法律条款与时间线等关键细节，无法评估实际影响。",
+    "反映 AI 安全治理正从自愿承诺转向诉讼与监管强制手段的趋势。"
+  ],
+  "tags": [
+    "ai-regulation",
+    "ai-safety",
+    "policy",
+    "litigation",
+    "news"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-16T17:35:47Z",
+  "collected_at": "2026-12-16T18:30:20Z",
+  "analyzed_at": "2026-12-16T18:30:57Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.cnn.com/2026/12/16/business/states-sue-ai-companies Comments URL: https://news.ycombinator.com/item?id=50922858 Points: 2 # Comments: 1",
+    "pub_date_raw": "Wed, 16 Dec 2026 17:35:47 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261216-008",
+  "title": "AI Writes the Code. Who Signs It? 2026 Review and 2027 Predictions",
+  "source": "hacker_news",
+  "source_url": "https://www.youtube.com/watch?v=rhvN4q8rD-s",
+  "summary": "这是一条指向 YouTube 视频的 Hacker News 条目，标题为《AI Writes the Code. Who Signs It? 2026 Review and 2027 Predictions》，讨论 AI 生成代码的责任归属与署名问题，并回顾 2026 年、预测 2027 年趋势。该条目仅有 2 分且无评论，正文信息极少，实际技术内容需观看视频才能获取。",
+  "key_points": [
+    "主题聚焦 AI 生成代码的责任、署名与问责机制",
+    "内容形式为 2026 年回顾与 2027 年预测的演讲或访谈视频",
+    "Hacker News 上热度极低（2 分、0 评论），缺乏社区讨论与验证",
+    "条目仅提供链接，未包含可分析的技术细节或论据"
+  ],
+  "tags": [
+    "ai-code-generation",
+    "software-engineering",
+    "accountability",
+    "governance",
+    "hacker-news"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-16T17:52:05Z",
+  "collected_at": "2026-12-16T18:30:20Z",
+  "analyzed_at": "2026-12-16T18:30:54Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.youtube.com/watch?v=rhvN4q8rD-s Comments URL: https://news.ycombinator.com/item?id=50923116 Points: 2 # Comments: 0",
+    "pub_date_raw": "Wed, 16 Dec 2026 17:52:05 +0000"
+  }
+}

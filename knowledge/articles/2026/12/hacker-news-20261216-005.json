@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261216-005",
+  "title": "Turn generative AI features off or on",
+  "source": "hacker_news",
+  "source_url": "https://helpx.adobe.com/photoshop/desktop/generative-ai/turn-generative-ai-features-off-or-on.html",
+  "summary": "这是 Adobe Photoshop 桌面版的官方帮助文档，说明如何开启或关闭生成式 AI 功能。该文档本身技术信息量有限，但反映了生成式 AI 正被嵌入主流创意软件，并涉及用户对 AI 功能的控制权与隐私偏好设置，因此在 Hacker News 上引发讨论。",
+  "key_points": [
+    "Adobe 官方文档介绍 Photoshop 桌面版生成式 AI 功能的开关方法。",
+    "体现生成式 AI 已深度集成到主流创意工具中。",
+    "用户可自主控制 AI 功能的启用状态，涉及隐私与偏好设置。",
+    "Hacker News 上该条目热度很低，仅 2 分且无评论。"
+  ],
+  "tags": [
+    "generative-ai",
+    "adobe-photoshop",
+    "privacy",
+    "product-feature",
+    "creative-tools"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-16T18:01:31Z",
+  "collected_at": "2026-12-16T18:30:20Z",
+  "analyzed_at": "2026-12-16T18:30:45Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://helpx.adobe.com/photoshop/desktop/generative-ai/turn-generative-ai-features-off-or-on.html Comments URL: https://news.ycombinator.com/item?id=50923286 Points: 2 # Comments: 0",
+    "pub_date_raw": "Wed, 16 Dec 2026 18:01:31 +0000"
+  }
+}

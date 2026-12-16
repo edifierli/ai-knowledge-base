@@ -1,0 +1,32 @@
+{
+  "id": "hacker-news-20261216-010",
+  "title": "Jeffries releases AI 'bill of rights,' laying out plan to regulate technology",
+  "source": "hacker_news",
+  "source_url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+  "summary": "美国众议院民主党领袖哈基姆·杰弗里斯发布了一份AI“权利法案”，提出对人工智能技术进行监管的政策框架。该提案涉及AI治理原则与立法方向，可能影响美国未来AI监管路径，因此受到科技与政策圈关注。",
+  "key_points": [
+    "杰弗里斯发布AI“权利法案”，提出监管人工智能技术的计划",
+    "该提案属于美国政治层面的AI治理政策框架，而非具体技术方案",
+    "内容可能涉及公民权利保护与AI应用边界等监管原则",
+    "在Hacker News上讨论热度较低（4分、0评论），尚未形成广泛技术社区讨论"
+  ],
+  "tags": [
+    "ai-policy",
+    "ai-regulation",
+    "governance",
+    "us-politics"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-16T17:35:22Z",
+  "collected_at": "2026-12-16T18:30:20Z",
+  "analyzed_at": "2026-12-16T18:31:00Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html Comments URL: https://news.ycombinator.com/item?id=50922849 Points: 4 # Comments: 0",
+    "pub_date_raw": "Wed, 16 Dec 2026 17:35:22 +0000"
+  }
+}

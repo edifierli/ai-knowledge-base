@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261216-002",
+  "title": "Show HN: Notedux MCP – No-login notes for AI agents",
+  "source": "hacker_news",
+  "source_url": "https://mcp.notedux.com/",
+  "summary": "Notedux MCP 是一个面向 AI agent 的免登录笔记服务，通过 MCP 协议让 agent 直接读写笔记，无需账号或鉴权配置。它降低了 agent 接入持久化记忆的门槛，适合快速原型和轻量级上下文存储场景，但免登录设计也带来数据隔离与安全方面的隐忧。",
+  "key_points": [
+    "提供 MCP 接口，AI agent 可直接调用进行笔记读写",
+    "无需注册登录，接入成本极低，适合快速试验",
+    "可作为 agent 的轻量级持久化记忆或上下文存储",
+    "免登录模式可能缺乏数据隔离与访问控制，需谨慎评估",
+    "HN 上关注度很低（1 分、2 条评论），成熟度与生态尚不明确"
+  ],
+  "tags": [
+    "mcp",
+    "agent",
+    "memory",
+    "notes",
+    "tooling"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-16T18:18:29Z",
+  "collected_at": "2026-12-16T18:30:20Z",
+  "analyzed_at": "2026-12-16T18:30:37Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://mcp.notedux.com/ Comments URL: https://news.ycombinator.com/item?id=50923536 Points: 1 # Comments: 2",
+    "pub_date_raw": "Wed, 16 Dec 2026 18:18:29 +0000"
+  }
+}
