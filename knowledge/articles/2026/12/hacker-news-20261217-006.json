@@ -1,0 +1,32 @@
+{
+  "id": "hacker-news-20261217-006",
+  "title": "Best Open Weight AI Models",
+  "source": "hacker_news",
+  "source_url": "https://vercel.com/i/open-weight-ai-models",
+  "summary": "这是一条来自 Hacker News 的链接条目，指向 Vercel 发布的“最佳开放权重 AI 模型”页面，但正文仅包含标题、链接和极少的互动数据（2 分、0 评论），没有实质内容可供分析。该条目本身技术信息量很低，价值主要取决于外部页面是否提供模型对比与选型参考。",
+  "key_points": [
+    "条目指向 Vercel 的开放权重 AI 模型推荐或汇总页面",
+    "来源为 Hacker News，但仅有 2 分且无评论，社区关注度极低",
+    "正文未包含模型列表、评测数据或技术细节，无法验证内容质量",
+    "开放权重模型选型对自托管与成本控制有参考意义，但需查看原页面确认"
+  ],
+  "tags": [
+    "open-weight-models",
+    "llm",
+    "model-selection",
+    "hacker-news"
+  ],
+  "score": 2,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-17T14:15:36Z",
+  "collected_at": "2026-12-17T14:44:40Z",
+  "analyzed_at": "2026-12-17T14:45:22Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://vercel.com/i/open-weight-ai-models Comments URL: https://news.ycombinator.com/item?id=50936031 Points: 2 # Comments: 0",
+    "pub_date_raw": "Thu, 17 Dec 2026 14:15:36 +0000"
+  }
+}

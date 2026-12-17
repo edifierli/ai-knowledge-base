@@ -1,0 +1,32 @@
+{
+  "id": "hacker-news-20261217-003",
+  "title": "LLM Intuition (Pretraining) [video]",
+  "source": "hacker_news",
+  "source_url": "https://www.youtube.com/shorts/yw8LNtuoqcI",
+  "summary": "这是一条 Hacker News 上关于“LLM Intuition (Pretraining)”的 YouTube Shorts 视频链接，内容聚焦大语言模型预训练阶段的直觉性理解。该条目仅有标题和链接，没有正文描述或评论，信息量极少，技术价值有限。",
+  "key_points": [
+    "主题为大语言模型预训练阶段的直觉或原理性讲解",
+    "形式为 YouTube Shorts 短视频，适合快速科普",
+    "Hacker News 上仅 1 分、0 评论，社区关注度极低",
+    "缺少正文描述，无法评估具体技术深度"
+  ],
+  "tags": [
+    "llm",
+    "pretraining",
+    "video",
+    "hacker-news"
+  ],
+  "score": 2,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-17T14:29:14Z",
+  "collected_at": "2026-12-17T14:44:40Z",
+  "analyzed_at": "2026-12-17T14:45:03Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.youtube.com/shorts/yw8LNtuoqcI Comments URL: https://news.ycombinator.com/item?id=50936252 Points: 1 # Comments: 0",
+    "pub_date_raw": "Thu, 17 Dec 2026 14:29:14 +0000"
+  }
+}

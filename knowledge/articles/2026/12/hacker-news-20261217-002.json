@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261217-002",
+  "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+  "source": "hacker_news",
+  "source_url": "https://github.com/openspans/openspans",
+  "summary": "OpenSpans 是一个用 Rust 编写的开源 AI Agent 追踪数据路由工具，可将 OTLP span 经过 PII 脱敏、按目的地采样过滤和 schema 映射后分发到 40 多个可观测性与评测后端。它针对 Agent 可观测性中常见的 schema 不兼容、成本与信号失衡以及提示词泄露问题，提供单二进制、无状态、带队列与熔断的轻量部署方案，对构建生产级 Agent 监控管道的团队有较高参考价值。",
+  "key_points": [
+    "支持将 span 路由到 Langfuse、Braintrust、Datadog、LangSmith、Arize Phoenix、ClickHouse、S3、Kafka 等 40 多个后端。",
+    "内置 PII 脱敏、按目的地采样与过滤、payload 与 schema 映射，解决不同可观测性工具属性与认证约定不一致的问题。",
+    "采用 Rust 实现为无状态单二进制，约 28MB distroless 镜像，具备有界内存队列、优雅关闭、重试与熔断及 Prometheus 指标。",
+    "提供 YAML 配置校验、环境变量与密钥引用，以及 openspans check/test 预览各目的地输出，并配有容器化冒烟测试。",
+    "项目仍处于早期阶段，作者公开征集采样过滤规则与各后端兼容性痛点的反馈。"
+  ],
+  "tags": [
+    "agent",
+    "observability",
+    "rust",
+    "opentelemetry",
+    "llm"
+  ],
+  "score": 7,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-17T14:33:08Z",
+  "collected_at": "2026-12-17T14:44:40Z",
+  "analyzed_at": "2026-12-17T14:45:00Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Hey HN, we're Daniel and Mark. We build distributed systems that deliver market data to funds and trading desks. We built OpenSpans ([ https://github.com/openspans/openspans ]( https://github.com/openspans/openspans )), an open-source router for agent traces. It'll send spans with PII redaction, per-destination sampling/filtering, and payload/schema mapping to 40+ backends (Langfuse, Braintrust, Datadog, LangSmith, Arize Phoenix, ClickHouse, S3, Kafka, Slack, etc.). Why? We/most teams we talked to instrumenting agents bumped into some combination of these issues: • Schema differences: Even when spans arrive as OTLP, every observability/eval tool expects different attributes, batch shapes, or auth conventions. • Cost vs. signal: Sending 100% of noisy/happy-path traces to expensive per-event or per-GB tools gets pricey fast, while dropping failed tool calls or high-cost runs is even less optimal. • PII / prompt leakage: Raw prompts, completions, API keys, emails, or tokens shouldn't go to every destination in the same form, but should be hashed/stripped. How it's put together • Config & validation: YAML config with ${env:...}, ${file:...}, and ${secret:...} references, plus openspans check (with --probe) and openspans test to preview per-destination output before running traffic. • Testing: Real containerized smoke tests against a set of destinations running on the CI. • Written in Rust as a stateless single binary / small container image (~28 MB distroless), with bounded in-memory queues, graceful drain on SIGTERM, per-destination queues/retries/circuit breakers, and Prometheus metrics. What we're looking for feedback on 1. What sampling or filtering rules do you actually wish existed when debugging agent runs? For example: \"keeping whole traces if any child span errors or exceeds cost/latency)\" 2. Which LLM/APM/data sink quirks are the most painful? We personally only used a couple of these, though happy to invest time & energy into making sure that all of them are working well. Repo & quickstart: [ https://github.com/openspans/openspans ]( https://github.com/openspans/openspans ) Comments URL: https://news.ycombinator.com/item?id=50936318 Points: 3 # Comments: 1",
+    "pub_date_raw": "Thu, 17 Dec 2026 14:33:08 +0000"
+  }
+}

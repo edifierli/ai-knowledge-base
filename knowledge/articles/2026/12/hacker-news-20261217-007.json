@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261217-007",
+  "title": "Show HN: PocketCMS – self-hosted CMS where AI fills the editor but never saves",
+  "source": "hacker_news",
+  "source_url": "https://github.com/knz75/PocketCMS",
+  "summary": "PocketCMS 是一个自托管内容管理系统，其核心设计是让 AI 辅助填充编辑器内容，但 AI 永远不能直接保存或发布，最终保存动作必须由人工确认。该设计回应了 AI 生成内容在 CMS 场景中的权限与审核风险，强调人类在发布流程中的最终控制权。",
+  "key_points": [
+    "自托管 CMS，用户可完全掌控部署与数据。",
+    "AI 负责生成或填充编辑器内容，提升写作效率。",
+    "AI 被禁止执行保存操作，发布需人工确认。",
+    "通过权限隔离降低 AI 误发布或越权写入的风险。",
+    "项目以 GitHub 开源形式发布，来自 Hacker News 的 Show HN。"
+  ],
+  "tags": [
+    "cms",
+    "ai-assistant",
+    "self-hosted",
+    "human-in-the-loop",
+    "open-source"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-17T14:13:11Z",
+  "collected_at": "2026-12-17T14:44:40Z",
+  "analyzed_at": "2026-12-17T14:45:27Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://github.com/knz75/PocketCMS Comments URL: https://news.ycombinator.com/item?id=50936009 Points: 2 # Comments: 0",
+    "pub_date_raw": "Thu, 17 Dec 2026 14:13:11 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261217-010",
+  "title": "Show HN: Thencee: A multiplayer interface for team and agent context",
+  "source": "hacker_news",
+  "source_url": "https://www.thencee.com",
+  "summary": "Thencee 是一个面向团队与 AI agent 的多人协作上下文界面，用于在团队内共享记忆、技能、计划和会话。它针对 agent memory 的团队级共享痛点，试图让队友与 agent 共享同一份工作流上下文，从而减少重复沟通并提升协作效率。目前该项目在 Hacker News 上关注度很低（2 分、0 评论），属于早期探索性工具。",
+  "key_points": [
+    "提供团队级共享界面，统一管理记忆、技能、计划与会话四类上下文。",
+    "核心主张是共享工作流上下文可同时解锁队友与 agent 的协作能力。",
+    "由作者与 Pratham 基于长期 agent memory 实践经验构建。",
+    "当前处于早期阶段，HN 上仅 2 分且无评论，社区验证尚不充分。"
+  ],
+  "tags": [
+    "agent-memory",
+    "multi-agent",
+    "team-collaboration",
+    "context-sharing",
+    "ai-tools"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-17T13:54:38Z",
+  "collected_at": "2026-12-17T14:44:40Z",
+  "analyzed_at": "2026-12-17T14:45:37Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "I've worked on agent memory for a while, and kept seeing that sharing workflow context at the team level unblocks both teammates and agents. So I and Pratham built Thencee to share memories, skills, plans and sessions across a team. Comments URL: https://news.ycombinator.com/item?id=50935767 Points: 2 # Comments: 0",
+    "pub_date_raw": "Thu, 17 Dec 2026 13:54:38 +0000"
+  }
+}

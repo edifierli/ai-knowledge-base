@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261217-001",
+  "title": "Ask HN: Who is building solutions powered by AI in health?",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=50936378",
+  "summary": "这是一条 Hacker News 的 Ask HN 讨论帖，发帖人讲述自己用 AI 分析家人病历、研究罕见病（结节病/神经结节病）并质疑医生误诊的个人经历，进而询问有哪些公司在做 AI 驱动的健康分析产品。帖子本身没有技术实现细节，价值在于反映患者侧 AI 医疗分析的真实需求与痛点（病历解读、鉴别诊断、用药相互作用），可作为医疗 AI 创业方向的用户调研素材。",
+  "key_points": [
+    "发帖人用 AI 分析兄弟的影像与病历，提出神经结节病假设，8 个月后被医生证实，挑战了神经外科医生的绝对否定判断。",
+    "强调结节病缺乏直接检测手段、依赖排除法诊断，说明 AI 在鉴别诊断与文献检索上的辅助价值。",
+    "用 AI 梳理母亲的用药与病历，发现降压药可能导致水肿，6 个月后症状出现并被证实，体现用药相互作用分析场景。",
+    "发帖人主动去除 PII 后使用 AI，反映患者侧医疗数据隐私处理的现实约束。",
+    "帖子以提问结尾，征集 AI 健康分析方向的创业公司做法，但当前无评论回复。"
+  ],
+  "tags": [
+    "health-ai",
+    "medical-records",
+    "diagnosis-support",
+    "patient-empowerment",
+    "hn-discussion"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-17T14:38:16Z",
+  "collected_at": "2026-12-17T14:44:40Z",
+  "analyzed_at": "2026-12-17T14:44:56Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "The last two years have been a rollercoaster in my personal life. It all started back in early 2025 when my brother had a seizure. He was taken to a hospital where they did an MRI and discovered 2 tumors in his brain, nodules on lungs, and spots on his spine. The doctors at one hospital told him, they think he has stage 4 lung cancer and to get his affairs in order. Devastated, I started to seek out an understanding. I asked my brother if he was okay with me using AI to analyze his medical records. He said yes, and I made sure to remove any PII from the data I used. I spent ~2 months analyzing his records, researching cancer (Warburg effect, about the mitochondria, fenbendazole and the patent version Mebendazole (https://patents.google.com/patent/US11110079B2/en), and so much more.) Additionally I started to speak to family members about any known medical issues in our family. That's where I learned about Sarcoidosis. After discovering this, I started to ask AI questions about the information and if leans towards Cancer or Sarcoidosis. Doing my very best to ask the questions as to not mislead or nudge AI in either direction. The evidenced was leaning strongly towards Sarcoidosis. I recall asking a neurosurgeon at a prestigious hospital of neuroscience if it's possible that my brother could have neurosarcoidosis. His answer \"No, 100% impossible.\" He was saying this because of the location where the tumors were discovered. According to my research and medical papers, this answer was false. In chronic cases of Neurosarcoidosis, Granuloma can form inside the brain; not just on the blood brain barrier. Fast forward 8 months, the doctors confirmed my belief. See, there's no test you can do now to determine if you have Sarcoidosis. It's a process of elimination. This week I've been doing research for my mom around her health and medical records and I'm discovering not only medication to speak to her doctor about, but questions around her health that seem to be misdiagnosed. AI has allowed me to look at her health holistically and understand how medications interact with each other, her body, etc. For instance, her blood pressure medication I discovered a while back could cause edema (leg swelling) and I mentioned this to her. 6 months later her legs started to swell. We went to urgent care and the doctor there thought it was a major heart problem. Turned out to be the blood pressure medication. So I'm curious how people are building companies in this space. How are you using AI for health analysis? Comments URL: https://news.ycombinator.com/item?id=50936378 Points: 1 # Comments: 0",
+    "pub_date_raw": "Thu, 17 Dec 2026 14:38:16 +0000"
+  }
+}

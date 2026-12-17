@@ -1,0 +1,32 @@
+{
+  "id": "hacker-news-20261217-008",
+  "title": "South Korea is offering free AI agents",
+  "source": "hacker_news",
+  "source_url": "https://all.adot.ai/",
+  "summary": "该条目是 Hacker News 上关于韩国提供免费 AI 智能体服务的链接帖，指向 all.adot.ai，但正文仅含标题、链接和极少的互动数据，缺少具体技术细节。其价值在于提示可能存在由政府或机构推动的免费 AI Agent 公共服务，值得关注其可用性、开放范围与合规性，但当前信息不足以评估技术实现。",
+  "key_points": [
+    "标题称韩国正在提供免费 AI 智能体，指向 all.adot.ai 站点。",
+    "来源为 Hacker News，仅 3 分、1 条评论，社区关注度很低。",
+    "正文未提供模型、接口、使用限制或数据政策等关键信息。",
+    "若属实，可能反映 AI Agent 的公共服务化与区域政策动向。"
+  ],
+  "tags": [
+    "ai-agents",
+    "korea",
+    "public-service",
+    "hacker-news"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-17T14:03:29Z",
+  "collected_at": "2026-12-17T14:44:40Z",
+  "analyzed_at": "2026-12-17T14:45:31Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://all.adot.ai/ Comments URL: https://news.ycombinator.com/item?id=50935889 Points: 3 # Comments: 1",
+    "pub_date_raw": "Thu, 17 Dec 2026 14:03:29 +0000"
+  }
+}

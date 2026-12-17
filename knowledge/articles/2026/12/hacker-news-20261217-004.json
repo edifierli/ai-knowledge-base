@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261217-004",
+  "title": "AI Factories: It's Time to Rethink the Cloud-HPC Divide",
+  "source": "hacker_news",
+  "source_url": "https://cacm.acm.org/research/ai-factories-its-time-to-rethink-the-cloud-hpc-divide/",
+  "summary": "这是 ACM Communications 上的一篇研究文章，讨论“AI 工厂”兴起后云计算与高性能计算（HPC）之间传统界限的模糊化，主张重新思考两者的分工与融合。文章对大规模 AI 训练与推理基础设施的架构设计、资源调度和运营模式具有参考价值，但当前 HN 讨论热度很低。",
+  "key_points": [
+    "文章指出 AI 工厂的负载特征同时具备云计算的弹性与 HPC 的紧耦合高性能需求，传统二分法已不适用。",
+    "主张在调度、网络、存储与运维层面融合云与 HPC 的最佳实践，而非二选一。",
+    "涉及大规模 GPU 集群的资源利用率、互连网络和能效等基础设施关键议题。",
+    "来源为 ACM Communications 研究栏目，属观点/综述类内容，HN 上仅 1 分、0 评论，社区关注度低。"
+  ],
+  "tags": [
+    "ai-infrastructure",
+    "hpc",
+    "cloud-computing",
+    "gpu-clusters",
+    "systems"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-17T14:25:07Z",
+  "collected_at": "2026-12-17T14:44:40Z",
+  "analyzed_at": "2026-12-17T14:45:09Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://cacm.acm.org/research/ai-factories-its-time-to-rethink-the-cloud-hpc-divide/ Comments URL: https://news.ycombinator.com/item?id=50936186 Points: 1 # Comments: 0",
+    "pub_date_raw": "Thu, 17 Dec 2026 14:25:07 +0000"
+  }
+}

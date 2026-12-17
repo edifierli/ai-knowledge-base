@@ -1,0 +1,142 @@
+[
+  {
+    "source": "hacker_news",
+    "title": "Ask HN: Who is building solutions powered by AI in health?",
+    "source_url": "https://news.ycombinator.com/item?id=50936378",
+    "content": "The last two years have been a rollercoaster in my personal life. It all started back in early 2025 when my brother had a seizure. He was taken to a hospital where they did an MRI and discovered 2 tumors in his brain, nodules on lungs, and spots on his spine. The doctors at one hospital told him, they think he has stage 4 lung cancer and to get his affairs in order. Devastated, I started to seek out an understanding. I asked my brother if he was okay with me using AI to analyze his medical records. He said yes, and I made sure to remove any PII from the data I used. I spent ~2 months analyzing his records, researching cancer (Warburg effect, about the mitochondria, fenbendazole and the patent version Mebendazole (https://patents.google.com/patent/US11110079B2/en), and so much more.) Additionally I started to speak to family members about any known medical issues in our family. That's where I learned about Sarcoidosis. After discovering this, I started to ask AI questions about the information and if leans towards Cancer or Sarcoidosis. Doing my very best to ask the questions as to not mislead or nudge AI in either direction. The evidenced was leaning strongly towards Sarcoidosis. I recall asking a neurosurgeon at a prestigious hospital of neuroscience if it's possible that my brother could have neurosarcoidosis. His answer \"No, 100% impossible.\" He was saying this because of the location where the tumors were discovered. According to my research and medical papers, this answer was false. In chronic cases of Neurosarcoidosis, Granuloma can form inside the brain; not just on the blood brain barrier. Fast forward 8 months, the doctors confirmed my belief. See, there's no test you can do now to determine if you have Sarcoidosis. It's a process of elimination. This week I've been doing research for my mom around her health and medical records and I'm discovering not only medication to speak to her doctor about, but questions around her health that seem to be misdiagnosed. AI has allowed me to look at her health holistically and understand how medications interact with each other, her body, etc. For instance, her blood pressure medication I discovered a while back could cause edema (leg swelling) and I mentioned this to her. 6 months later her legs started to swell. We went to urgent care and the doctor there thought it was a major heart problem. Turned out to be the blood pressure medication. So I'm curious how people are building companies in this space. How are you using AI for health analysis? Comments URL: https://news.ycombinator.com/item?id=50936378 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-17T14:38:16Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "The last two years have been a rollercoaster in my personal life. It all started back in early 2025 when my brother had a seizure. He was taken to a hospital where they did an MRI and discovered 2 tumors in his brain, nodules on lungs, and spots on his spine. The doctors at one hospital told him, they think he has stage 4 lung cancer and to get his affairs in order. Devastated, I started to seek out an understanding. I asked my brother if he was okay with me using AI to analyze his medical records. He said yes, and I made sure to remove any PII from the data I used. I spent ~2 months analyzing his records, researching cancer (Warburg effect, about the mitochondria, fenbendazole and the patent version Mebendazole (https://patents.google.com/patent/US11110079B2/en), and so much more.) Additionally I started to speak to family members about any known medical issues in our family. That's where I learned about Sarcoidosis. After discovering this, I started to ask AI questions about the information and if leans towards Cancer or Sarcoidosis. Doing my very best to ask the questions as to not mislead or nudge AI in either direction. The evidenced was leaning strongly towards Sarcoidosis. I recall asking a neurosurgeon at a prestigious hospital of neuroscience if it's possible that my brother could have neurosarcoidosis. His answer \"No, 100% impossible.\" He was saying this because of the location where the tumors were discovered. According to my research and medical papers, this answer was false. In chronic cases of Neurosarcoidosis, Granuloma can form inside the brain; not just on the blood brain barrier. Fast forward 8 months, the doctors confirmed my belief. See, there's no test you can do now to determine if you have Sarcoidosis. It's a process of elimination. This week I've been doing research for my mom around her health and medical records and I'm discovering not only medication to speak to her doctor about, but questions around her health that seem to be misdiagnosed. AI has allowed me to look at her health holistically and understand how medications interact with each other, her body, etc. For instance, her blood pressure medication I discovered a while back could cause edema (leg swelling) and I mentioned this to her. 6 months later her legs started to swell. We went to urgent care and the doctor there thought it was a major heart problem. Turned out to be the blood pressure medication. So I'm curious how people are building companies in this space. How are you using AI for health analysis? Comments URL: https://news.ycombinator.com/item?id=50936378 Points: 1 # Comments: 0",
+      "pub_date_raw": "Thu, 17 Dec 2026 14:38:16 +0000"
+    },
+    "collected_at": "2026-12-17T14:44:40Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+    "source_url": "https://github.com/openspans/openspans",
+    "content": "Hey HN, we're Daniel and Mark. We build distributed systems that deliver market data to funds and trading desks. We built OpenSpans ([ https://github.com/openspans/openspans ]( https://github.com/openspans/openspans )), an open-source router for agent traces. It'll send spans with PII redaction, per-destination sampling/filtering, and payload/schema mapping to 40+ backends (Langfuse, Braintrust, Datadog, LangSmith, Arize Phoenix, ClickHouse, S3, Kafka, Slack, etc.). Why? We/most teams we talked to instrumenting agents bumped into some combination of these issues: • Schema differences: Even when spans arrive as OTLP, every observability/eval tool expects different attributes, batch shapes, or auth conventions. • Cost vs. signal: Sending 100% of noisy/happy-path traces to expensive per-event or per-GB tools gets pricey fast, while dropping failed tool calls or high-cost runs is even less optimal. • PII / prompt leakage: Raw prompts, completions, API keys, emails, or tokens shouldn't go to every destination in the same form, but should be hashed/stripped. How it's put together • Config & validation: YAML config with ${env:...}, ${file:...}, and ${secret:...} references, plus openspans check (with --probe) and openspans test to preview per-destination output before running traffic. • Testing: Real containerized smoke tests against a set of destinations running on the CI. • Written in Rust as a stateless single binary / small container image (~28 MB distroless), with bounded in-memory queues, graceful drain on SIGTERM, per-destination queues/retries/circuit breakers, and Prometheus metrics. What we're looking for feedback on 1. What sampling or filtering rules do you actually wish existed when debugging agent runs? For example: \"keeping whole traces if any child span errors or exceeds cost/latency)\" 2. Which LLM/APM/data sink quirks are the most painful? We personally only used a couple of these, though happy to invest time & energy into making sure that all of them are working well. Repo & quickstart: [ https://github.com/openspans/openspans ]( https://github.com/openspans/openspans ) Comments URL: https://news.ycombinator.com/item?id=50936318 Points: 3 # Comments: 1",
+    "language": "en",
+    "published_at": "2026-12-17T14:33:08Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Hey HN, we're Daniel and Mark. We build distributed systems that deliver market data to funds and trading desks. We built OpenSpans ([ https://github.com/openspans/openspans ]( https://github.com/openspans/openspans )), an open-source router for agent traces. It'll send spans with PII redaction, per-destination sampling/filtering, and payload/schema mapping to 40+ backends (Langfuse, Braintrust, Datadog, LangSmith, Arize Phoenix, ClickHouse, S3, Kafka, Slack, etc.). Why? We/most teams we talked to instrumenting agents bumped into some combination of these issues: • Schema differences: Even when spans arrive as OTLP, every observability/eval tool expects different attributes, batch shapes, or auth conventions. • Cost vs. signal: Sending 100% of noisy/happy-path traces to expensive per-event or per-GB tools gets pricey fast, while dropping failed tool calls or high-cost runs is even less optimal. • PII / prompt leakage: Raw prompts, completions, API keys, emails, or tokens shouldn't go to every destination in the same form, but should be hashed/stripped. How it's put together • Config & validation: YAML config with ${env:...}, ${file:...}, and ${secret:...} references, plus openspans check (with --probe) and openspans test to preview per-destination output before running traffic. • Testing: Real containerized smoke tests against a set of destinations running on the CI. • Written in Rust as a stateless single binary / small container image (~28 MB distroless), with bounded in-memory queues, graceful drain on SIGTERM, per-destination queues/retries/circuit breakers, and Prometheus metrics. What we're looking for feedback on 1. What sampling or filtering rules do you actually wish existed when debugging agent runs? For example: \"keeping whole traces if any child span errors or exceeds cost/latency)\" 2. Which LLM/APM/data sink quirks are the most painful? We personally only used a couple of these, though happy to invest time & energy into making sure that all of them are working well. Repo & quickstart: [ https://github.com/openspans/openspans ]( https://github.com/openspans/openspans ) Comments URL: https://news.ycombinator.com/item?id=50936318 Points: 3 # Comments: 1",
+      "pub_date_raw": "Thu, 17 Dec 2026 14:33:08 +0000"
+    },
+    "collected_at": "2026-12-17T14:44:40Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "LLM Intuition (Pretraining) [video]",
+    "source_url": "https://www.youtube.com/shorts/yw8LNtuoqcI",
+    "content": "Article URL: https://www.youtube.com/shorts/yw8LNtuoqcI Comments URL: https://news.ycombinator.com/item?id=50936252 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-17T14:29:14Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://www.youtube.com/shorts/yw8LNtuoqcI Comments URL: https://news.ycombinator.com/item?id=50936252 Points: 1 # Comments: 0",
+      "pub_date_raw": "Thu, 17 Dec 2026 14:29:14 +0000"
+    },
+    "collected_at": "2026-12-17T14:44:40Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "AI Factories: It's Time to Rethink the Cloud-HPC Divide",
+    "source_url": "https://cacm.acm.org/research/ai-factories-its-time-to-rethink-the-cloud-hpc-divide/",
+    "content": "Article URL: https://cacm.acm.org/research/ai-factories-its-time-to-rethink-the-cloud-hpc-divide/ Comments URL: https://news.ycombinator.com/item?id=50936186 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-17T14:25:07Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://cacm.acm.org/research/ai-factories-its-time-to-rethink-the-cloud-hpc-divide/ Comments URL: https://news.ycombinator.com/item?id=50936186 Points: 1 # Comments: 0",
+      "pub_date_raw": "Thu, 17 Dec 2026 14:25:07 +0000"
+    },
+    "collected_at": "2026-12-17T14:44:40Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Hardwired Chips Might Pause AI Training",
+    "source_url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+    "content": "Article URL: https://spectrum.ieee.org/hardwired-pause-ai-frontier-models Comments URL: https://news.ycombinator.com/item?id=50936141 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-17T14:22:48Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://spectrum.ieee.org/hardwired-pause-ai-frontier-models Comments URL: https://news.ycombinator.com/item?id=50936141 Points: 1 # Comments: 0",
+      "pub_date_raw": "Thu, 17 Dec 2026 14:22:48 +0000"
+    },
+    "collected_at": "2026-12-17T14:44:40Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Best Open Weight AI Models",
+    "source_url": "https://vercel.com/i/open-weight-ai-models",
+    "content": "Article URL: https://vercel.com/i/open-weight-ai-models Comments URL: https://news.ycombinator.com/item?id=50936031 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-17T14:15:36Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://vercel.com/i/open-weight-ai-models Comments URL: https://news.ycombinator.com/item?id=50936031 Points: 2 # Comments: 0",
+      "pub_date_raw": "Thu, 17 Dec 2026 14:15:36 +0000"
+    },
+    "collected_at": "2026-12-17T14:44:40Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: PocketCMS – self-hosted CMS where AI fills the editor but never saves",
+    "source_url": "https://github.com/knz75/PocketCMS",
+    "content": "Article URL: https://github.com/knz75/PocketCMS Comments URL: https://news.ycombinator.com/item?id=50936009 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-17T14:13:11Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://github.com/knz75/PocketCMS Comments URL: https://news.ycombinator.com/item?id=50936009 Points: 2 # Comments: 0",
+      "pub_date_raw": "Thu, 17 Dec 2026 14:13:11 +0000"
+    },
+    "collected_at": "2026-12-17T14:44:40Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "South Korea is offering free AI agents",
+    "source_url": "https://all.adot.ai/",
+    "content": "Article URL: https://all.adot.ai/ Comments URL: https://news.ycombinator.com/item?id=50935889 Points: 3 # Comments: 1",
+    "language": "en",
+    "published_at": "2026-12-17T14:03:29Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://all.adot.ai/ Comments URL: https://news.ycombinator.com/item?id=50935889 Points: 3 # Comments: 1",
+      "pub_date_raw": "Thu, 17 Dec 2026 14:03:29 +0000"
+    },
+    "collected_at": "2026-12-17T14:44:40Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Programmers in crisis about AI coding",
+    "source_url": "https://justin.searls.co/takes/2026-12-09-20h59m50s/",
+    "content": "Article URL: https://justin.searls.co/takes/2026-12-09-20h59m50s/ Comments URL: https://news.ycombinator.com/item?id=50935804 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-17T13:57:42Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://justin.searls.co/takes/2026-12-09-20h59m50s/ Comments URL: https://news.ycombinator.com/item?id=50935804 Points: 1 # Comments: 0",
+      "pub_date_raw": "Thu, 17 Dec 2026 13:57:42 +0000"
+    },
+    "collected_at": "2026-12-17T14:44:40Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Thencee: A multiplayer interface for team and agent context",
+    "source_url": "https://www.thencee.com",
+    "content": "I've worked on agent memory for a while, and kept seeing that sharing workflow context at the team level unblocks both teammates and agents. So I and Pratham built Thencee to share memories, skills, plans and sessions across a team. Comments URL: https://news.ycombinator.com/item?id=50935767 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-17T13:54:38Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "I've worked on agent memory for a while, and kept seeing that sharing workflow context at the team level unblocks both teammates and agents. So I and Pratham built Thencee to share memories, skills, plans and sessions across a team. Comments URL: https://news.ycombinator.com/item?id=50935767 Points: 2 # Comments: 0",
+      "pub_date_raw": "Thu, 17 Dec 2026 13:54:38 +0000"
+    },
+    "collected_at": "2026-12-17T14:44:40Z"
+  }
+]

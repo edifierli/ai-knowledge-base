@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261217-009",
+  "title": "Programmers in crisis about AI coding",
+  "source": "hacker_news",
+  "source_url": "https://justin.searls.co/takes/2026-12-09-20h59m50s/",
+  "summary": "这是一条 Hacker News 上的低热度讨论帖，标题为“程序员对 AI 编程感到危机”，指向 Justin Searls 的一篇短文，但正文仅包含链接与元数据，没有实质内容。它反映了开发者社区对 AI 辅助编码冲击职业身份与工作方式的持续焦虑，属于行业情绪与观点类话题，技术信息密度较低。",
+  "key_points": [
+    "标题指向程序员群体因 AI 编程工具普及而产生的职业危机感讨论",
+    "来源为 Hacker News，但仅 1 分、0 评论，几乎无社区讨论热度",
+    "正文只有文章链接与评论链接，缺少可分析的技术细节或论据",
+    "话题属于 AI 对软件工程职业影响的观点类内容，而非具体技术方案"
+  ],
+  "tags": [
+    "ai-coding",
+    "developer-experience",
+    "career",
+    "hacker-news",
+    "opinion"
+  ],
+  "score": 2,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-17T13:57:42Z",
+  "collected_at": "2026-12-17T14:44:40Z",
+  "analyzed_at": "2026-12-17T14:45:34Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://justin.searls.co/takes/2026-12-09-20h59m50s/ Comments URL: https://news.ycombinator.com/item?id=50935804 Points: 1 # Comments: 0",
+    "pub_date_raw": "Thu, 17 Dec 2026 13:57:42 +0000"
+  }
+}

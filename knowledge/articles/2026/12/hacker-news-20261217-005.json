@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261217-005",
+  "title": "Hardwired Chips Might Pause AI Training",
+  "source": "hacker_news",
+  "source_url": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+  "summary": "该条目指向 IEEE Spectrum 一篇关于在芯片硬件层面实现“暂停”机制以约束前沿 AI 模型训练的文章，讨论通过硬连线（hardwired）设计让训练过程可被外部强制中断。其重要性在于把 AI 安全治理从软件与政策层面下沉到硬件供应链，可能影响未来算力基础设施的合规设计。",
+  "key_points": [
+    "提出在芯片中硬连线暂停功能，使前沿模型训练可被强制中止",
+    "将 AI 安全控制从软件/政策层延伸到硬件与供应链层",
+    "涉及算力基础设施的合规与治理设计，可能影响芯片厂商与监管方",
+    "属于概念性/政策讨论，尚无明确工程实现细节"
+  ],
+  "tags": [
+    "ai-safety",
+    "hardware",
+    "ai-governance",
+    "chips",
+    "frontier-models"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-17T14:22:48Z",
+  "collected_at": "2026-12-17T14:44:40Z",
+  "analyzed_at": "2026-12-17T14:45:16Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://spectrum.ieee.org/hardwired-pause-ai-frontier-models Comments URL: https://news.ycombinator.com/item?id=50936141 Points: 1 # Comments: 0",
+    "pub_date_raw": "Thu, 17 Dec 2026 14:22:48 +0000"
+  }
+}
