@@ -1,0 +1,50 @@
+{
+  "id": "github-trending-20261218-003",
+  "title": "Snailclimb/JavaGuide",
+  "source": "github_trending",
+  "source_url": "https://github.com/Snailclimb/JavaGuide",
+  "summary": "JavaGuide 是一个面向 Java 与后端通用面试的开源知识库，内容覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发。它把面试准备与工程实践知识系统化整理，并新增 agent、MCP、Spring AI、上下文工程等主题，对求职者和后端工程师具有较高的参考价值。",
+  "key_points": [
+    "覆盖 Java 面试与后端通用面试的核心知识体系，包括计算机基础、数据库、分布式和高并发。",
+    "包含系统设计以及 AI 应用开发相关内容，并涉及 agent、MCP、Spring AI 和上下文工程等新主题。",
+    "以开源仓库形式持续维护，适合作为面试复习与工程知识查阅的集中入口。",
+    "主题标签涵盖 MySQL、Redis、Redisson 等常见后端技术栈，实用性强。"
+  ],
+  "tags": [
+    "java",
+    "interview",
+    "backend",
+    "system-design",
+    "ai-agent"
+  ],
+  "score": 8,
+  "status": "draft",
+  "language": "zh-CN",
+  "published_at": "2026-12-17T05:20:03Z",
+  "collected_at": "2026-12-18T14:30:01Z",
+  "analyzed_at": "2026-12-18T14:31:59Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 159917,
+    "forks": 46054,
+    "language": "JavaScript",
+    "topics": [
+      "agent",
+      "ai",
+      "context-engineering",
+      "deepseek",
+      "interview",
+      "java",
+      "mcp",
+      "mysql",
+      "redis",
+      "redisson",
+      "skills",
+      "springai",
+      "system-design"
+    ],
+    "github_id": 132464395,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}

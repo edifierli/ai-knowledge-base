@@ -1,0 +1,57 @@
+{
+  "id": "github-trending-20261218-006",
+  "title": "langchain-ai/langchain",
+  "source": "github_trending",
+  "source_url": "https://github.com/langchain-ai/langchain",
+  "summary": "LangChain 是开源的大模型应用与智能体工程平台，提供 Python/TypeScript 框架，用于构建基于 LLM 的 Agent、RAG 与多智能体系统。它整合 OpenAI、Anthropic、Gemini 等模型生态，并配套 LangGraph 等编排能力，是企业级生成式 AI 应用开发的重要基础设施。",
+  "key_points": [
+    "定位为 agent engineering platform，覆盖智能体开发全流程",
+    "支持 Python 与 TypeScript 双语言，适配 OpenAI、Anthropic、Gemini 等主流模型",
+    "提供 RAG、多智能体编排与 LangGraph 等核心能力",
+    "面向企业级生成式 AI 应用，社区活跃且生态成熟"
+  ],
+  "tags": [
+    "llm",
+    "agent",
+    "rag",
+    "framework",
+    "open-source"
+  ],
+  "score": 9,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-18T14:19:04Z",
+  "collected_at": "2026-12-18T14:30:01Z",
+  "analyzed_at": "2026-12-18T14:32:03Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 150942,
+    "forks": 25327,
+    "language": "Python",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "chatgpt",
+      "deepagents",
+      "enterprise",
+      "framework",
+      "gemini",
+      "generative-ai",
+      "langchain",
+      "langgraph",
+      "llm",
+      "multiagent",
+      "open-source",
+      "openai",
+      "pydantic",
+      "python",
+      "rag",
+      "typescript"
+    ],
+    "github_id": 552661142,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}

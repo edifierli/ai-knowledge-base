@@ -1,0 +1,57 @@
+{
+  "id": "github-trending-20261218-002",
+  "title": "langgenius/dify",
+  "source": "github_trending",
+  "source_url": "https://github.com/langgenius/dify",
+  "summary": "Dify 是 langgenius 开源的 AI 应用开发平台，支持在统一协作工作区中构建 Agentic 工作流与 RAG 流水线，并兼容多种大模型与工具。它提供低代码/无代码编排能力，可部署在云端、VPC 或自托管环境，帮助团队从原型快速推进到生产而无需重建技术栈。该项目在 GitHub 趋势榜上热度较高，是当前 LLM 应用工程化领域的重要基础设施之一。",
+  "key_points": [
+    "支持 Agentic 工作流与 RAG 流水线的可视化编排，降低 AI 应用开发门槛",
+    "兼容 OpenAI、Claude、DeepSeek、GPT 等多种模型及 MCP 等工具生态",
+    "提供低代码/无代码能力，适合业务人员与开发者协作构建应用",
+    "支持云端、VPC 与自托管多种部署方式，便于从原型平滑过渡到生产",
+    "基于 Python 与 Next.js 构建，社区活跃且处于 GitHub 趋势榜前列"
+  ],
+  "tags": [
+    "llm",
+    "agent",
+    "rag",
+    "workflow",
+    "low-code"
+  ],
+  "score": 9,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-18T14:01:23Z",
+  "collected_at": "2026-12-18T14:30:01Z",
+  "analyzed_at": "2026-12-18T14:31:57Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 163279,
+    "forks": 25887,
+    "language": "Python",
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "agentic-framework",
+      "agentic-workflow",
+      "ai",
+      "automation",
+      "claude",
+      "deepseek",
+      "genai",
+      "gpt",
+      "llm",
+      "low-code",
+      "mcp",
+      "nextjs",
+      "no-code",
+      "openai",
+      "python",
+      "skills",
+      "workflow"
+    ],
+    "github_id": 626805178,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}

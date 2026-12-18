@@ -1,0 +1,36 @@
+{
+  "id": "github-trending-20261218-004",
+  "title": "anthropics/claude-code",
+  "source": "github_trending",
+  "source_url": "https://github.com/anthropics/claude-code",
+  "summary": "Anthropic 官方开源的 Claude Code 是一个运行在终端中的智能体编程工具，能够理解代码库并通过自然语言指令执行常规任务、解释复杂代码和处理 Git 工作流。它代表了 AI 编程助手从 IDE 插件向终端原生 agent 的演进，对开发者工具链和 agent 工程实践具有较高参考价值。",
+  "key_points": [
+    "终端原生的 agentic 编程工具，通过自然语言驱动代码任务",
+    "可理解整个代码库上下文，支持解释复杂代码与执行常规开发任务",
+    "内置 Git 工作流处理能力，覆盖提交、分支等常见操作",
+    "由 Anthropic 官方维护，是 Claude 在编码场景的官方落地形态"
+  ],
+  "tags": [
+    "coding-agent",
+    "claude",
+    "cli",
+    "developer-tools",
+    "git"
+  ],
+  "score": 8,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-18T13:55:55Z",
+  "collected_at": "2026-12-18T14:30:01Z",
+  "analyzed_at": "2026-12-18T14:32:00Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 159573,
+    "forks": 24774,
+    "language": "TypeScript",
+    "topics": [],
+    "github_id": 937253475,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}

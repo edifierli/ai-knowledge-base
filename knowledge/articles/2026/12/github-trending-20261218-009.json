@@ -1,0 +1,43 @@
+{
+  "id": "github-trending-20261218-009",
+  "title": "garrytan/gstack",
+  "source": "github_trending",
+  "source_url": "https://github.com/garrytan/gstack",
+  "summary": "gstack 是面向 Claude Code 等编码智能体的工程化工具集，聚焦让智能体生成的代码可被信任：提供代码审查、QA、破坏性命令防护，以及自带证据的 PR 流程。它针对 AI 编码代理落地时最突出的风险——不可控的破坏性操作与缺乏可验证证据——给出可复用的技能与工作流，对提升 agent 编码的生产可用性有实际价值。",
+  "key_points": [
+    "提供代码审查与 QA 能力，用于校验智能体生成的代码质量。",
+    "内置破坏性命令防护，降低 agent 误执行危险操作的风险。",
+    "PR 流程要求携带自身证据，使变更可追溯、可验证。",
+    "以 agent-skills 形式适配 Claude Code、Codex 等多种编码智能体。",
+    "主题聚焦 AI 智能体工程化落地，而非模型本身能力。"
+  ],
+  "tags": [
+    "ai-agents",
+    "claude-code",
+    "code-review",
+    "agent-skills",
+    "devtools"
+  ],
+  "score": 7,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-18T14:29:29Z",
+  "collected_at": "2026-12-18T14:30:01Z",
+  "analyzed_at": "2026-12-18T14:32:07Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 144777,
+    "forks": 21467,
+    "language": "TypeScript",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "code-review",
+      "codex"
+    ],
+    "github_id": 1179264259,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}

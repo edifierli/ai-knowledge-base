@@ -1,0 +1,46 @@
+{
+  "id": "github-trending-20261218-010",
+  "title": "VoltAgent/awesome-design-md",
+  "source": "github_trending",
+  "source_url": "https://github.com/VoltAgent/awesome-design-md",
+  "summary": "VoltAgent/awesome-design-md 是一个 GitHub 上的 awesome 列表，收集了针对主流品牌设计系统的 DESIGN.md 文件分析。用户可将这些文件放入项目，让编码智能体据此生成风格匹配的 UI。它把设计系统知识以 Markdown 形式提供给 AI 编程工具，属于 vibe coding 与设计令牌落地的实用资源。",
+  "key_points": [
+    "收录多个流行品牌设计系统的 DESIGN.md 分析文件，可直接复用。",
+    "核心用途是让编码智能体读取设计规范并生成风格一致的界面。",
+    "覆盖 design-system、design-tokens、figma、landing-page 等主题。",
+    "面向 vibe coding / vibe design 场景，降低 AI 生成 UI 的风格偏差。"
+  ],
+  "tags": [
+    "design-system",
+    "design-tokens",
+    "coding-agent",
+    "awesome-list",
+    "vibe-coding"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-11T11:18:58Z",
+  "collected_at": "2026-12-18T14:30:01Z",
+  "analyzed_at": "2026-12-18T14:32:08Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 142319,
+    "forks": 15366,
+    "language": null,
+    "topics": [
+      "awesome-list",
+      "design-md",
+      "design-system",
+      "design-tokens",
+      "figma",
+      "landing-page",
+      "vibe-coding",
+      "vibe-design",
+      "vibecoding"
+    ],
+    "github_id": 1197515131,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}

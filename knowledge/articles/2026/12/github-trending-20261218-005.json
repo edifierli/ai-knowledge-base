@@ -1,0 +1,43 @@
+{
+  "id": "github-trending-20261218-005",
+  "title": "langflow-ai/langflow",
+  "source": "github_trending",
+  "source_url": "https://github.com/langflow-ai/langflow",
+  "summary": "Langflow 是一个用于构建和部署 AI 智能体与工作流的开源可视化工具，基于 React Flow 提供拖拽式编排界面，支持 ChatGPT、大语言模型和多智能体场景。它降低了 AI 应用开发门槛，适合快速原型设计与生产部署，是当前 GitHub 上热度较高的生成式 AI 开发框架之一。",
+  "key_points": [
+    "提供可视化拖拽界面，用于编排 AI 智能体与工作流",
+    "支持 ChatGPT、大语言模型及多智能体协作等生成式 AI 场景",
+    "基于 React Flow 构建，便于扩展节点与自定义流程",
+    "定位为构建与部署一体化工具，兼顾原型验证与生产使用"
+  ],
+  "tags": [
+    "agents",
+    "llm",
+    "workflow",
+    "visual-programming",
+    "generative-ai"
+  ],
+  "score": 8,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-18T14:17:14Z",
+  "collected_at": "2026-12-18T14:30:01Z",
+  "analyzed_at": "2026-12-18T14:32:01Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 157373,
+    "forks": 10515,
+    "language": "Python",
+    "topics": [
+      "agents",
+      "chatgpt",
+      "generative-ai",
+      "large-language-models",
+      "multiagent",
+      "react-flow"
+    ],
+    "github_id": 599320067,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}

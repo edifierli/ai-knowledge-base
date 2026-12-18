@@ -1,0 +1,57 @@
+{
+  "id": "github-trending-20261218-008",
+  "title": "x1xhlol/system-prompts-and-models-of-ai-tools",
+  "source": "github_trending",
+  "source_url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
+  "summary": "该仓库汇总了 Cursor、Claude Code、Devin、Windsurf、v0、Perplexity 等数十款 AI 编程与 Agent 产品的系统提示词、内部工具及模型信息。它揭示了主流 AI 工具如何通过提示词工程约束模型行为、编排工具调用，对研究 Agent 设计模式、提示词安全与产品逆向分析具有较高参考价值。",
+  "key_points": [
+    "覆盖 Cursor、Claude Code、Devin、Windsurf、v0、Perplexity 等 30 余款主流 AI 工具的系统提示词。",
+    "内容包含系统提示词、内部工具定义与模型配置，可用于对比不同产品的 Agent 编排策略。",
+    "为提示词工程、Agent 架构研究与提示词注入/泄露安全分析提供一手素材。",
+    "属于社区整理的开源情报集合，可能涉及厂商未公开的内部实现，使用时需注意合规与时效性。"
+  ],
+  "tags": [
+    "system-prompts",
+    "ai-agents",
+    "prompt-engineering",
+    "coding-assistant",
+    "open-source"
+  ],
+  "score": 8,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-10-12T15:19:01Z",
+  "collected_at": "2026-12-18T14:30:01Z",
+  "analyzed_at": "2026-12-18T14:32:05Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 145221,
+    "forks": 34554,
+    "language": null,
+    "topics": [
+      "ai",
+      "bolt",
+      "cluely",
+      "copilot",
+      "cursor",
+      "cursorai",
+      "devin",
+      "github-copilot",
+      "lovable",
+      "open-source",
+      "perplexity",
+      "replit",
+      "system-prompts",
+      "trae",
+      "trae-ai",
+      "trae-ide",
+      "v0",
+      "vscode",
+      "windsurf",
+      "windsurf-ai"
+    ],
+    "github_id": 943398999,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}

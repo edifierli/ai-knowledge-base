@@ -1,0 +1,37 @@
+{
+  "id": "github-trending-20261218-001",
+  "title": "msitarzewski/agency-agents",
+  "source": "github_trending",
+  "source_url": "https://github.com/msitarzewski/agency-agents",
+  "summary": "这是一个 GitHub 上的多智能体角色库项目，提供从“前端巫师”到“Reddit 社区运营”等各类带有人格设定、工作流程和交付物的专业化 AI agent 定义。其价值在于把通用大模型包装成可复用的岗位化专家，便于团队快速搭建分工明确的 AI 代理体系，属于 agent 编排与提示词工程方向的实用参考。",
+  "key_points": [
+    "项目以角色化 agent 为核心，每个 agent 具备独立人格、流程与预期交付物。",
+    "覆盖前端开发、社区运营、创意注入、现实校验等多种职能，强调岗位分工。",
+    "定位为“开箱即用的完整 AI 机构”，适合作为多智能体协作的模板与灵感来源。",
+    "内容偏提示词与角色设计层面，实际效果依赖底层模型与编排框架。",
+    "来自 GitHub Trending，反映社区对角色化 agent 模板的关注度上升。"
+  ],
+  "tags": [
+    "agent",
+    "multi-agent",
+    "prompt-engineering",
+    "llm",
+    "github-trending"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-03T17:06:38Z",
+  "collected_at": "2026-12-18T14:30:01Z",
+  "analyzed_at": "2026-12-18T14:31:55Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "stars": 176770,
+    "forks": 28908,
+    "language": "Shell",
+    "topics": [],
+    "github_id": 1075372545,
+    "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+  }
+}
