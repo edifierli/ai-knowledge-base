@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261219-004",
+  "title": "Finding communities in a token graph speeds up long-context LLM inference",
+  "source": "hacker_news",
+  "source_url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+  "summary": "亚马逊科学博客介绍了一种通过构建 token 图并发现其中的社区结构来加速长上下文 LLM 推理的方法。其核心思路是利用 token 之间的关联关系进行聚类，从而减少长序列推理中的冗余计算。该工作对降低长上下文场景的推理成本具有潜在价值，但当前条目仅含链接与极少互动信息，缺乏具体实验细节。",
+  "key_points": [
+    "提出在 token 图上进行社区发现，以优化长上下文 LLM 推理效率。",
+    "方法面向长序列推理的计算开销问题，可能降低延迟或成本。",
+    "来源为 Amazon Science 博客，属于工业界研究分享。",
+    "HN 条目互动极少（1 分、0 评论），社区关注度尚低。"
+  ],
+  "tags": [
+    "llm",
+    "long-context",
+    "graph-clustering",
+    "inference-optimization",
+    "tokenization"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-19T12:46:26Z",
+  "collected_at": "2026-12-19T13:42:07Z",
+  "analyzed_at": "2026-12-19T13:42:38Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference Comments URL: https://news.ycombinator.com/item?id=50964483 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sat, 19 Dec 2026 12:46:26 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261219-002",
+  "title": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+  "source": "hacker_news",
+  "source_url": "https://thinkingmachines.ai/news/tinkerbench/",
+  "summary": "TinkerBench 是 Thinking Machines 发布的基准测试，用于衡量 AI 智能体在微调任务上的表现。它把评估重点从静态问答转向智能体能否自主完成数据准备、训练配置与迭代优化等端到端微调流程，对评估智能体的实际工程能力具有参考价值。",
+  "key_points": [
+    "TinkerBench 聚焦智能体执行微调任务的能力，而非传统静态问答评测。",
+    "评测覆盖微调流程中的多步骤决策与工具使用，强调端到端任务完成度。",
+    "该基准有助于比较不同智能体在真实机器学习工程场景中的自主性。",
+    "来源为 Hacker News 讨论帖，当前热度较低，社区反馈有限。"
+  ],
+  "tags": [
+    "benchmark",
+    "agent",
+    "fine-tuning",
+    "evaluation",
+    "llm"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-19T13:08:54Z",
+  "collected_at": "2026-12-19T13:42:07Z",
+  "analyzed_at": "2026-12-19T13:42:32Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://thinkingmachines.ai/news/tinkerbench/ Comments URL: https://news.ycombinator.com/item?id=50964627 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sat, 19 Dec 2026 13:08:54 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261219-003",
+  "title": "My LLM sessions were confusing me, so I built with-my-dashboards",
+  "source": "hacker_news",
+  "source_url": "https://www.pangglow.com/files/blog/run-my-desktop.html?from=hn2",
+  "summary": "这是一条 Hacker News 上的个人项目分享，作者因 LLM 会话记录混乱而开发了 with-my-dashboards，用于整理和可视化自己的大模型交互记录。该条目仅有 1 分和 1 条评论，属于低热度的小众工具分享，技术价值有限，但对关注 LLM 工作流管理的人有一定参考意义。",
+  "key_points": [
+    "作者因 LLM 会话难以追踪而自建 with-my-dashboards 工具",
+    "项目定位为个人 LLM 会话记录与仪表盘管理",
+    "来源为 Hacker News，仅 1 分 1 评论，社区关注度极低",
+    "正文仅含链接与元数据，缺少具体实现细节和技术说明"
+  ],
+  "tags": [
+    "llm",
+    "dashboard",
+    "session-management",
+    "personal-project",
+    "hacker-news"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-19T13:07:49Z",
+  "collected_at": "2026-12-19T13:42:07Z",
+  "analyzed_at": "2026-12-19T13:42:35Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.pangglow.com/files/blog/run-my-desktop.html?from=hn2 Comments URL: https://news.ycombinator.com/item?id=50964614 Points: 1 # Comments: 1",
+    "pub_date_raw": "Sat, 19 Dec 2026 13:07:49 +0000"
+  }
+}

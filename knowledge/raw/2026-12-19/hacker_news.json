@@ -1,0 +1,142 @@
+[
+  {
+    "source": "hacker_news",
+    "title": "Imagine all the AI Models (YouTube) [video]",
+    "source_url": "https://www.youtube.com/watch?v=HGqevSJV06Y",
+    "content": "Article URL: https://www.youtube.com/watch?v=HGqevSJV06Y Comments URL: https://news.ycombinator.com/item?id=50964771 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-19T13:28:00Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://www.youtube.com/watch?v=HGqevSJV06Y Comments URL: https://news.ycombinator.com/item?id=50964771 Points: 1 # Comments: 0",
+      "pub_date_raw": "Sat, 19 Dec 2026 13:28:00 +0000"
+    },
+    "collected_at": "2026-12-19T13:42:07Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+    "source_url": "https://thinkingmachines.ai/news/tinkerbench/",
+    "content": "Article URL: https://thinkingmachines.ai/news/tinkerbench/ Comments URL: https://news.ycombinator.com/item?id=50964627 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-19T13:08:54Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://thinkingmachines.ai/news/tinkerbench/ Comments URL: https://news.ycombinator.com/item?id=50964627 Points: 1 # Comments: 0",
+      "pub_date_raw": "Sat, 19 Dec 2026 13:08:54 +0000"
+    },
+    "collected_at": "2026-12-19T13:42:07Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "My LLM sessions were confusing me, so I built with-my-dashboards",
+    "source_url": "https://www.pangglow.com/files/blog/run-my-desktop.html?from=hn2",
+    "content": "Article URL: https://www.pangglow.com/files/blog/run-my-desktop.html?from=hn2 Comments URL: https://news.ycombinator.com/item?id=50964614 Points: 1 # Comments: 1",
+    "language": "en",
+    "published_at": "2026-12-19T13:07:49Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://www.pangglow.com/files/blog/run-my-desktop.html?from=hn2 Comments URL: https://news.ycombinator.com/item?id=50964614 Points: 1 # Comments: 1",
+      "pub_date_raw": "Sat, 19 Dec 2026 13:07:49 +0000"
+    },
+    "collected_at": "2026-12-19T13:42:07Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Finding communities in a token graph speeds up long-context LLM inference",
+    "source_url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+    "content": "Article URL: https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference Comments URL: https://news.ycombinator.com/item?id=50964483 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-19T12:46:26Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference Comments URL: https://news.ycombinator.com/item?id=50964483 Points: 1 # Comments: 0",
+      "pub_date_raw": "Sat, 19 Dec 2026 12:46:26 +0000"
+    },
+    "collected_at": "2026-12-19T13:42:07Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Video-CI-gates – Deterministic QA gates for AI and procedural video",
+    "source_url": "https://github.com/anbulang/video-ci-gates",
+    "content": "Article URL: https://github.com/anbulang/video-ci-gates Comments URL: https://news.ycombinator.com/item?id=50964350 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-19T12:26:46Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://github.com/anbulang/video-ci-gates Comments URL: https://news.ycombinator.com/item?id=50964350 Points: 1 # Comments: 0",
+      "pub_date_raw": "Sat, 19 Dec 2026 12:26:46 +0000"
+    },
+    "collected_at": "2026-12-19T13:42:07Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Bend 2: a fast language that blocks AI mistakes via proof",
+    "source_url": "https://github.com/bendlang/bend",
+    "content": "Article URL: https://github.com/bendlang/bend Comments URL: https://news.ycombinator.com/item?id=50964340 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-19T12:24:50Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://github.com/bendlang/bend Comments URL: https://news.ycombinator.com/item?id=50964340 Points: 2 # Comments: 0",
+      "pub_date_raw": "Sat, 19 Dec 2026 12:24:50 +0000"
+    },
+    "collected_at": "2026-12-19T13:42:07Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Harbor – Open-Source MCP Gateway for Agentic AI and API Governance",
+    "source_url": "https://github.com/vijaydeepsinha/harbor",
+    "content": "Article URL: https://github.com/vijaydeepsinha/harbor Comments URL: https://news.ycombinator.com/item?id=50964333 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-19T12:23:18Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://github.com/vijaydeepsinha/harbor Comments URL: https://news.ycombinator.com/item?id=50964333 Points: 2 # Comments: 0",
+      "pub_date_raw": "Sat, 19 Dec 2026 12:23:18 +0000"
+    },
+    "collected_at": "2026-12-19T13:42:07Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
+    "source_url": "https://narioinc.github.io/sentinel-v2/",
+    "content": "Hi Everyone, Naresh here and the author of the Sentinel authorization platform. Over the course of my work as an Architect in several organisation, the problem and solutions for adding authorization to internal or external facing software systems seems to be a constant thorn on the developer side. The Sentinel (v2) project is live: https://narioinc.github.io/sentinel-v2/ While organisations try to work with their product teams to define the \"access rules\", they tend to realise that no one solution in the wild fits their org setup ( people, departments, assets, workflows ) to their access needs ( policies, access rules, enforcement layer ). This results in finally the company trying to setup their own \"centralised authorisation service\" which enables them all their needs. But here comes the challenge; the centralized authorization platform starts of with what teams knew at the start of their software development journey, but quickly falls short again as they try to layer it to other future projects, circling back to square one. Sentinel is meant as an authorization platform that evolves with your apps. start with a policy for your app. as it grows, rollout updates to the rules and policy via hotswaps. Test your policies before roll-outs. Pass them through What-of scenarios before they are rolled out to the application. All this and much more are available on the Sentinel authorization platform. Sentinel is currently in v2 of its journey. Originally i had worked on Sentinel v1 which taught me some of the major lessons when developing such a platform and v2 fixes almost all of them and much more. Sentinel's underlying engine is Cedar and the Cedar schema lang: https://github.com/cedar-policy/cedar-authorization . Cedar's engine allows Sentinel to build on advanced multi-tenanted design to allow orgnaizations to registers their apps, add tenants under their apps and roll-out tenant-specific policies if needed. On of the biggest features in Sentinel v2 is the Sentinel Agent Mesh. The Agent Mesh feature allows organization to create complex agent-2-agent calls come under strict authorization policies and ensure right security boundaries at the agent-edge so that runaway agents dont create havoc in development teams or such. Agent mesh understands protocols such as MCP, A2A, HTTPs and gRPC used by agents and builds a complete security overlay on top to guard downstream systems in case of agent runaway or rogue agent actors. At scale, the software sustains a response time of single digit milliseconds. Some of the core features also include the 4-eye approval flow and What-of tests via the Sentinel playground and also has a batteries-included integration with OpenTelemetry for engineering teams who want to see the system under the hood and tweak or tune the system to their scale needs. While the Sentinel platform is written with .NET and Rust, its main interactions are through the HTTPs and gRPC APIs. If teams need the \"microsecond\" authorization SLAs, Sentinel provides a secure edge model called Sentinel sidecar proxy that reduces the authorization check an enforcement down to sub microseconds. The engine is completely open source under Apache 2.0 license. There a few features that are enabled under EE like audit trails and SIEM audit exports but the core engine and the Sentinel SDKs are all open source and I wish to give back to the community that taught me much of what I know today. I wish to also listen to any critical inputs that folks may have and if I tried to recreate a solution that already exists in the wild. Comments URL: https://news.ycombinator.com/item?id=50964253 Points: 1 # Comments: 2",
+    "language": "en",
+    "published_at": "2026-12-19T12:10:23Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Hi Everyone, Naresh here and the author of the Sentinel authorization platform. Over the course of my work as an Architect in several organisation, the problem and solutions for adding authorization to internal or external facing software systems seems to be a constant thorn on the developer side. The Sentinel (v2) project is live: https://narioinc.github.io/sentinel-v2/ While organisations try to work with their product teams to define the \"access rules\", they tend to realise that no one solution in the wild fits their org setup ( people, departments, assets, workflows ) to their access needs ( policies, access rules, enforcement layer ). This results in finally the company trying to setup their own \"centralised authorisation service\" which enables them all their needs. But here comes the challenge; the centralized authorization platform starts of with what teams knew at the start of their software development journey, but quickly falls short again as they try to layer it to other future projects, circling back to square one. Sentinel is meant as an authorization platform that evolves with your apps. start with a policy for your app. as it grows, rollout updates to the rules and policy via hotswaps. Test your policies before roll-outs. Pass them through What-of scenarios before they are rolled out to the application. All this and much more are available on the Sentinel authorization platform. Sentinel is currently in v2 of its journey. Originally i had worked on Sentinel v1 which taught me some of the major lessons when developing such a platform and v2 fixes almost all of them and much more. Sentinel's underlying engine is Cedar and the Cedar schema lang: https://github.com/cedar-policy/cedar-authorization . Cedar's engine allows Sentinel to build on advanced multi-tenanted design to allow orgnaizations to registers their apps, add tenants under their apps and roll-out tenant-specific policies if needed. On of the biggest features in Sentinel v2 is the Sentinel Agent Mesh. The Agent Mesh feature allows organization to create complex agent-2-agent calls come under strict authorization policies and ensure right security boundaries at the agent-edge so that runaway agents dont create havoc in development teams or such. Agent mesh understands protocols such as MCP, A2A, HTTPs and gRPC used by agents and builds a complete security overlay on top to guard downstream systems in case of agent runaway or rogue agent actors. At scale, the software sustains a response time of single digit milliseconds. Some of the core features also include the 4-eye approval flow and What-of tests via the Sentinel playground and also has a batteries-included integration with OpenTelemetry for engineering teams who want to see the system under the hood and tweak or tune the system to their scale needs. While the Sentinel platform is written with .NET and Rust, its main interactions are through the HTTPs and gRPC APIs. If teams need the \"microsecond\" authorization SLAs, Sentinel provides a secure edge model called Sentinel sidecar proxy that reduces the authorization check an enforcement down to sub microseconds. The engine is completely open source under Apache 2.0 license. There a few features that are enabled under EE like audit trails and SIEM audit exports but the core engine and the Sentinel SDKs are all open source and I wish to give back to the community that taught me much of what I know today. I wish to also listen to any critical inputs that folks may have and if I tried to recreate a solution that already exists in the wild. Comments URL: https://news.ycombinator.com/item?id=50964253 Points: 1 # Comments: 2",
+      "pub_date_raw": "Sat, 19 Dec 2026 12:10:23 +0000"
+    },
+    "collected_at": "2026-12-19T13:42:07Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "The path to an AI-native SDLC: where and how to start",
+    "source_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+    "content": "Article URL: https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start Comments URL: https://news.ycombinator.com/item?id=50964225 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-19T12:07:01Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start Comments URL: https://news.ycombinator.com/item?id=50964225 Points: 1 # Comments: 0",
+      "pub_date_raw": "Sat, 19 Dec 2026 12:07:01 +0000"
+    },
+    "collected_at": "2026-12-19T13:42:07Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "AlphaXiv AI Track",
+    "source_url": "https://www.alphaxiv.org/ai-track",
+    "content": "Article URL: https://www.alphaxiv.org/ai-track Comments URL: https://news.ycombinator.com/item?id=50964204 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-19T12:02:48Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://www.alphaxiv.org/ai-track Comments URL: https://news.ycombinator.com/item?id=50964204 Points: 1 # Comments: 0",
+      "pub_date_raw": "Sat, 19 Dec 2026 12:02:48 +0000"
+    },
+    "collected_at": "2026-12-19T13:42:07Z"
+  }
+]

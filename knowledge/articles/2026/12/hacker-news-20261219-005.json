@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261219-005",
+  "title": "Show HN: Video-CI-gates – Deterministic QA gates for AI and procedural video",
+  "source": "hacker_news",
+  "source_url": "https://github.com/anbulang/video-ci-gates",
+  "summary": "这是一个名为 Video-CI-gates 的开源项目，旨在为 AI 生成视频和程序化视频提供确定性的质量保证（QA）门禁，把视频质量检查纳入 CI 流程。它试图解决生成式视频输出不稳定、难以自动化验收的问题，对需要批量生产视频的工程团队具有参考价值。",
+  "key_points": [
+    "项目定位为视频 CI 门禁，用确定性检查替代主观人工审片。",
+    "面向 AI 生成视频与程序化视频两类场景，强调可重复的 QA 结果。",
+    "将视频质量验证接入持续集成流程，便于在流水线中自动拦截不合格输出。",
+    "当前 HN 条目热度极低（1 分、0 评论），社区验证与生态成熟度尚不明确。"
+  ],
+  "tags": [
+    "video-generation",
+    "ci-cd",
+    "qa-automation",
+    "procedural-video",
+    "open-source"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-19T12:26:46Z",
+  "collected_at": "2026-12-19T13:42:07Z",
+  "analyzed_at": "2026-12-19T13:42:41Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://github.com/anbulang/video-ci-gates Comments URL: https://news.ycombinator.com/item?id=50964350 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sat, 19 Dec 2026 12:26:46 +0000"
+  }
+}

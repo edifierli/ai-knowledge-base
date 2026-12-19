@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261219-008",
+  "title": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
+  "source": "hacker_news",
+  "source_url": "https://narioinc.github.io/sentinel-v2/",
+  "summary": "Sentinel 是一个面向微服务与 AI Agent 的开源授权平台，基于 Cedar 策略引擎构建，支持多租户、策略热更新、发布前 What-if 测试与四眼审批流程。其核心亮点是 Agent Mesh，可为 MCP、A2A、HTTPs 和 gRPC 等 Agent 间调用建立统一授权边界，防止失控 Agent 影响下游系统。项目以 .NET 和 Rust 实现，通过 HTTPs/gRPC API 交互，并集成 OpenTelemetry，适合需要细粒度授权与可观测性的团队评估。",
+  "key_points": [
+    "基于 Cedar 策略引擎与 schema 语言，支持多租户应用注册和租户级策略下发。",
+    "提供策略热更新、What-if 场景测试和四眼审批流程，降低授权规则变更风险。",
+    "Agent Mesh 覆盖 MCP、A2A、HTTPs、gRPC，为 Agent 间调用提供安全边界。",
+    "以 .NET 和 Rust 实现，通过 HTTPs/gRPC API 暴露能力，并集成 OpenTelemetry。",
+    "作者称规模化场景下响应时间为个位数毫秒，适合对授权延迟敏感的系统。"
+  ],
+  "tags": [
+    "authorization",
+    "ai-agents",
+    "microservices",
+    "cedar",
+    "agent-mesh"
+  ],
+  "score": 7,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-19T12:10:23Z",
+  "collected_at": "2026-12-19T13:42:07Z",
+  "analyzed_at": "2026-12-19T13:42:50Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Hi Everyone, Naresh here and the author of the Sentinel authorization platform. Over the course of my work as an Architect in several organisation, the problem and solutions for adding authorization to internal or external facing software systems seems to be a constant thorn on the developer side. The Sentinel (v2) project is live: https://narioinc.github.io/sentinel-v2/ While organisations try to work with their product teams to define the \"access rules\", they tend to realise that no one solution in the wild fits their org setup ( people, departments, assets, workflows ) to their access needs ( policies, access rules, enforcement layer ). This results in finally the company trying to setup their own \"centralised authorisation service\" which enables them all their needs. But here comes the challenge; the centralized authorization platform starts of with what teams knew at the start of their software development journey, but quickly falls short again as they try to layer it to other future projects, circling back to square one. Sentinel is meant as an authorization platform that evolves with your apps. start with a policy for your app. as it grows, rollout updates to the rules and policy via hotswaps. Test your policies before roll-outs. Pass them through What-of scenarios before they are rolled out to the application. All this and much more are available on the Sentinel authorization platform. Sentinel is currently in v2 of its journey. Originally i had worked on Sentinel v1 which taught me some of the major lessons when developing such a platform and v2 fixes almost all of them and much more. Sentinel's underlying engine is Cedar and the Cedar schema lang: https://github.com/cedar-policy/cedar-authorization . Cedar's engine allows Sentinel to build on advanced multi-tenanted design to allow orgnaizations to registers their apps, add tenants under their apps and roll-out tenant-specific policies if needed. On of the biggest features in Sentinel v2 is the Sentinel Agent Mesh. The Agent Mesh feature allows organization to create complex agent-2-agent calls come under strict authorization policies and ensure right security boundaries at the agent-edge so that runaway agents dont create havoc in development teams or such. Agent mesh understands protocols such as MCP, A2A, HTTPs and gRPC used by agents and builds a complete security overlay on top to guard downstream systems in case of agent runaway or rogue agent actors. At scale, the software sustains a response time of single digit milliseconds. Some of the core features also include the 4-eye approval flow and What-of tests via the Sentinel playground and also has a batteries-included integration with OpenTelemetry for engineering teams who want to see the system under the hood and tweak or tune the system to their scale needs. While the Sentinel platform is written with .NET and Rust, its main interactions are through the HTTPs and gRPC APIs. If teams need the \"microsecond\" authorization SLAs, Sentinel provides a secure edge model called Sentinel sidecar proxy that reduces the authorization check an enforcement down to sub microseconds. The engine is completely open source under Apache 2.0 license. There a few features that are enabled under EE like audit trails and SIEM audit exports but the core engine and the Sentinel SDKs are all open source and I wish to give back to the community that taught me much of what I know today. I wish to also listen to any critical inputs that folks may have and if I tried to recreate a solution that already exists in the wild. Comments URL: https://news.ycombinator.com/item?id=50964253 Points: 1 # Comments: 2",
+    "pub_date_raw": "Sat, 19 Dec 2026 12:10:23 +0000"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261219-009",
+  "title": "The path to an AI-native SDLC: where and how to start",
+  "source": "hacker_news",
+  "source_url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+  "summary": "这是一篇来自 Claude 官方资源库的文章，讨论如何将 AI 原生能力引入软件开发生命周期（SDLC），并给出从哪里开始、如何起步的实践路径。它关注的是把 AI 从零散工具使用升级为贯穿需求、编码、测试与交付的系统性流程改造，对工程团队规划 AI 落地具有参考价值。",
+  "key_points": [
+    "主题是构建 AI 原生的软件开发生命周期，而非单点工具试用",
+    "强调明确切入点与分阶段推进的起步方法",
+    "覆盖 SDLC 各环节中 AI 的嵌入方式与流程改造",
+    "来源为 Claude 官方资源文章，属于厂商视角的实践指南",
+    "在 Hacker News 上热度极低（1 分、0 评论），社区讨论度有限"
+  ],
+  "tags": [
+    "ai-sdlc",
+    "software-engineering",
+    "devtools",
+    "ai-adoption",
+    "workflow"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-19T12:07:01Z",
+  "collected_at": "2026-12-19T13:42:07Z",
+  "analyzed_at": "2026-12-19T13:42:53Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start Comments URL: https://news.ycombinator.com/item?id=50964225 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sat, 19 Dec 2026 12:07:01 +0000"
+  }
+}

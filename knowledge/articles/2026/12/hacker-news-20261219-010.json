@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261219-010",
+  "title": "AlphaXiv AI Track",
+  "source": "hacker_news",
+  "source_url": "https://www.alphaxiv.org/ai-track",
+  "summary": "AlphaXiv 推出 AI Track 页面，聚合人工智能领域的研究论文与动态，面向关注 AI 前沿进展的研究者和开发者。该条目来自 Hacker News，但当前仅 1 分、0 评论，信息量有限，尚无法判断其具体功能与差异化价值。",
+  "key_points": [
+    "AlphaXiv 是论文阅读与讨论平台，AI Track 为其 AI 主题聚合入口。",
+    "条目在 Hacker News 上热度极低（1 分、0 评论），缺乏社区验证与讨论。",
+    "原始描述仅含链接，未提供功能细节、数据来源或更新机制说明。",
+    "对追踪 AI 论文动态的用户可能有用，但需进一步访问站点确认实际内容。"
+  ],
+  "tags": [
+    "ai-research",
+    "paper-discovery",
+    "alphaxiv",
+    "hacker-news",
+    "aggregator"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-19T12:02:48Z",
+  "collected_at": "2026-12-19T13:42:07Z",
+  "analyzed_at": "2026-12-19T13:42:56Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.alphaxiv.org/ai-track Comments URL: https://news.ycombinator.com/item?id=50964204 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sat, 19 Dec 2026 12:02:48 +0000"
+  }
+}

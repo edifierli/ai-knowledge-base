@@ -1,0 +1,32 @@
+{
+  "id": "hacker-news-20261219-001",
+  "title": "Imagine all the AI Models (YouTube) [video]",
+  "source": "hacker_news",
+  "source_url": "https://www.youtube.com/watch?v=HGqevSJV06Y",
+  "summary": "这是一条来自 Hacker News 的 YouTube 视频条目，标题为“Imagine all the AI Models”，但正文仅包含链接与 HN 讨论页信息，没有任何视频内容描述或技术细节。由于缺乏可分析的实质内容，无法判断其技术价值，仅能作为一条待进一步查看的 AI 模型主题视频线索。",
+  "key_points": [
+    "条目为 Hacker News 上提交的 YouTube 视频链接，标题涉及 AI 模型主题。",
+    "正文仅含文章链接、评论链接及 1 分、0 评论的元数据，无摘要或文字说明。",
+    "缺少视频内容、演讲者或技术细节，无法评估其具体观点与深度。",
+    "当前 HN 讨论热度极低，尚无社区评论可供参考。"
+  ],
+  "tags": [
+    "ai-models",
+    "video",
+    "hacker-news",
+    "low-signal"
+  ],
+  "score": 2,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-19T13:28:00Z",
+  "collected_at": "2026-12-19T13:42:07Z",
+  "analyzed_at": "2026-12-19T13:42:30Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.youtube.com/watch?v=HGqevSJV06Y Comments URL: https://news.ycombinator.com/item?id=50964771 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sat, 19 Dec 2026 13:28:00 +0000"
+  }
+}

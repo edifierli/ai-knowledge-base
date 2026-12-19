@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261219-007",
+  "title": "Harbor – Open-Source MCP Gateway for Agentic AI and API Governance",
+  "source": "hacker_news",
+  "source_url": "https://github.com/vijaydeepsinha/harbor",
+  "summary": "Harbor 是一个开源 MCP（Model Context Protocol）网关项目，面向 Agentic AI 场景提供 API 治理能力，托管在 GitHub 上并在 Hacker News 发布。它试图在 AI 代理与外部 API/工具之间建立统一的接入与管控层，对需要管理多工具调用、权限与审计的团队有参考价值。当前条目热度很低（2 分、0 评论），信息主要来自仓库本身，成熟度与社区验证尚不明确。",
+  "key_points": [
+    "Harbor 是开源的 MCP 网关，定位为 Agentic AI 与 API 治理的中间层。",
+    "核心价值在于统一代理对工具/API 的接入、权限控制与可观测性。",
+    "项目以 GitHub 仓库形式发布，HN 讨论热度极低，缺乏社区反馈与验证。",
+    "MCP 生态正在快速扩张，网关类组件对多工具编排与安全治理具有实际需求。"
+  ],
+  "tags": [
+    "mcp",
+    "agent",
+    "api-gateway",
+    "open-source",
+    "governance"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-19T12:23:18Z",
+  "collected_at": "2026-12-19T13:42:07Z",
+  "analyzed_at": "2026-12-19T13:42:46Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://github.com/vijaydeepsinha/harbor Comments URL: https://news.ycombinator.com/item?id=50964333 Points: 2 # Comments: 0",
+    "pub_date_raw": "Sat, 19 Dec 2026 12:23:18 +0000"
+  }
+}
