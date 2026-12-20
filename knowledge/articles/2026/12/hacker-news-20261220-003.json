@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261220-003",
+  "title": "Show HN: HN Wrapped 2026 – an LLM reviews your year on HN",
+  "source": "hacker_news",
+  "source_url": "https://hn-wrapped.kadoa.com",
+  "summary": "这是一个名为 HN Wrapped 2026 的趣味性 Web 应用，用户输入 Hacker News 用户名后，由 LLM 根据其 2026 年活动生成吐槽、统计、xkcd 风格漫画以及 2036 年个性化首页。它展示了多模型在幽默写作与图像生成上的对比，属于 LLM 创意应用与模型能力评测的轻量案例。",
+  "key_points": [
+    "基于 HN 用户活动数据生成年度总结、吐槽与统计信息",
+    "使用 LLM 生成 xkcd 风格漫画，并对比不同模型在幽默写作上的表现",
+    "提供 2036 年个性化 HN 首页的趣味预测功能",
+    "作者称其为去年项目的重大更新，定位为节日娱乐性实验"
+  ],
+  "tags": [
+    "llm",
+    "creative-app",
+    "humor-generation",
+    "image-generation",
+    "hacker-news"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-20T13:15:27Z",
+  "collected_at": "2026-12-20T13:55:09Z",
+  "analyzed_at": "2026-12-20T13:55:20Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "I launched this for fun last year[0] and gave it a major update this year. On my HumorBench©, Opus 5.5 is ahead of Gemini Hydrogen and Astra 6.3 when it comes to writing funny jokes. Nano Banana 3 takes the lead in drawing xkcd-style comics. Enter your username and get: - Roasts and stats based on your HN activity 2026 - An xkcd-style comic of your HN persona - Your personalized HN front page from 2036 Give it a try and share yours :) Happy holidays! [0] https://news.ycombinator.com/item?id=46336104 Comments URL: https://news.ycombinator.com/item?id=50976579 Points: 2 # Comments: 0",
+    "pub_date_raw": "Sun, 20 Dec 2026 13:15:27 +0000"
+  }
+}

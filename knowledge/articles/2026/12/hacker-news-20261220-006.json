@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261220-006",
+  "title": "Charts of the Break: Fresh Data on Paid Consumer AI",
+  "source": "hacker_news",
+  "source_url": "https://www.a16z.news/p/charts-of-the-break-peering-into",
+  "summary": "这是 a16z 发布的一篇关于付费消费级 AI 产品最新数据的图表分析文章，通过数据可视化呈现消费者为 AI 付费的行为与市场格局。该内容对理解消费级 AI 商业化进展、付费转化与用户留存具有参考价值，但当前条目仅含链接与极少的社区互动信息。",
+  "key_points": [
+    "a16z 发布付费消费级 AI 的最新数据图表分析",
+    "聚焦消费者 AI 产品的付费行为与市场格局",
+    "可用于观察消费级 AI 商业化与付费转化趋势",
+    "HN 条目互动极少（1 分、0 评论），社区关注度低"
+  ],
+  "tags": [
+    "consumer-ai",
+    "market-analysis",
+    "monetization",
+    "a16z",
+    "data-visualization"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-20T13:11:22Z",
+  "collected_at": "2026-12-20T13:55:09Z",
+  "analyzed_at": "2026-12-20T13:55:29Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.a16z.news/p/charts-of-the-break-peering-into Comments URL: https://news.ycombinator.com/item?id=50976531 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sun, 20 Dec 2026 13:11:22 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261220-004",
+  "title": "AI Search Engine Optimization",
+  "source": "hacker_news",
+  "source_url": "https://shodenltd.com/blog/ai-search-engine-optimization/",
+  "summary": "这是一条 Hacker News 上的低热度链接，指向一篇关于“AI 搜索引擎优化”（AI SEO）的博客文章，讨论如何让内容在 AI 驱动的搜索与问答系统中获得可见性。该主题与生成式搜索、内容分发和品牌曝光相关，但条目本身仅含链接与元数据，缺乏实质内容，技术价值有限。",
+  "key_points": [
+    "条目仅为 Hacker News 链接，正文未提供文章实质内容",
+    "主题为 AI 搜索引擎优化，涉及内容在 AI 搜索/问答中的可见性",
+    "热度极低（1 分、0 评论），社区关注度不足",
+    "与生成式搜索、内容营销和检索可见性相关，但缺少可验证的技术细节"
+  ],
+  "tags": [
+    "ai-search",
+    "seo",
+    "generative-search",
+    "content-marketing",
+    "hacker-news"
+  ],
+  "score": 2,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-20T13:13:05Z",
+  "collected_at": "2026-12-20T13:55:09Z",
+  "analyzed_at": "2026-12-20T13:55:24Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://shodenltd.com/blog/ai-search-engine-optimization/ Comments URL: https://news.ycombinator.com/item?id=50976553 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sun, 20 Dec 2026 13:13:05 +0000"
+  }
+}

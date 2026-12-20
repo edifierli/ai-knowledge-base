@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261220-007",
+  "title": "Progress reports in de-slopification efforts for AI-generated proofs",
+  "source": "hacker_news",
+  "source_url": "https://mathoverflow.net/questions/519844/progress-reports-in-de-slopification-efforts-for-ai-generated-proofs",
+  "summary": "这是一条来自 Hacker News 的链接，指向 MathOverflow 上关于“去 AI 味”（de-slopification）AI 生成数学证明的进展报告讨论。它反映了数学界对 AI 生成证明质量、可验证性与人工清理成本的关注，属于 AI 辅助形式化数学与学术诚信交叉话题。由于仅有链接且 HN 上仅 2 分、0 评论，信息量有限，但主题具有前沿讨论价值。",
+  "key_points": [
+    "讨论聚焦于如何清理和修正 AI 生成的数学证明，即所谓 de-slopification 工作。",
+    "MathOverflow 作为数学社区平台，说明该问题已进入专业数学家的视野。",
+    "涉及 AI 生成内容在严谨学术场景中的可信度与人工审核负担。",
+    "HN 条目热度很低（2 分、0 评论），表明该话题尚未形成广泛传播。",
+    "与 AI 辅助定理证明、形式化验证及学术出版规范等议题相关。"
+  ],
+  "tags": [
+    "ai-generated-content",
+    "math-proofs",
+    "formal-verification",
+    "academic-integrity",
+    "llm"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-20T13:10:50Z",
+  "collected_at": "2026-12-20T13:55:09Z",
+  "analyzed_at": "2026-12-20T13:55:33Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://mathoverflow.net/questions/519844/progress-reports-in-de-slopification-efforts-for-ai-generated-proofs Comments URL: https://news.ycombinator.com/item?id=50976529 Points: 2 # Comments: 0",
+    "pub_date_raw": "Sun, 20 Dec 2026 13:10:50 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261220-008",
+  "title": "Let Us Decide If AI Bots Can Read Our ArXiv Papers",
+  "source": "hacker_news",
+  "source_url": "https://math.mit.edu/~elmos/petition.html",
+  "summary": "这是一份由数学界人士发起的请愿，主张由作者自行决定 AI 机器人能否读取其 arXiv 论文，而非默认允许抓取。它反映了学术出版与开放获取生态中关于 AI 训练数据授权、版权与科研伦理的争议，对 LLM 数据来源合规性具有参考价值。",
+  "key_points": [
+    "请愿核心诉求是让论文作者自主选择是否允许 AI 机器人读取其 arXiv 论文。",
+    "议题涉及 AI 训练数据授权、版权归属与开放获取平台的使用边界。",
+    "反映了学术界对大规模爬取论文用于模型训练的普遍担忧。",
+    "与近期出版商、arXiv 及 AI 公司之间的数据许可谈判趋势相呼应。"
+  ],
+  "tags": [
+    "ai-ethics",
+    "data-licensing",
+    "arxiv",
+    "copyright",
+    "llm-training"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-20T13:10:41Z",
+  "collected_at": "2026-12-20T13:55:09Z",
+  "analyzed_at": "2026-12-20T13:55:36Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://math.mit.edu/~elmos/petition.html Comments URL: https://news.ycombinator.com/item?id=50976527 Points: 2 # Comments: 5",
+    "pub_date_raw": "Sun, 20 Dec 2026 13:10:41 +0000"
+  }
+}

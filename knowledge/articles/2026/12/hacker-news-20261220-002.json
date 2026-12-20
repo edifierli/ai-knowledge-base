@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261220-002",
+  "title": "Lost in Ghost Trails: Seasonal Architecture After AI Software Factories",
+  "source": "hacker_news",
+  "source_url": "https://grupavii.eu/blog/lost-in-ghost-trails-seasonal-architecture/",
+  "summary": "这是一条 Hacker News 上的博客文章条目，标题为《Lost in Ghost Trails: Seasonal Architecture After AI Software Factories》，讨论 AI 软件工厂之后软件架构的“季节性”变化。该条目仅提供链接与极少的元数据（1 分、0 评论），没有正文内容，因此无法核实其具体论点或技术细节。",
+  "key_points": [
+    "标题暗示探讨 AI 驱动的软件生产模式对架构实践的影响",
+    "来源为 Hacker News，但仅有 1 分且无评论，社区关注度极低",
+    "条目未包含文章正文，仅有 URL 与评论链接",
+    "主题可能涉及 AI 软件工厂、架构演化与遗留痕迹（ghost trails）等概念",
+    "缺乏可验证的技术细节，难以评估其实际价值"
+  ],
+  "tags": [
+    "ai-software-factory",
+    "software-architecture",
+    "hacker-news",
+    "low-signal"
+  ],
+  "score": 2,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-20T13:28:54Z",
+  "collected_at": "2026-12-20T13:55:09Z",
+  "analyzed_at": "2026-12-20T13:55:18Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://grupavii.eu/blog/lost-in-ghost-trails-seasonal-architecture/ Comments URL: https://news.ycombinator.com/item?id=50976706 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sun, 20 Dec 2026 13:28:54 +0000"
+  }
+}

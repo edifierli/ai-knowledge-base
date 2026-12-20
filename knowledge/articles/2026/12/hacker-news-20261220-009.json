@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261220-009",
+  "title": "Eggshell: Agent memory as a cache invalidation problem (Lean 4, no LLM calls)",
+  "source": "hacker_news",
+  "source_url": "https://github.com/momonpya/eggshell",
+  "summary": "Eggshell 是一个将 Agent 记忆管理重新表述为缓存失效问题的开源项目，使用 Lean 4 实现且不依赖任何 LLM 调用。其核心思路是用形式化方法处理记忆条目的有效性判定与淘汰，而非依赖模型推理，因而具有可验证性和确定性。该方向对构建可靠、可审计的 Agent 记忆层有参考价值，但当前仅获少量社区关注。",
+  "key_points": [
+    "将 Agent 记忆视为缓存失效问题，用确定性规则替代 LLM 推理来管理记忆生命周期。",
+    "使用 Lean 4 编写，可借助定理证明保证记忆失效逻辑的正确性。",
+    "明确不调用 LLM，降低延迟与成本并提升行为可复现性。",
+    "项目来自 GitHub，HN 讨论热度较低（5 分、2 条评论），成熟度尚待观察。"
+  ],
+  "tags": [
+    "agent-memory",
+    "lean4",
+    "formal-verification",
+    "cache-invalidation",
+    "llm"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-20T13:08:24Z",
+  "collected_at": "2026-12-20T13:55:09Z",
+  "analyzed_at": "2026-12-20T13:55:39Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://github.com/momonpya/eggshell Comments URL: https://news.ycombinator.com/item?id=50976506 Points: 5 # Comments: 2",
+    "pub_date_raw": "Sun, 20 Dec 2026 13:08:24 +0000"
+  }
+}

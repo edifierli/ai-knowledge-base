@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261220-010",
+  "title": "Show HN: Memoria – An agent-native second brain, stored in Git",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=50976393",
+  "summary": "Memoria 是一个开源、Git 原生的时序知识图谱项目，用 Rust 编写，旨在把书签、邮件、Slack 消息和浏览器标签页等零散信息统一存入个人知识库，并由智能体负责摄取、分类、索引和检索。其核心价值在于知识库及其完整历史保存在用户自有的私有 Git 仓库中，不绑定特定智能体、模型或服务商，从而降低信息丢失与供应商锁定风险。",
+  "key_points": [
+    "开源 Rust 项目，定位为 agent-native 的个人第二大脑，采用 Git 原生存储。",
+    "以时序知识图谱组织信息，支持对历史版本和知识演化进行追踪。",
+    "由智能体自动完成信息摄取、分类、索引与检索，减少手动整理成本。",
+    "知识库与历史记录存放在用户私有 Git 仓库，独立于特定模型或服务商。",
+    "面向书签、未读邮件、Slack 消息和浏览器标签页等易丢失信息的统一归档与召回。"
+  ],
+  "tags": [
+    "knowledge-graph",
+    "git",
+    "agents",
+    "rust",
+    "personal-knowledge-management"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-20T12:55:48Z",
+  "collected_at": "2026-12-20T13:55:09Z",
+  "analyzed_at": "2026-12-20T13:55:41Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "https://github.com/DecapodLabs/memoria Memoria grew out of a conversation I had with a member of Databricks / Neon’s technical staff on X about how much information we lose to bookmarks, unread emails, Slack messages and browser tabs we swear we’ll revisit. I’ve wanted this for a long time, the ability to throw everything I come across into a personal knowledge database and retrieve it later without having to remember where I put it or how I described it. Memoria is an open-source, Git-native temporal knowledge graph written in Rust. Agents handle ingestion, classification, indexing and retrieval. Your entire knowledge base and its history live in a private Git repository you own, independent of any particular agent, model or provider. Comments URL: https://news.ycombinator.com/item?id=50976393 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sun, 20 Dec 2026 12:55:48 +0000"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261220-001",
+  "title": "Show HN: Prune – ablation testing for multi-agent LLM systems",
+  "source": "hacker_news",
+  "source_url": "https://prune-agents.vercel.app/case-studies",
+  "summary": "Prune 是一个面向多智能体 LLM 系统的消融测试工具，提供案例研究页面，帮助开发者通过移除或替换系统中的智能体、工具与提示组件来评估各组件的实际贡献。该工具针对多智能体系统调试困难、成本高的问题，为系统优化与可靠性验证提供可量化的实验方法。",
+  "key_points": [
+    "Prune 聚焦多智能体 LLM 系统的消融测试（ablation testing），而非单模型评测。",
+    "通过逐项移除或替换智能体、工具、提示等组件，量化各部分的边际贡献。",
+    "提供案例研究页面展示实际应用场景与测试结果。",
+    "有助于识别冗余组件、降低 token 成本并提升多智能体流程的可靠性。",
+    "来自 Hacker News 的 Show HN 投稿，属于早期开源/实验性工具。"
+  ],
+  "tags": [
+    "llm",
+    "multi-agent",
+    "ablation-testing",
+    "evaluation",
+    "tooling"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-20T13:36:13Z",
+  "collected_at": "2026-12-20T13:55:09Z",
+  "analyzed_at": "2026-12-20T13:55:15Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://prune-agents.vercel.app/case-studies Comments URL: https://news.ycombinator.com/item?id=50976785 Points: 1 # Comments: 1",
+    "pub_date_raw": "Sun, 20 Dec 2026 13:36:13 +0000"
+  }
+}
