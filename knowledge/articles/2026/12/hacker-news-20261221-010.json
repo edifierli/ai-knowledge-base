@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261221-010",
+  "title": "Deterministic 5.83MB Rust firewall for AI agents (2.87ms, 176-run benchmark)",
+  "source": "hacker_news",
+  "source_url": "https://sovereignops.ca/safety-benchmark",
+  "summary": "该条目介绍了一个用 Rust 编写的确定性 AI agent 防火墙，体积 5.83MB，声称延迟 2.87ms，并基于 176 次运行做了基准测试。它试图为 AI agent 提供低延迟、可预测的安全拦截层，属于 agent 安全与运行时防护方向；但来源仅有 1 个 HN 积分、0 条评论，缺乏社区验证，技术价值需谨慎评估。",
+  "key_points": [
+    "Rust 实现的 AI agent 防火墙，强调确定性行为与低延迟（2.87ms）",
+    "体积 5.83MB，适合嵌入或边缘部署场景",
+    "基准测试基于 176 次运行，但未提供独立复现或详细方法",
+    "HN 仅 1 分、0 评论，社区关注度和可信度较低",
+    "涉及 agent 运行时安全防护，与 prompt 注入、工具调用拦截等议题相关"
+  ],
+  "tags": [
+    "ai-agent",
+    "security",
+    "rust",
+    "firewall",
+    "benchmark"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-21T16:30:51Z",
+  "collected_at": "2026-12-21T17:22:48Z",
+  "analyzed_at": "2026-12-21T17:23:32Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://sovereignops.ca/safety-benchmark Comments URL: https://news.ycombinator.com/item?id=50992898 Points: 1 # Comments: 0",
+    "pub_date_raw": "Mon, 21 Dec 2026 16:30:51 +0000"
+  }
+}

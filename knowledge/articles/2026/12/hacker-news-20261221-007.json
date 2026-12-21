@@ -1,0 +1,32 @@
+{
+  "id": "hacker-news-20261221-007",
+  "title": "Stay the reviewer: code review in the age of AI",
+  "source": "hacker_news",
+  "source_url": "https://adeshinahassan.com/posts/stay-the-reviewer/",
+  "summary": "这是一篇来自 Hacker News 的博客文章，标题为《Stay the reviewer: code review in the age of AI》，讨论在 AI 辅助编程普及的背景下，人类开发者是否仍应坚持承担代码审查者的角色。文章的核心主张是：AI 可以加速代码生成，但审查环节仍需由人来把关，以保障质量与责任归属。该条目在 HN 上仅获得 1 分且无评论，热度很低，但主题与当前 AI 编码工具落地实践高度相关。",
+  "key_points": [
+    "文章探讨 AI 时代代码审查中人类审查者的角色定位与必要性",
+    "主张开发者不应因 AI 生成代码而放弃审查责任，需保持把关",
+    "涉及 AI 辅助编程对代码质量、责任归属与团队协作流程的影响",
+    "HN 条目热度极低（1 分、0 评论），缺乏社区讨论与验证"
+  ],
+  "tags": [
+    "code-review",
+    "ai-coding",
+    "software-engineering",
+    "developer-workflow"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-21T16:51:05Z",
+  "collected_at": "2026-12-21T17:22:48Z",
+  "analyzed_at": "2026-12-21T17:23:24Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://adeshinahassan.com/posts/stay-the-reviewer/ Comments URL: https://news.ycombinator.com/item?id=50993186 Points: 1 # Comments: 0",
+    "pub_date_raw": "Mon, 21 Dec 2026 16:51:05 +0000"
+  }
+}

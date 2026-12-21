@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261221-003",
+  "title": "AI Just Split Memory from Thinking. That's Why Anthropic Hit the Brakes",
+  "source": "hacker_news",
+  "source_url": "https://operator0x.com/field-notes/ai-split-memory-from-thinking/",
+  "summary": "这是一条 Hacker News 上的文章链接，标题提出“AI 将记忆与思考分离”这一架构观点，并以此解释 Anthropic 为何放缓相关进展。由于正文仅有链接与元数据、没有实质内容，无法核实其论证或技术细节，因此技术价值有限。",
+  "key_points": [
+    "条目仅为 Hacker News 链接，正文无实质内容，无法验证核心论点。",
+    "标题主张 AI 系统中记忆与推理/思考的解耦是理解 Anthropic 放缓的关键。",
+    "该观点涉及 LLM 记忆架构与推理分离的设计取舍，属于 agent 与上下文管理相关话题。",
+    "HN 上仅 1 分、0 评论，社区关注度与讨论证据极低。"
+  ],
+  "tags": [
+    "llm",
+    "memory",
+    "agent",
+    "architecture",
+    "hacker-news"
+  ],
+  "score": 2,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-21T17:07:42Z",
+  "collected_at": "2026-12-21T17:22:48Z",
+  "analyzed_at": "2026-12-21T17:23:13Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://operator0x.com/field-notes/ai-split-memory-from-thinking/ Comments URL: https://news.ycombinator.com/item?id=50993411 Points: 1 # Comments: 0",
+    "pub_date_raw": "Mon, 21 Dec 2026 17:07:42 +0000"
+  }
+}

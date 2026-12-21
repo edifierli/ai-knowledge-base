@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261221-006",
+  "title": "Show HN: Orbit – the private, voice-enabled AI cockpit for Mac",
+  "source": "hacker_news",
+  "source_url": "https://nexansa.com/orbit",
+  "summary": "Orbit 是面向 Mac 的私有化、支持语音交互的 AI 驾驶舱（cockpit）产品，通过 Show HN 发布，主打本地隐私与语音控制。该条目在 Hacker News 上仅获 1 分且无评论，属于早期曝光的小众工具，技术价值有限，但反映了桌面端私有 AI 助手与语音交互的产品方向。",
+  "key_points": [
+    "Orbit 定位为 Mac 平台的私有 AI 驾驶舱，强调数据本地化与隐私保护。",
+    "产品支持语音交互，属于桌面端 AI 助手/控制台形态。",
+    "通过 Show HN 发布，但社区反馈极少（1 分、0 评论），尚未形成讨论热度。",
+    "缺乏技术细节与开源信息，难以评估其架构与实现质量。"
+  ],
+  "tags": [
+    "macos",
+    "voice-assistant",
+    "privacy",
+    "ai-agent",
+    "show-hn"
+  ],
+  "score": 2,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-21T16:52:00Z",
+  "collected_at": "2026-12-21T17:22:48Z",
+  "analyzed_at": "2026-12-21T17:23:22Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://nexansa.com/orbit Comments URL: https://news.ycombinator.com/item?id=50993200 Points: 1 # Comments: 0",
+    "pub_date_raw": "Mon, 21 Dec 2026 16:52:00 +0000"
+  }
+}

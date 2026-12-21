@@ -1,0 +1,32 @@
+{
+  "id": "hacker-news-20261221-002",
+  "title": "'SNL' host Timothee Chalamet calls for AI guardrails in closing segment",
+  "source": "hacker_news",
+  "source_url": "https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl",
+  "summary": "该条目是 CNN 报道的链接聚合，内容为《周六夜现场》主持人 Timothée Chalamet 在节目结尾呼吁为 AI 设立防护栏（guardrails）。条目本身仅含标题与链接，无实质正文，技术信息量极低，属于娱乐新闻而非技术情报。",
+  "key_points": [
+    "标题称 SNL 主持人 Timothée Chalamet 在收尾环节呼吁 AI 防护栏",
+    "来源为 Hacker News 聚合，仅 1 分、0 条评论，几乎无社区讨论",
+    "正文仅提供 CNN 文章链接与 HN 评论链接，无技术细节或政策内容",
+    "属于名人娱乐新闻，与 AI 技术实现、安全研究关联度低"
+  ],
+  "tags": [
+    "ai-policy",
+    "ai-safety",
+    "news",
+    "entertainment"
+  ],
+  "score": 10,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-21T17:10:43Z",
+  "collected_at": "2026-12-21T17:22:48Z",
+  "analyzed_at": "2026-12-21T17:23:10Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.cnn.com/2026/12/20/media/timothee-chalamet-ai-guardrails-snl Comments URL: https://news.ycombinator.com/item?id=50993462 Points: 1 # Comments: 0",
+    "pub_date_raw": "Mon, 21 Dec 2026 17:10:43 +0000"
+  }
+}

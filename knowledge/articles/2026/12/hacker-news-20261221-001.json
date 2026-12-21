@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261221-001",
+  "title": "Main Content Is a Policy: HTML Benchmarks and LLM Pipelines Disagree",
+  "source": "hacker_news",
+  "source_url": "https://koivualeksi.github.io/blog/main-content-is-a-policy/",
+  "summary": "该条目是一篇博客文章，讨论 HTML 主内容提取（main content extraction）在基准测试与 LLM 流水线中的分歧：作者认为“主内容”并非客观事实，而是一种策略选择，因此 HTML 基准测试的评分与 LLM 实际流水线的需求可能不一致。这对网页抓取、RAG 预处理和内容抽取评测的设计有参考价值。",
+  "key_points": [
+    "文章主张“主内容”是一种策略而非固定标准，不同下游任务对主内容的定义不同。",
+    "HTML 主内容提取基准测试的评分方式可能与 LLM 流水线的实际需求脱节。",
+    "提示在构建 RAG 或网页抓取流水线时，应针对下游用途定义和评估内容抽取策略。",
+    "来源为 Hacker News，热度很低（1 分、1 条评论），属于小众技术观点。"
+  ],
+  "tags": [
+    "html-extraction",
+    "llm",
+    "rag",
+    "benchmark",
+    "web-scraping"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-21T17:12:35Z",
+  "collected_at": "2026-12-21T17:22:48Z",
+  "analyzed_at": "2026-12-21T17:23:07Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://koivualeksi.github.io/blog/main-content-is-a-policy/ Comments URL: https://news.ycombinator.com/item?id=50993484 Points: 1 # Comments: 1",
+    "pub_date_raw": "Mon, 21 Dec 2026 17:12:35 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261221-009",
+  "title": "Do Equities Reveal Market Expectations of Transformative AI?",
+  "source": "hacker_news",
+  "source_url": "https://davidreganconway.substack.com/p/do-equities-reveal-market-expectations",
+  "summary": "这是一篇来自 Hacker News 的 Substack 文章，探讨股票市场是否反映了投资者对变革性人工智能的预期。该文从金融与 AI 交叉视角分析市场定价如何体现对 AI 颠覆性影响的判断，对理解 AI 投资热度与市场情绪具有参考价值。",
+  "key_points": [
+    "文章探讨股票市场是否已定价变革性 AI 的预期影响",
+    "从金融视角分析 AI 预期如何反映在权益资产价格中",
+    "属于 AI 与金融交叉领域的经济学讨论",
+    "Hacker News 上热度很低（1 分、0 评论），社区关注度有限"
+  ],
+  "tags": [
+    "ai-economics",
+    "market-expectations",
+    "finance",
+    "equities",
+    "agi"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-21T16:35:13Z",
+  "collected_at": "2026-12-21T17:22:48Z",
+  "analyzed_at": "2026-12-21T17:23:30Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://davidreganconway.substack.com/p/do-equities-reveal-market-expectations Comments URL: https://news.ycombinator.com/item?id=50992967 Points: 1 # Comments: 0",
+    "pub_date_raw": "Mon, 21 Dec 2026 16:35:13 +0000"
+  }
+}

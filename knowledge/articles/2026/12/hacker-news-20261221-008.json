@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261221-008",
+  "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+  "source": "hacker_news",
+  "source_url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+  "summary": "卡迪夫大学研究发现，主流 AI 模型在回答数千个开放式文化问题时系统性地偏向日本，反映出训练数据与对齐过程中的文化偏差。该研究提示，模型在跨文化问答中的“默认偏好”可能影响全球用户的认知与公平性，对多语言、多文化 AI 评估具有参考价值。",
+  "key_points": [
+    "研究基于数千个开放式文化问题测试多个 AI 模型，发现日本被显著偏爱。",
+    "偏差可能源于训练语料分布、标注者构成及对齐策略中的文化倾向。",
+    "开放式问答比封闭式基准更容易暴露模型隐含的文化偏好。",
+    "结果提示需建立跨文化评估基准与偏差缓解方法，以提升模型全球适用性。"
+  ],
+  "tags": [
+    "ai-bias",
+    "cultural-bias",
+    "llm-evaluation",
+    "open-ended-qa",
+    "fairness"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-21T16:49:21Z",
+  "collected_at": "2026-12-21T17:22:48Z",
+  "analyzed_at": "2026-12-21T17:23:27Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159 Points: 9 # Comments: 2",
+    "pub_date_raw": "Mon, 21 Dec 2026 16:49:21 +0000"
+  }
+}
