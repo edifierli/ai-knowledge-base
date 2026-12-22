@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261222-008",
+  "title": "AI-GPL v1.0: Copyleft with a 16GB consumer-GPU open-weight reciprocity clause",
+  "source": "hacker_news",
+  "source_url": "https://ai-gpl.org/",
+  "summary": "AI-GPL v1.0 是一个面向 AI 模型的新型 copyleft 许可证提案，核心是在传统开源互惠条款之外加入“16GB 消费级 GPU 开放权重互惠”条款，试图约束大模型权重与训练成果的开放共享。该条目来自 Hacker News，热度很低（2 分、0 评论），但触及 AI 开源许可、权重开放与算力门槛之间的治理争议，对关注模型许可合规与开源 AI 生态的人有一定参考价值。",
+  "key_points": [
+    "提出 AI-GPL v1.0，将 copyleft 互惠理念延伸到 AI 模型与权重层面。",
+    "特色条款以 16GB 消费级 GPU 为门槛，要求达到该算力条件的衍生使用方回馈开放权重。",
+    "试图在开源精神与商业闭源之间建立可执行的许可约束机制。",
+    "来源为 Hacker News 讨论帖，当前仅 2 分且无评论，社区关注度与验证程度都很低。",
+    "该提案的实际法律效力与可执行性尚待检验，属于早期倡议而非成熟标准。"
+  ],
+  "tags": [
+    "ai-licensing",
+    "copyleft",
+    "open-weights",
+    "llm",
+    "open-source-governance"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-22T14:58:06Z",
+  "collected_at": "2026-12-22T15:24:17Z",
+  "analyzed_at": "2026-12-22T15:24:48Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://ai-gpl.org/ Comments URL: https://news.ycombinator.com/item?id=51007615 Points: 2 # Comments: 0",
+    "pub_date_raw": "Tue, 22 Dec 2026 14:58:06 +0000"
+  }
+}

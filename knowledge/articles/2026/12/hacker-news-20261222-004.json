@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261222-004",
+  "title": "Show HN: TokenHubs – Monthly LLM API cost calculator, shareable links",
+  "source": "hacker_news",
+  "source_url": "https://tokenhubs.dev/",
+  "summary": "TokenHubs 是一个面向开发者的月度 LLM API 成本计算器，支持生成可分享的链接，用于估算不同模型与用量下的 API 开销。它属于轻量级工具类项目，对需要做模型选型和预算控制的团队有一定实用价值，但技术深度有限。",
+  "key_points": [
+    "提供按月估算 LLM API 费用的计算功能，覆盖不同模型与 token 用量。",
+    "支持生成可分享链接，便于团队协作与成本方案对比。",
+    "属于工具型 Show HN 项目，技术门槛较低，主要价值在实用性与易用性。",
+    "HN 上仅 1 分、0 评论，社区关注度与验证程度都很低。"
+  ],
+  "tags": [
+    "llm",
+    "cost-calculator",
+    "api",
+    "developer-tools",
+    "show-hn"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-22T15:10:25Z",
+  "collected_at": "2026-12-22T15:24:17Z",
+  "analyzed_at": "2026-12-22T15:24:34Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://tokenhubs.dev/ Comments URL: https://news.ycombinator.com/item?id=51007802 Points: 1 # Comments: 0",
+    "pub_date_raw": "Tue, 22 Dec 2026 15:10:25 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261222-003",
+  "title": "Show HN: TUI-Test – E2E Testing for CLIs,TUIs,AI Harnesses",
+  "source": "hacker_news",
+  "source_url": "https://github.com/microsoft/tui-test",
+  "summary": "微软开源的 TUI-Test 是一个面向 CLI、TUI 和 AI harness 的端到端测试工具，提供可编程控制的实时 PTY，用于录制、调试、追踪和编写测试。该项目近期完成全面重写，新增对 ghostty 等终端模拟器的支持，并已被 Cline、GitHub Copilot 等团队采用，对 AI 编程代理的终端交互测试具有实用价值。",
+  "key_points": [
+    "提供可编程控制的实时 PTY，支持录制、调试、追踪与测试编写",
+    "项目已完成全面重写，并新增 ghostty 等终端模拟器支持",
+    "已被 Cline、GitHub Copilot 等团队采用，具备实际落地验证",
+    "面向 CLI、TUI 及 AI harness 的端到端测试场景，契合 agent 工具链需求"
+  ],
+  "tags": [
+    "tui-testing",
+    "cli",
+    "pty",
+    "e2e-testing",
+    "ai-agent"
+  ],
+  "score": 7,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-22T15:12:38Z",
+  "collected_at": "2026-12-22T15:24:17Z",
+  "analyzed_at": "2026-12-22T15:24:30Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Built this project a few years ago for microsoft/inshellisense, but reposting as we’ve done a full rewrite, added support for new emulators like ghostty, and are having some great adoption from teams like cline & github copilot. It give you or your agent an easy to control live pty for recording, debugging, tracing, or writing tests with Comments URL: https://news.ycombinator.com/item?id=51007829 Points: 2 # Comments: 0",
+    "pub_date_raw": "Tue, 22 Dec 2026 15:12:38 +0000"
+  }
+}

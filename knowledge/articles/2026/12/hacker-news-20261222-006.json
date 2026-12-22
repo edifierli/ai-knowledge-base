@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261222-006",
+  "title": "Google admits AI search is making 'far fewer people' visit websites",
+  "source": "hacker_news",
+  "source_url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+  "summary": "谷歌公开承认其 AI 搜索摘要功能导致访问网站的“人数大幅减少”，这是搜索巨头首次正面确认生成式 AI 对开放网络流量分发的冲击。该表态对内容发布者、SEO 行业和广告生态具有重要影响，也凸显了 AI 搜索与传统网页流量之间的结构性矛盾。",
+  "key_points": [
+    "谷歌承认 AI 搜索使访问网站的人数“大幅减少”，首次正面确认流量分流效应。",
+    "AI 摘要直接回答用户问题，减少用户点击进入原始网页的动机。",
+    "对依赖搜索流量的内容创作者、媒体和 SEO 行业构成直接商业压力。",
+    "可能加速内容方与 AI 平台之间的授权、付费与流量补偿谈判。",
+    "该话题在 Hacker News 引发讨论，反映业界对开放网络可持续性的担忧。"
+  ],
+  "tags": [
+    "ai-search",
+    "google",
+    "web-traffic",
+    "seo",
+    "generative-ai"
+  ],
+  "score": 7,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-22T15:02:41Z",
+  "collected_at": "2026-12-22T15:24:17Z",
+  "analyzed_at": "2026-12-22T15:24:41Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites Comments URL: https://news.ycombinator.com/item?id=51007698 Points: 3 # Comments: 1",
+    "pub_date_raw": "Tue, 22 Dec 2026 15:02:41 +0000"
+  }
+}

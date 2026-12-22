@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261222-001",
+  "title": "Engram-cortex – Graph-native agent memory recall is association, not similarity",
+  "source": "hacker_news",
+  "source_url": "https://github.com/jmm2020/engram-cortex",
+  "summary": "Engram-cortex 是一个面向 AI 智能体的图原生记忆召回项目，主张记忆检索应基于关联（association）而非向量相似度。它试图用图结构组织记忆节点与关系，从而支持更符合人类联想机制的召回路径。该思路对构建长期记忆型 Agent 有参考价值，但目前仅有 GitHub 仓库与 HN 单条提交，缺乏社区讨论与实证数据。",
+  "key_points": [
+    "提出以图关联而非 embedding 相似度作为 Agent 记忆召回的核心机制",
+    "用图结构显式表达记忆节点之间的关系，支持多跳联想式检索",
+    "定位为 Agent 长期记忆组件，可与现有 LLM 应用集成",
+    "来源为 Hacker News 单条提交，暂无评论与社区验证",
+    "项目成熟度与效果评估信息有限，需进一步查看仓库实现"
+  ],
+  "tags": [
+    "agent-memory",
+    "knowledge-graph",
+    "retrieval",
+    "llm",
+    "association"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-22T15:18:45Z",
+  "collected_at": "2026-12-22T15:24:17Z",
+  "analyzed_at": "2026-12-22T15:24:23Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://github.com/jmm2020/engram-cortex Comments URL: https://news.ycombinator.com/item?id=51007922 Points: 1 # Comments: 0",
+    "pub_date_raw": "Tue, 22 Dec 2026 15:18:45 +0000"
+  }
+}

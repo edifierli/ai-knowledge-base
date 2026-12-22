@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261222-002",
+  "title": "Multi-Agent RL: Teaching Open-Weight LLMs to Coordinate",
+  "source": "hacker_news",
+  "source_url": "https://huggingface.co/blog/tngtech/multi-agent-rl-teaching-llms-to-coordinate",
+  "summary": "这是一篇来自 Hugging Face 博客的文章，主题是用多智能体强化学习训练开放权重 LLM 学会相互协调。它关注开放权重模型在协作任务中的训练方法，对研究多智能体系统与开源模型对齐具有参考价值。由于原始条目仅提供标题和链接，缺少正文细节，具体方法、实验设置与结论尚无法核实。",
+  "key_points": [
+    "主题为多智能体强化学习（Multi-Agent RL）在开放权重 LLM 上的应用。",
+    "核心目标是让多个 LLM 智能体学会协调配合，而非单智能体独立完成任务。",
+    "发布在 Hugging Face 博客，面向开源模型社区，强调开放权重模型的可复现性。",
+    "来源为 Hacker News，但当前仅有点赞 1、评论 0，社区关注度较低。",
+    "原始条目未包含正文内容，方法细节与实验结果需访问原文确认。"
+  ],
+  "tags": [
+    "multi-agent",
+    "reinforcement-learning",
+    "open-weights",
+    "llm",
+    "coordination"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-22T15:16:32Z",
+  "collected_at": "2026-12-22T15:24:17Z",
+  "analyzed_at": "2026-12-22T15:24:26Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://huggingface.co/blog/tngtech/multi-agent-rl-teaching-llms-to-coordinate Comments URL: https://news.ycombinator.com/item?id=51007885 Points: 1 # Comments: 0",
+    "pub_date_raw": "Tue, 22 Dec 2026 15:16:32 +0000"
+  }
+}

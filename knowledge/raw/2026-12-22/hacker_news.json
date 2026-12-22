@@ -1,0 +1,142 @@
+[
+  {
+    "source": "hacker_news",
+    "title": "Engram-cortex – Graph-native agent memory recall is association, not similarity",
+    "source_url": "https://github.com/jmm2020/engram-cortex",
+    "content": "Article URL: https://github.com/jmm2020/engram-cortex Comments URL: https://news.ycombinator.com/item?id=51007922 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-22T15:18:45Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://github.com/jmm2020/engram-cortex Comments URL: https://news.ycombinator.com/item?id=51007922 Points: 1 # Comments: 0",
+      "pub_date_raw": "Tue, 22 Dec 2026 15:18:45 +0000"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Multi-Agent RL: Teaching Open-Weight LLMs to Coordinate",
+    "source_url": "https://huggingface.co/blog/tngtech/multi-agent-rl-teaching-llms-to-coordinate",
+    "content": "Article URL: https://huggingface.co/blog/tngtech/multi-agent-rl-teaching-llms-to-coordinate Comments URL: https://news.ycombinator.com/item?id=51007885 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-22T15:16:32Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://huggingface.co/blog/tngtech/multi-agent-rl-teaching-llms-to-coordinate Comments URL: https://news.ycombinator.com/item?id=51007885 Points: 1 # Comments: 0",
+      "pub_date_raw": "Tue, 22 Dec 2026 15:16:32 +0000"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: TUI-Test – E2E Testing for CLIs,TUIs,AI Harnesses",
+    "source_url": "https://github.com/microsoft/tui-test",
+    "content": "Built this project a few years ago for microsoft/inshellisense, but reposting as we’ve done a full rewrite, added support for new emulators like ghostty, and are having some great adoption from teams like cline & github copilot. It give you or your agent an easy to control live pty for recording, debugging, tracing, or writing tests with Comments URL: https://news.ycombinator.com/item?id=51007829 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-22T15:12:38Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Built this project a few years ago for microsoft/inshellisense, but reposting as we’ve done a full rewrite, added support for new emulators like ghostty, and are having some great adoption from teams like cline & github copilot. It give you or your agent an easy to control live pty for recording, debugging, tracing, or writing tests with Comments URL: https://news.ycombinator.com/item?id=51007829 Points: 2 # Comments: 0",
+      "pub_date_raw": "Tue, 22 Dec 2026 15:12:38 +0000"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: TokenHubs – Monthly LLM API cost calculator, shareable links",
+    "source_url": "https://tokenhubs.dev/",
+    "content": "Article URL: https://tokenhubs.dev/ Comments URL: https://news.ycombinator.com/item?id=51007802 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-22T15:10:25Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://tokenhubs.dev/ Comments URL: https://news.ycombinator.com/item?id=51007802 Points: 1 # Comments: 0",
+      "pub_date_raw": "Tue, 22 Dec 2026 15:10:25 +0000"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "The AI Takeover Has Begun (6 More Months Till ASI?)",
+    "source_url": "https://www.youtube.com/watch?v=61VuWX28FGc",
+    "content": "Article URL: https://www.youtube.com/watch?v=61VuWX28FGc Comments URL: https://news.ycombinator.com/item?id=51007747 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-22T15:06:14Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://www.youtube.com/watch?v=61VuWX28FGc Comments URL: https://news.ycombinator.com/item?id=51007747 Points: 1 # Comments: 0",
+      "pub_date_raw": "Tue, 22 Dec 2026 15:06:14 +0000"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Google admits AI search is making 'far fewer people' visit websites",
+    "source_url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "content": "Article URL: https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites Comments URL: https://news.ycombinator.com/item?id=51007698 Points: 3 # Comments: 1",
+    "language": "en",
+    "published_at": "2026-12-22T15:02:41Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites Comments URL: https://news.ycombinator.com/item?id=51007698 Points: 3 # Comments: 1",
+      "pub_date_raw": "Tue, 22 Dec 2026 15:02:41 +0000"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Bezier, AI agent for hardware engineering and CAD",
+    "source_url": "https://bezier.build/",
+    "content": "Article URL: https://bezier.build/ Comments URL: https://news.ycombinator.com/item?id=51007643 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-22T14:59:35Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://bezier.build/ Comments URL: https://news.ycombinator.com/item?id=51007643 Points: 1 # Comments: 0",
+      "pub_date_raw": "Tue, 22 Dec 2026 14:59:35 +0000"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "AI-GPL v1.0: Copyleft with a 16GB consumer-GPU open-weight reciprocity clause",
+    "source_url": "https://ai-gpl.org/",
+    "content": "Article URL: https://ai-gpl.org/ Comments URL: https://news.ycombinator.com/item?id=51007615 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-22T14:58:06Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://ai-gpl.org/ Comments URL: https://news.ycombinator.com/item?id=51007615 Points: 2 # Comments: 0",
+      "pub_date_raw": "Tue, 22 Dec 2026 14:58:06 +0000"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "The centaur phase is over. The AI labs have set Talos in motion",
+    "source_url": "https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai",
+    "content": "Article URL: https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai Comments URL: https://news.ycombinator.com/item?id=51007569 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-22T14:55:44Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://scholarlyfutures.substack.com/p/the-centaur-phase-is-over-the-ai Comments URL: https://news.ycombinator.com/item?id=51007569 Points: 1 # Comments: 0",
+      "pub_date_raw": "Tue, 22 Dec 2026 14:55:44 +0000"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Steroid CLI – Local memory over your project's agent chats and diffs",
+    "source_url": "https://steroidkit.com/",
+    "content": "Article URL: https://steroidkit.com/ Comments URL: https://news.ycombinator.com/item?id=51007512 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-22T14:51:05Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://steroidkit.com/ Comments URL: https://news.ycombinator.com/item?id=51007512 Points: 2 # Comments: 0",
+      "pub_date_raw": "Tue, 22 Dec 2026 14:51:05 +0000"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261222-005",
+  "title": "The AI Takeover Has Begun (6 More Months Till ASI?)",
+  "source": "hacker_news",
+  "source_url": "https://www.youtube.com/watch?v=61VuWX28FGc",
+  "summary": "这是一条 Hacker News 上仅获 1 分、0 条评论的 YouTube 视频链接，标题声称“AI 接管已经开始，距 ASI 还有 6 个月”。该条目没有提供任何正文、技术细节或可验证论据，属于典型的标题党式 AGI/ASI 时间线预测内容，技术情报价值很低。",
+  "key_points": [
+    "条目仅为 YouTube 视频链接，无正文描述、无技术细节，也无评论讨论。",
+    "标题以“AI 接管”和“6 个月到 ASI”作强断言，属于缺乏证据的激进时间线预测。",
+    "Hacker News 上仅 1 分、0 评论，社区未给予关注或认可。",
+    "未涉及具体模型、基准、架构或可复现实验，无法支撑任何技术结论。"
+  ],
+  "tags": [
+    "agi",
+    "asi",
+    "hype",
+    "youtube",
+    "low-signal"
+  ],
+  "score": 10,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-22T15:06:14Z",
+  "collected_at": "2026-12-22T15:24:17Z",
+  "analyzed_at": "2026-12-22T15:24:38Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.youtube.com/watch?v=61VuWX28FGc Comments URL: https://news.ycombinator.com/item?id=51007747 Points: 1 # Comments: 0",
+    "pub_date_raw": "Tue, 22 Dec 2026 15:06:14 +0000"
+  }
+}

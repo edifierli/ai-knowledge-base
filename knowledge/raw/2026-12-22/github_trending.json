@@ -1,0 +1,237 @@
+[
+  {
+    "source": "github_trending",
+    "title": "mattpocock/skills",
+    "source_url": "https://github.com/mattpocock/skills",
+    "content": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "en",
+    "published_at": "2026-12-21T11:32:25Z",
+    "metadata": {
+      "stars": 355217,
+      "forks": 30070,
+      "language": "Shell",
+      "topics": [],
+      "github_id": 1148788086,
+      "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "github_trending",
+    "title": "obra/superpowers",
+    "source_url": "https://github.com/obra/superpowers",
+    "content": "An agentic skills framework & software development methodology that works.\nTopics: ai, brainstorming, coding, obra, sdlc, skills, subagent-driven-development, superpowers",
+    "language": "en",
+    "published_at": "2026-12-18T17:52:18Z",
+    "metadata": {
+      "stars": 342183,
+      "forks": 30324,
+      "language": "Shell",
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
+      "github_id": 1073224795,
+      "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "github_trending",
+    "title": "affaan-m/ECC",
+    "source_url": "https://github.com/affaan-m/ECC",
+    "content": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.\nTopics: ai-agents, anthropic, claude, claude-code, developer-tools, llm, mcp, productivity",
+    "language": "en",
+    "published_at": "2026-12-22T11:17:20Z",
+    "metadata": {
+      "stars": 326645,
+      "forks": 47683,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "github_id": 1136590548,
+      "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "github_trending",
+    "title": "NousResearch/hermes-agent",
+    "source_url": "https://github.com/NousResearch/hermes-agent",
+    "content": "The agent that grows with you\nTopics: ai, ai-agent, ai-agents, anthropic, chatgpt, claude, claude-code, codex, hermes, hermes-agent, llm, nous-research, openai",
+    "language": "en",
+    "published_at": "2026-12-22T15:21:44Z",
+    "metadata": {
+      "stars": 275402,
+      "forks": 63013,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "nous-research",
+        "openai"
+      ],
+      "github_id": 1024554267,
+      "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "github_trending",
+    "title": "multica-ai/andrej-karpathy-skills",
+    "source_url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "content": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+    "language": "en",
+    "published_at": "2026-04-20T10:05:04Z",
+    "metadata": {
+      "stars": 242615,
+      "forks": 24159,
+      "language": null,
+      "topics": [],
+      "github_id": 1142983825,
+      "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "github_trending",
+    "title": "anomalyco/opencode",
+    "source_url": "https://github.com/anomalyco/opencode",
+    "content": "The open source coding agent.",
+    "language": "en",
+    "published_at": "2026-12-22T15:23:31Z",
+    "metadata": {
+      "stars": 235286,
+      "forks": 32414,
+      "language": "Rust",
+      "topics": [],
+      "github_id": 975734319,
+      "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "github_trending",
+    "title": "firecrawl/firecrawl",
+    "source_url": "https://github.com/firecrawl/firecrawl",
+    "content": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.\nTopics: ai, ai-agents, ai-crawler, ai-scraping, ai-search, crawler, data-extraction, html-to-markdown, llm, markdown, scraper, scraping, web-crawler, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping",
+    "language": "en",
+    "published_at": "2026-12-22T13:03:36Z",
+    "metadata": {
+      "stars": 222963,
+      "forks": 11624,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-crawler",
+        "ai-scraping",
+        "ai-search",
+        "crawler",
+        "data-extraction",
+        "html-to-markdown",
+        "llm",
+        "markdown",
+        "scraper",
+        "scraping",
+        "web-crawler",
+        "web-data",
+        "web-data-extraction",
+        "web-scraper",
+        "web-scraping",
+        "web-search",
+        "webscraping"
+      ],
+      "github_id": 787076358,
+      "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "github_trending",
+    "title": "DietrichGebert/ponytail",
+    "source_url": "https://github.com/DietrichGebert/ponytail",
+    "content": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.\nTopics: agent-skills, ai-agents, claude, claude-code, claude-code-plugin, cursor-rules, developer-tools, llm, prompt-engineering, yagni",
+    "language": "en",
+    "published_at": "2026-12-14T17:44:57Z",
+    "metadata": {
+      "stars": 218144,
+      "forks": 12882,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm",
+        "prompt-engineering",
+        "yagni"
+      ],
+      "github_id": 1266797999,
+      "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "github_trending",
+    "title": "anthropics/skills",
+    "source_url": "https://github.com/anthropics/skills",
+    "content": "Public repository for Agent Skills\nTopics: agent-skills",
+    "language": "en",
+    "published_at": "2026-12-17T21:38:31Z",
+    "metadata": {
+      "stars": 210800,
+      "forks": 24608,
+      "language": "Python",
+      "topics": [
+        "agent-skills"
+      ],
+      "github_id": 1061953414,
+      "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  },
+  {
+    "source": "github_trending",
+    "title": "ultraworkers/claw-code",
+    "source_url": "https://github.com/ultraworkers/claw-code",
+    "content": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+    "language": "en",
+    "published_at": "2026-12-22T15:19:37Z",
+    "metadata": {
+      "stars": 194184,
+      "forks": 106502,
+      "language": "Rust",
+      "topics": [],
+      "github_id": 1197021090,
+      "search_query": "(llm OR agent OR langgraph) in:name,description,topics stars:>500"
+    },
+    "collected_at": "2026-12-22T15:24:17Z"
+  }
+]

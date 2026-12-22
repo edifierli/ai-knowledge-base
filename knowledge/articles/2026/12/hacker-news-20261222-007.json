@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261222-007",
+  "title": "Show HN: Bezier, AI agent for hardware engineering and CAD",
+  "source": "hacker_news",
+  "source_url": "https://bezier.build/",
+  "summary": "Bezier 是一个面向硬件工程与 CAD 的 AI agent 产品，在 Hacker News 的 Show HN 板块发布。它试图把 AI agent 能力引入机械设计与硬件开发流程，属于 AI 与 CAD/EDA 工具链结合的新兴方向。当前条目仅有 1 分、0 条评论，缺乏技术细节与社区验证，信息价值有限。",
+  "key_points": [
+    "产品定位为硬件工程与 CAD 场景的 AI agent，而非通用编程助手。",
+    "CAD 与硬件设计是 AI agent 落地较少、门槛较高的垂直领域，具备潜在差异化价值。",
+    "条目仅提供官网链接，未披露模型、CAD 集成方式或技术实现细节。",
+    "Hacker News 上仅 1 分且无评论，尚无社区讨论或实践反馈可供评估。",
+    "需进一步查看官网以确认其支持的 CAD 格式、工作流与商业化形态。"
+  ],
+  "tags": [
+    "ai-agent",
+    "cad",
+    "hardware",
+    "show-hn",
+    "vertical-ai"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-22T14:59:35Z",
+  "collected_at": "2026-12-22T15:24:17Z",
+  "analyzed_at": "2026-12-22T15:24:44Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://bezier.build/ Comments URL: https://news.ycombinator.com/item?id=51007643 Points: 1 # Comments: 0",
+    "pub_date_raw": "Tue, 22 Dec 2026 14:59:35 +0000"
+  }
+}
