@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261223-005",
+  "title": "Why Study Computer Science When AI Can Write Code?",
+  "source": "hacker_news",
+  "source_url": "https://inflected.org/posts/renewed-cs-degree/",
+  "summary": "这是一篇 Hacker News 讨论帖，标题质疑在 AI 能写代码的时代是否还值得学习计算机科学，并链接到一篇博客文章。该话题涉及 AI 编程工具对计算机科学教育价值和职业路径的冲击，对开发者、学生和教育者具有现实参考意义。",
+  "key_points": [
+    "标题直指 AI 代码生成对传统计算机科学学位价值的挑战",
+    "链接指向一篇博客文章，讨论重新审视 CS 学位的必要性",
+    "Hacker News 上的讨论帖，但当前仅有 2 分、0 条评论，热度较低",
+    "核心议题是 AI 工具普及后 CS 教育应培养哪些不可替代的能力"
+  ],
+  "tags": [
+    "ai-coding",
+    "computer-science",
+    "education",
+    "career",
+    "hacker-news"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-23T14:54:43Z",
+  "collected_at": "2026-12-23T15:20:01Z",
+  "analyzed_at": "2026-12-23T15:20:28Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://inflected.org/posts/renewed-cs-degree/ Comments URL: https://news.ycombinator.com/item?id=51023899 Points: 2 # Comments: 0",
+    "pub_date_raw": "Wed, 23 Dec 2026 14:54:43 +0000"
+  }
+}

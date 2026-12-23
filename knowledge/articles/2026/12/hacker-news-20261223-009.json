@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261223-009",
+  "title": "Anthropic, Humans Struggle to Keep Up with AI Agents",
+  "source": "hacker_news",
+  "source_url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
+  "summary": "《华尔街日报》报道 Anthropic 内部在推进 AI Agent 时，人类员工难以跟上智能体的工作节奏与产出速度，反映出前沿实验室在组织流程、监督与协作方式上面临的新挑战。该报道值得关注，因为它揭示了 Agent 能力提升后，人类在审查、决策与责任归属上的瓶颈，而非单纯的技术问题。",
+  "key_points": [
+    "Anthropic 内部部署 AI Agent 后，人类员工在跟进与监督上出现明显吃力。",
+    "报道聚焦组织与流程层面的摩擦，而非模型能力本身。",
+    "人类审查与决策速度成为 Agent 规模化落地的主要瓶颈。",
+    "此类一线观察有助于评估 Agent 在真实工作流中的可用性与风险。"
+  ],
+  "tags": [
+    "ai-agents",
+    "anthropic",
+    "human-ai-collaboration",
+    "workflow",
+    "industry-news"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-23T14:30:26Z",
+  "collected_at": "2026-12-23T15:20:01Z",
+  "analyzed_at": "2026-12-23T15:20:39Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783 Comments URL: https://news.ycombinator.com/item?id=51023563 Points: 4 # Comments: 1",
+    "pub_date_raw": "Wed, 23 Dec 2026 14:30:26 +0000"
+  }
+}

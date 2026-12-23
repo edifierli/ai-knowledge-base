@@ -1,0 +1,142 @@
+[
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Which chips do AI agents pick?",
+    "source_url": "https://socketindex.com/",
+    "content": "Hi all, Using a custom simulation of a PCB design harness across a few of the major models, I observed that, even when a catalogue lookup was available, a majority of the time the model already had a specific part number in mind for a particular function. It would seem that model priors are, and will continue to be, hugely important in this space. An attempt to systematically measure these priors across models/prompts led to this study. Feedback welcome. Matt Comments URL: https://news.ycombinator.com/item?id=51024113 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-23T15:10:46Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Hi all, Using a custom simulation of a PCB design harness across a few of the major models, I observed that, even when a catalogue lookup was available, a majority of the time the model already had a specific part number in mind for a particular function. It would seem that model priors are, and will continue to be, hugely important in this space. An attempt to systematically measure these priors across models/prompts led to this study. Feedback welcome. Matt Comments URL: https://news.ycombinator.com/item?id=51024113 Points: 1 # Comments: 0",
+      "pub_date_raw": "Wed, 23 Dec 2026 15:10:46 +0000"
+    },
+    "collected_at": "2026-12-23T15:20:01Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "AI Money: Noncommutative Monetary Theory",
+    "source_url": "https://wium.ai",
+    "content": "Article URL: https://wium.ai Comments URL: https://news.ycombinator.com/item?id=51024079 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-23T15:08:09Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://wium.ai Comments URL: https://news.ycombinator.com/item?id=51024079 Points: 2 # Comments: 0",
+      "pub_date_raw": "Wed, 23 Dec 2026 15:08:09 +0000"
+    },
+    "collected_at": "2026-12-23T15:20:01Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "China's Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+    "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+    "content": "Article URL: https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips Comments URL: https://news.ycombinator.com/item?id=51023954 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-23T14:59:03Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips Comments URL: https://news.ycombinator.com/item?id=51023954 Points: 1 # Comments: 0",
+      "pub_date_raw": "Wed, 23 Dec 2026 14:59:03 +0000"
+    },
+    "collected_at": "2026-12-23T15:20:01Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Unsloth Desktop: open-source app for running and training AI models",
+    "source_url": "https://unsloth.ai/docs/desktop",
+    "content": "Article URL: https://unsloth.ai/docs/desktop Comments URL: https://news.ycombinator.com/item?id=51023907 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-23T14:55:11Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://unsloth.ai/docs/desktop Comments URL: https://news.ycombinator.com/item?id=51023907 Points: 1 # Comments: 0",
+      "pub_date_raw": "Wed, 23 Dec 2026 14:55:11 +0000"
+    },
+    "collected_at": "2026-12-23T15:20:01Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Why Study Computer Science When AI Can Write Code?",
+    "source_url": "https://inflected.org/posts/renewed-cs-degree/",
+    "content": "Article URL: https://inflected.org/posts/renewed-cs-degree/ Comments URL: https://news.ycombinator.com/item?id=51023899 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-23T14:54:43Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://inflected.org/posts/renewed-cs-degree/ Comments URL: https://news.ycombinator.com/item?id=51023899 Points: 2 # Comments: 0",
+      "pub_date_raw": "Wed, 23 Dec 2026 14:54:43 +0000"
+    },
+    "collected_at": "2026-12-23T15:20:01Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: TokenMire – Polymorphic edge tarpit for AI hacking agent",
+    "source_url": "https://github.com/jmckinley/tokenmire",
+    "content": "Article URL: https://github.com/jmckinley/tokenmire Comments URL: https://news.ycombinator.com/item?id=51023746 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-23T14:44:37Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://github.com/jmckinley/tokenmire Comments URL: https://news.ycombinator.com/item?id=51023746 Points: 1 # Comments: 0",
+      "pub_date_raw": "Wed, 23 Dec 2026 14:44:37 +0000"
+    },
+    "collected_at": "2026-12-23T15:20:01Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Phil, AI Agents for Android Phones",
+    "source_url": "https://news.ycombinator.com/item?id=51023703",
+    "content": "Phil is an open source AI agent that operates your phone like a human does to complete a task. It doesnt need APIs and operates it directly across several apps. Check out the repo and dont forget to leave a star. Drop your thoughts in the thread. https://github.com/davidaluu/Phil Comments URL: https://news.ycombinator.com/item?id=51023703 Points: 3 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-23T14:42:08Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Phil is an open source AI agent that operates your phone like a human does to complete a task. It doesnt need APIs and operates it directly across several apps. Check out the repo and dont forget to leave a star. Drop your thoughts in the thread. https://github.com/davidaluu/Phil Comments URL: https://news.ycombinator.com/item?id=51023703 Points: 3 # Comments: 0",
+      "pub_date_raw": "Wed, 23 Dec 2026 14:42:08 +0000"
+    },
+    "collected_at": "2026-12-23T15:20:01Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "HarnessMinusMinus: A Technical Report on Efficient Agent Harnesses",
+    "source_url": "https://www.microsoft.com/en-us/research/publication/harnessminusminus-a-technical-report-on-efficient-agent-harnesses/",
+    "content": "Article URL: https://www.microsoft.com/en-us/research/publication/harnessminusminus-a-technical-report-on-efficient-agent-harnesses/ Comments URL: https://news.ycombinator.com/item?id=51023683 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-23T14:40:40Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://www.microsoft.com/en-us/research/publication/harnessminusminus-a-technical-report-on-efficient-agent-harnesses/ Comments URL: https://news.ycombinator.com/item?id=51023683 Points: 1 # Comments: 0",
+      "pub_date_raw": "Wed, 23 Dec 2026 14:40:40 +0000"
+    },
+    "collected_at": "2026-12-23T15:20:01Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Anthropic, Humans Struggle to Keep Up with AI Agents",
+    "source_url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
+    "content": "Article URL: https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783 Comments URL: https://news.ycombinator.com/item?id=51023563 Points: 4 # Comments: 1",
+    "language": "en",
+    "published_at": "2026-12-23T14:30:26Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783 Comments URL: https://news.ycombinator.com/item?id=51023563 Points: 4 # Comments: 1",
+      "pub_date_raw": "Wed, 23 Dec 2026 14:30:26 +0000"
+    },
+    "collected_at": "2026-12-23T15:20:01Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
+    "source_url": "https://github.com/voyager67/freefall-windows",
+    "content": "Article URL: https://github.com/voyager67/freefall-windows Comments URL: https://news.ycombinator.com/item?id=51023536 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-23T14:29:12Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://github.com/voyager67/freefall-windows Comments URL: https://news.ycombinator.com/item?id=51023536 Points: 1 # Comments: 0",
+      "pub_date_raw": "Wed, 23 Dec 2026 14:29:12 +0000"
+    },
+    "collected_at": "2026-12-23T15:20:01Z"
+  }
+]

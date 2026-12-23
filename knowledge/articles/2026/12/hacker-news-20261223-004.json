@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261223-004",
+  "title": "Unsloth Desktop: open-source app for running and training AI models",
+  "source": "hacker_news",
+  "source_url": "https://unsloth.ai/docs/desktop",
+  "summary": "Unsloth 发布开源桌面应用 Unsloth Desktop，用于在本地运行和训练 AI 模型。该工具把 Unsloth 的高效微调能力封装成桌面端产品，降低了本地部署与训练模型的门槛，对关注开源模型、本地推理和低成本微调的开发者具有参考价值。",
+  "key_points": [
+    "Unsloth 推出开源桌面应用，支持本地运行与训练 AI 模型。",
+    "将 Unsloth 的高效微调能力产品化，降低本地使用门槛。",
+    "面向希望脱离云端、在个人设备上实验模型的开发者。",
+    "当前 HN 讨论热度很低，尚缺乏社区反馈与实测细节。"
+  ],
+  "tags": [
+    "unsloth",
+    "local-llm",
+    "fine-tuning",
+    "open-source",
+    "desktop-app"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-23T14:55:11Z",
+  "collected_at": "2026-12-23T15:20:01Z",
+  "analyzed_at": "2026-12-23T15:20:25Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://unsloth.ai/docs/desktop Comments URL: https://news.ycombinator.com/item?id=51023907 Points: 1 # Comments: 0",
+    "pub_date_raw": "Wed, 23 Dec 2026 14:55:11 +0000"
+  }
+}

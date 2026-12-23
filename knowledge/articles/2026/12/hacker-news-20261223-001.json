@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261223-001",
+  "title": "Show HN: Which chips do AI agents pick?",
+  "source": "hacker_news",
+  "source_url": "https://socketindex.com/",
+  "summary": "作者用自定义 PCB 设计仿真测试框架，系统测量多个主流大模型在电子元器件选型中的“先验偏好”，发现即使提供目录查询，模型多数时候仍直接给出特定料号。该研究揭示了模型先验在硬件设计辅助中的主导作用，对评估 AI 代理在工程选型场景的可靠性与偏差具有参考价值。",
+  "key_points": [
+    "通过自定义 PCB 设计仿真框架，跨多个主流模型与提示词系统测量元器件选型先验。",
+    "即使可调用目录查询，模型多数情况下仍凭记忆直接给出具体料号。",
+    "结论是模型先验在硬件选型领域影响巨大，且短期内不会消失。",
+    "该研究为评估 AI 代理在工程选型中的偏差与可靠性提供了可复现的测量思路。"
+  ],
+  "tags": [
+    "llm",
+    "agent",
+    "hardware-design",
+    "model-priors",
+    "benchmark"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-23T15:10:46Z",
+  "collected_at": "2026-12-23T15:20:01Z",
+  "analyzed_at": "2026-12-23T15:20:15Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Hi all, Using a custom simulation of a PCB design harness across a few of the major models, I observed that, even when a catalogue lookup was available, a majority of the time the model already had a specific part number in mind for a particular function. It would seem that model priors are, and will continue to be, hugely important in this space. An attempt to systematically measure these priors across models/prompts led to this study. Feedback welcome. Matt Comments URL: https://news.ycombinator.com/item?id=51024113 Points: 1 # Comments: 0",
+    "pub_date_raw": "Wed, 23 Dec 2026 15:10:46 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261223-003",
+  "title": "China's Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+  "source": "hacker_news",
+  "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips",
+  "summary": "彭博社报道称，在无法获得英伟达芯片的情况下，中国 AI 产业正通过自研加速器、软件栈适配和集群架构调整等方式重构其算力基础设施。该报道反映了出口管制下中国 AI 生态的应对策略，对评估全球算力供应链格局、国产芯片替代进展及模型训练成本变化具有参考价值。",
+  "key_points": [
+    "中国 AI 企业正围绕无英伟达芯片的环境重构算力方案，包括国产加速器与替代软件栈。",
+    "报道关注产业层面的适配与工程化努力，而非单一芯片产品发布。",
+    "出口管制推动中国形成相对独立的 AI 硬件与工具链生态。",
+    "该趋势影响全球 AI 算力供应链格局与训练成本结构。"
+  ],
+  "tags": [
+    "ai-infrastructure",
+    "gpu",
+    "china",
+    "export-controls",
+    "hardware"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-23T14:59:03Z",
+  "collected_at": "2026-12-23T15:20:01Z",
+  "analyzed_at": "2026-12-23T15:20:23Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips Comments URL: https://news.ycombinator.com/item?id=51023954 Points: 1 # Comments: 0",
+    "pub_date_raw": "Wed, 23 Dec 2026 14:59:03 +0000"
+  }
+}

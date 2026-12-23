@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261223-002",
+  "title": "AI Money: Noncommutative Monetary Theory",
+  "source": "hacker_news",
+  "source_url": "https://wium.ai",
+  "summary": "这是一条来自 Hacker News 的极低热度条目，指向 wium.ai 上题为《AI Money: Noncommutative Monetary Theory》的文章，讨论将非交换数学结构引入货币理论、并与 AI 经济结合的概念性设想。由于仅有 2 分、0 条评论且无正文摘要，无法判断其论证质量或实际技术内容，目前更像是一个思辨性/投机性提案而非可验证的技术成果。",
+  "key_points": [
+    "条目仅提供标题与链接，无正文内容，信息量极低。",
+    "主题为“非交换货币理论”，属于数学与货币经济学交叉的思辨性框架。",
+    "标题暗示将 AI 与货币理论结合，但缺乏具体机制或实现细节。",
+    "Hacker News 上仅 2 分、0 评论，社区关注度与验证度都很低。",
+    "技术价值与相关性难以评估，需阅读原文才能判断是否具备实质贡献。"
+  ],
+  "tags": [
+    "ai-economics",
+    "monetary-theory",
+    "noncommutative-algebra",
+    "speculative",
+    "hacker-news"
+  ],
+  "score": 2,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-23T15:08:09Z",
+  "collected_at": "2026-12-23T15:20:01Z",
+  "analyzed_at": "2026-12-23T15:20:19Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://wium.ai Comments URL: https://news.ycombinator.com/item?id=51024079 Points: 2 # Comments: 0",
+    "pub_date_raw": "Wed, 23 Dec 2026 15:08:09 +0000"
+  }
+}

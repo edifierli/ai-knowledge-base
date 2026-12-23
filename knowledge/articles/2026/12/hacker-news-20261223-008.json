@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261223-008",
+  "title": "HarnessMinusMinus: A Technical Report on Efficient Agent Harnesses",
+  "source": "hacker_news",
+  "source_url": "https://www.microsoft.com/en-us/research/publication/harnessminusminus-a-technical-report-on-efficient-agent-harnesses/",
+  "summary": "微软研究院发布技术报告《HarnessMinusMinus》，聚焦高效 Agent Harness（智能体运行框架/脚手架）的设计与优化。该报告探讨如何精简智能体执行框架以降低开销、提升效率，对构建生产级 LLM Agent 系统具有参考价值。目前该条目在 Hacker News 上热度极低（1 分、0 评论），信息量有限。",
+  "key_points": [
+    "微软研究院发布关于高效 Agent Harness 的技术报告",
+    "核心议题是精简智能体运行框架以提升效率、降低开销",
+    "面向 LLM Agent 系统的工程实践与架构优化",
+    "Hacker News 讨论热度极低，仅 1 分且无评论",
+    "原始条目仅含链接，缺少具体方法与实验数据细节"
+  ],
+  "tags": [
+    "agent",
+    "llm",
+    "agent-harness",
+    "efficiency",
+    "microsoft-research"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-23T14:40:40Z",
+  "collected_at": "2026-12-23T15:20:01Z",
+  "analyzed_at": "2026-12-23T15:20:37Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.microsoft.com/en-us/research/publication/harnessminusminus-a-technical-report-on-efficient-agent-harnesses/ Comments URL: https://news.ycombinator.com/item?id=51023683 Points: 1 # Comments: 0",
+    "pub_date_raw": "Wed, 23 Dec 2026 14:40:40 +0000"
+  }
+}

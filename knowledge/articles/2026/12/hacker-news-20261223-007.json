@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261223-007",
+  "title": "Phil, AI Agents for Android Phones",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=51023703",
+  "summary": "Phil 是一个开源 Android AI 智能体项目，通过模拟人类操作直接控制手机界面，跨多个应用完成任务，无需依赖各应用 API。其价值在于探索移动端 GUI 自动化与通用智能体的可行性，降低对应用接口的依赖，但当前仅 3 分且无评论，尚属早期项目。",
+  "key_points": [
+    "开源 Android 智能体，以类人方式操作手机完成跨应用任务",
+    "不依赖应用 API，直接通过界面交互驱动多个 App",
+    "项目处于早期阶段，HN 热度低、暂无讨论",
+    "代表移动端 GUI 自动化与通用 agent 的技术方向"
+  ],
+  "tags": [
+    "ai-agent",
+    "android",
+    "gui-automation",
+    "open-source",
+    "mobile"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-23T14:42:08Z",
+  "collected_at": "2026-12-23T15:20:01Z",
+  "analyzed_at": "2026-12-23T15:20:34Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Phil is an open source AI agent that operates your phone like a human does to complete a task. It doesnt need APIs and operates it directly across several apps. Check out the repo and dont forget to leave a star. Drop your thoughts in the thread. https://github.com/davidaluu/Phil Comments URL: https://news.ycombinator.com/item?id=51023703 Points: 3 # Comments: 0",
+    "pub_date_raw": "Wed, 23 Dec 2026 14:42:08 +0000"
+  }
+}

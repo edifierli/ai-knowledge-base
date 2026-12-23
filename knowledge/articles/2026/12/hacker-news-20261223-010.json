@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261223-010",
+  "title": "Show HN: Freefall for Windows – Open-source voice and screen AI desktop agent",
+  "source": "hacker_news",
+  "source_url": "https://github.com/voyager67/freefall-windows",
+  "summary": "这是一个在 Hacker News 上发布的 Show HN 项目，名为 Freefall for Windows，是一个开源、支持语音与屏幕理解的 AI 桌面代理。它试图让 AI 直接操作 Windows 桌面，属于桌面自动化与多模态代理方向，但当前仅 1 分、0 评论，社区关注度极低，信息也仅有仓库链接。",
+  "key_points": [
+    "开源 Windows 桌面 AI 代理，支持语音交互与屏幕内容理解",
+    "定位为可直接操作桌面的 agent，属于 GUI 自动化与多模态方向",
+    "以 Show HN 形式发布，但仅获 1 分且无评论，社区反馈几乎为零",
+    "除 GitHub 链接外缺少技术细节、架构说明与演示信息"
+  ],
+  "tags": [
+    "desktop-agent",
+    "windows",
+    "voice-ai",
+    "screen-understanding",
+    "open-source"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-23T14:29:12Z",
+  "collected_at": "2026-12-23T15:20:01Z",
+  "analyzed_at": "2026-12-23T15:20:42Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://github.com/voyager67/freefall-windows Comments URL: https://news.ycombinator.com/item?id=51023536 Points: 1 # Comments: 0",
+    "pub_date_raw": "Wed, 23 Dec 2026 14:29:12 +0000"
+  }
+}
