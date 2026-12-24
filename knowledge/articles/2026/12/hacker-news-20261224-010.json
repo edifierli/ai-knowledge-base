@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261224-010",
+  "title": "Show HN: Vskill, an agent skill installer that asks before installing scripts",
+  "source": "hacker_news",
+  "source_url": "https://github.com/anton-abyzov/vskill",
+  "summary": "Vskill 是一个面向 AI agent 的技能安装器，其核心特点是在安装脚本前先向用户请求确认，以降低自动执行不可信代码的风险。该项目在 Hacker News 的 Show HN 板块发布，关注点在于 agent 生态中的供应链安全与用户授权机制。",
+  "key_points": [
+    "Vskill 是用于安装 agent 技能（skill）的工具，定位为 agent 技能包管理器。",
+    "安装脚本前会主动询问用户确认，避免静默执行潜在危险代码。",
+    "针对 agent 技能分发中的供应链与代码执行安全风险提供防护。",
+    "项目以开源仓库形式发布在 GitHub，HN 上热度较低（1 分）。"
+  ],
+  "tags": [
+    "agent",
+    "security",
+    "supply-chain",
+    "cli",
+    "open-source"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-24T14:24:45Z",
+  "collected_at": "2026-12-24T15:13:20Z",
+  "analyzed_at": "2026-12-24T15:13:58Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://github.com/anton-abyzov/vskill Comments URL: https://news.ycombinator.com/item?id=51038051 Points: 1 # Comments: 1",
+    "pub_date_raw": "Thu, 24 Dec 2026 14:24:45 +0000"
+  }
+}

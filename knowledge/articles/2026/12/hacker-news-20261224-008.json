@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261224-008",
+  "title": "I'm 17 and never liked coding. Thanks to AI, I have a job as an engineer",
+  "source": "hacker_news",
+  "source_url": "https://www.businessinsider.com/high-school-teenager-career-ai-coding-engineering-2026-12",
+  "summary": "这是一篇 Business Insider 报道，讲述一名 17 岁、原本不喜欢编程的青少年借助 AI 工具获得工程师职位，并在 Hacker News 上引发讨论。该条目反映了 AI 辅助编程正在降低入门门槛、改变初级工程师招聘与技能定义的现实趋势，对评估 AI 对软件工程职业路径的影响具有参考价值。",
+  "key_points": [
+    "一名 17 岁青少年在 AI 辅助下从不喜欢编程转为获得工程师岗位。",
+    "报道来自 Business Insider，在 Hacker News 上获得少量关注与讨论。",
+    "案例体现了 AI 编程工具降低软件开发入门门槛的现象。",
+    "引发关于初级工程师技能要求、招聘标准与职业路径变化的讨论。"
+  ],
+  "tags": [
+    "ai-coding",
+    "career",
+    "software-engineering",
+    "hacker-news",
+    "junior-developers"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-24T14:34:59Z",
+  "collected_at": "2026-12-24T15:13:20Z",
+  "analyzed_at": "2026-12-24T15:13:52Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.businessinsider.com/high-school-teenager-career-ai-coding-engineering-2026-12 Comments URL: https://news.ycombinator.com/item?id=51038182 Points: 3 # Comments: 2",
+    "pub_date_raw": "Thu, 24 Dec 2026 14:34:59 +0000"
+  }
+}

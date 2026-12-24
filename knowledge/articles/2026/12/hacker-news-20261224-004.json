@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261224-004",
+  "title": "Keeping track of intent in AI-generated code",
+  "source": "hacker_news",
+  "source_url": "https://dlants.me/intents.html",
+  "summary": "文章讨论如何在 AI 生成代码中保留和追踪开发者的真实意图，强调代码本身往往无法完整表达需求背景与设计决策。该主题对 AI 辅助编程的代码审查、可维护性和长期演进具有实际意义，因为缺少意图记录会让后续修改和验证变得困难。",
+  "key_points": [
+    "AI 生成代码容易丢失需求背景、约束条件和设计理由，仅靠代码难以还原意图。",
+    "追踪意图有助于代码审查、回归验证和后续维护，避免盲目修改生成结果。",
+    "需要在工作流中显式记录提示、决策依据和假设，而不是只保存最终代码。",
+    "该问题与 AI 编程助手、代码可维护性和工程治理直接相关。"
+  ],
+  "tags": [
+    "ai-coding",
+    "code-review",
+    "intent-tracking",
+    "software-engineering",
+    "maintainability"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-24T14:55:26Z",
+  "collected_at": "2026-12-24T15:13:20Z",
+  "analyzed_at": "2026-12-24T15:13:40Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://dlants.me/intents.html Comments URL: https://news.ycombinator.com/item?id=51038400 Points: 1 # Comments: 0",
+    "pub_date_raw": "Thu, 24 Dec 2026 14:55:26 +0000"
+  }
+}

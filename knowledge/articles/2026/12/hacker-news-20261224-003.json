@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261224-003",
+  "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+  "source": "hacker_news",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "summary": "该条目报道 Meta 内部员工在诉讼未删节文件中承认，其 AI 回答可能把流量从出版商引走，揭示了生成式 AI 摘要功能与内容生态之间的利益冲突。此事重要在于它把平台 AI 产品对新闻与内容创作者商业模式的冲击从推测变为内部知情证据，可能影响监管、版权诉讼与平台责任讨论。",
+  "key_points": [
+    "Meta 员工内部讨论显示其知晓 AI 回答可能减少出版商流量",
+    "相关表述来自企业家诉讼中未删节的法庭文件",
+    "该证据强化了 AI 摘要功能对内容创作者商业模式的冲击",
+    "可能为版权、反垄断及平台责任监管提供事实依据",
+    "HN 讨论热度较低，但议题与 AI 内容生态治理高度相关"
+  ],
+  "tags": [
+    "ai-policy",
+    "content-moderation",
+    "platform-liability",
+    "copyright",
+    "meta"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-24T14:55:51Z",
+  "collected_at": "2026-12-24T15:13:20Z",
+  "analyzed_at": "2026-12-24T15:13:37Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes Comments URL: https://news.ycombinator.com/item?id=51038407 Points: 5 # Comments: 0",
+    "pub_date_raw": "Thu, 24 Dec 2026 14:55:51 +0000"
+  }
+}

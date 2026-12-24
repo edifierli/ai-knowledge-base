@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261224-009",
+  "title": "Show HN: Forge Node – Privacy oriented, AI supported, smart home and automation",
+  "source": "hacker_news",
+  "source_url": "https://github.com/AleksandarDamnjanovic/Forge-Node",
+  "summary": "Forge Node 是一个在 Hacker News 上展示的开源项目，定位为注重隐私、内置 AI 支持的智能家居与自动化平台。它试图把本地化隐私保护与 AI 能力结合到家庭自动化场景中，对关注智能家居数据主权和本地 AI 集成的开发者有一定参考价值，但目前仅有 1 分且无评论，社区验证度很低。",
+  "key_points": [
+    "项目定位为隐私导向的智能家居与自动化系统，强调数据本地化。",
+    "宣称集成 AI 支持，可能用于自动化规则生成或设备控制。",
+    "以 GitHub 开源仓库形式发布，便于自行部署与审计。",
+    "Hacker News 上仅 1 分、0 评论，缺乏社区讨论与成熟度验证。",
+    "与 Home Assistant 等成熟方案相比，差异化主要在隐私与 AI 结合点。"
+  ],
+  "tags": [
+    "smart-home",
+    "privacy",
+    "automation",
+    "ai",
+    "open-source"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-24T14:28:31Z",
+  "collected_at": "2026-12-24T15:13:20Z",
+  "analyzed_at": "2026-12-24T15:13:55Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://github.com/AleksandarDamnjanovic/Forge-Node Comments URL: https://news.ycombinator.com/item?id=51038097 Points: 1 # Comments: 0",
+    "pub_date_raw": "Thu, 24 Dec 2026 14:28:31 +0000"
+  }
+}

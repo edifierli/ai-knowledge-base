@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261224-001",
+  "title": "Are AI Walled Gardens Breaking Open Source? [video]",
+  "source": "hacker_news",
+  "source_url": "https://www.youtube.com/watch?v=Mr2X8GjQL_s",
+  "summary": "这是一条 Hacker News 上关于 YouTube 视频《Are AI Walled Gardens Breaking Open Source?》的提交，讨论 AI 领域的封闭生态（walled gardens）是否正在冲击开源模式。该条目仅有 2 分且无评论，正文信息极少，仅能判断其主题涉及 AI 平台封闭性与开源生态的张力。",
+  "key_points": [
+    "主题聚焦 AI 封闭花园与开源生态之间的冲突与影响",
+    "内容形式为 YouTube 视频，Hacker News 提交仅提供链接与元数据",
+    "提交热度极低（2 分、0 评论），缺乏社区讨论与验证信息",
+    "未提供视频具体论点、数据或结论，技术细节无法评估"
+  ],
+  "tags": [
+    "ai",
+    "open-source",
+    "walled-garden",
+    "ecosystem",
+    "hacker-news"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-24T14:56:19Z",
+  "collected_at": "2026-12-24T15:13:20Z",
+  "analyzed_at": "2026-12-24T15:13:30Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.youtube.com/watch?v=Mr2X8GjQL_s Comments URL: https://news.ycombinator.com/item?id=51038413 Points: 2 # Comments: 0",
+    "pub_date_raw": "Thu, 24 Dec 2026 14:56:19 +0000"
+  }
+}

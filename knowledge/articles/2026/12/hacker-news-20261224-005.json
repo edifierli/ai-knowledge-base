@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261224-005",
+  "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+  "source": "hacker_news",
+  "source_url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+  "summary": "NPR 报道指出，若 SpaceX 按计划发射约一百万颗 AI 数据中心卫星，夜空将因大量卫星反光与轨道遮挡而发生显著变化，天文学观测将受到严重干扰。该议题凸显 AI 算力基础设施扩张与天文观测、夜空保护之间的潜在冲突，值得关注其监管与生态影响。",
+  "key_points": [
+    "SpaceX 计划部署约 100 万颗 AI 数据中心卫星，规模远超现有星座。",
+    "大量卫星将改变夜空外观，并干扰天文观测与夜空保护。",
+    "AI 算力需求正推动轨道基础设施扩张，带来新的监管与生态争议。",
+    "该报道来自 NPR，并在 Hacker News 引发讨论。"
+  ],
+  "tags": [
+    "satellite",
+    "ai-infrastructure",
+    "astronomy",
+    "spacex",
+    "regulation"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-24T14:50:21Z",
+  "collected_at": "2026-12-24T15:13:20Z",
+  "analyzed_at": "2026-12-24T15:13:43Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers Comments URL: https://news.ycombinator.com/item?id=51038338 Points: 3 # Comments: 1",
+    "pub_date_raw": "Thu, 24 Dec 2026 14:50:21 +0000"
+  }
+}
