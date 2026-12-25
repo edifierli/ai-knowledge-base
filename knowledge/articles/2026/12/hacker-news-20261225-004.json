@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261225-004",
+  "title": "Interviewing AI",
+  "source": "hacker_news",
+  "source_url": "https://www.youtube.com/watch?v=GOuUdc4HP3A",
+  "summary": "这是一条 Hacker News 上的视频链接条目，标题为“Interviewing AI”，指向一个 YouTube 视频，但正文仅包含链接与评论地址，没有任何内容摘要或讨论。由于缺乏视频内容与评论信息，无法判断其具体技术主题或价值，整体信息量极低。",
+  "key_points": [
+    "条目仅为 YouTube 视频链接，无正文描述或摘要",
+    "Hacker News 上仅 1 分、0 条评论，几乎无社区讨论",
+    "标题暗示与 AI 面试或对 AI 进行访谈相关，但无法确认具体内容",
+    "缺乏可验证的技术细节，难以评估其实际价值"
+  ],
+  "tags": [
+    "ai",
+    "interview",
+    "video",
+    "hacker-news",
+    "low-signal"
+  ],
+  "score": 10,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-25T15:03:37Z",
+  "collected_at": "2026-12-25T15:19:42Z",
+  "analyzed_at": "2026-12-25T15:20:04Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.youtube.com/watch?v=GOuUdc4HP3A Comments URL: https://news.ycombinator.com/item?id=51050245 Points: 1 # Comments: 0",
+    "pub_date_raw": "Fri, 25 Dec 2026 15:03:37 +0000"
+  }
+}

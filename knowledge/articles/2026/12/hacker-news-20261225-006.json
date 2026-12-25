@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261225-006",
+  "title": "Drowning in AI complaints, UK judge suggests better prompts: Avoid Americanisms",
+  "source": "hacker_news",
+  "source_url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+  "summary": "英国一名法官因收到大量由 AI 生成、质量低劣的诉讼材料而不堪其扰，建议当事人改进提示词，例如避免使用美式英语表达。该事件反映了生成式 AI 进入司法文书场景后带来的格式与语言规范问题，也凸显了提示工程在专业领域中的实际影响。",
+  "key_points": [
+    "英国法官称被大量 AI 生成的投诉与诉讼材料淹没，处理负担显著增加。",
+    "法官建议通过更明确的提示词提升输出质量，并特别提到避免美式英语用法。",
+    "该案例说明 AI 生成内容在司法等专业场景中需要语言与格式规范约束。",
+    "提示工程正从技术话题演变为面向普通用户的实务建议。"
+  ],
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "legal-tech",
+    "ai-governance",
+    "writing"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-25T14:56:44Z",
+  "collected_at": "2026-12-25T15:19:42Z",
+  "analyzed_at": "2026-12-25T15:20:10Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/ Comments URL: https://news.ycombinator.com/item?id=51050170 Points: 3 # Comments: 1",
+    "pub_date_raw": "Fri, 25 Dec 2026 14:56:44 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261225-001",
+  "title": "The LLM Stack: A Practical Guide to Understanding AI",
+  "source": "hacker_news",
+  "source_url": "https://llmstack-book.hitzel.net/",
+  "summary": "这是一本名为《The LLM Stack: A Practical Guide to Understanding AI》的在线书籍，旨在以实用视角帮助读者理解大语言模型技术栈的组成与工作原理。该条目来自 Hacker News，但当前仅获得 1 分且无评论，说明社区关注度极低。其价值在于为初学者提供系统化的 LLM 技术栈入门材料，但缺乏社区验证与讨论。",
+  "key_points": [
+    "内容为面向实践者的 LLM 技术栈入门指南，覆盖理解 AI 所需的核心组件。",
+    "来源为 Hacker News 提交，但仅 1 分、0 评论，社区互动与认可度很低。",
+    "适合作为初学者了解大模型分层架构的参考读物，而非前沿技术突破。",
+    "条目信息有限，未提供书籍章节细节或作者背景，需访问原链接进一步评估。"
+  ],
+  "tags": [
+    "llm",
+    "ai-education",
+    "technical-stack",
+    "book",
+    "hacker-news"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-25T15:19:04Z",
+  "collected_at": "2026-12-25T15:19:42Z",
+  "analyzed_at": "2026-12-25T15:19:56Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://llmstack-book.hitzel.net/ Comments URL: https://news.ycombinator.com/item?id=51050382 Points: 1 # Comments: 0",
+    "pub_date_raw": "Fri, 25 Dec 2026 15:19:04 +0000"
+  }
+}

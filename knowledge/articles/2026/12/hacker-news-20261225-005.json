@@ -1,0 +1,32 @@
+{
+  "id": "hacker-news-20261225-005",
+  "title": "The Grug Brained AI-Developer: An LLM Appendix",
+  "source": "hacker_news",
+  "source_url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+  "summary": "这是一篇来自 Hacker News 的博客文章，标题为《The Grug Brained AI-Developer: An LLM Appendix》，以“Grug 脑”式的朴素视角讨论 AI 开发者与 LLM 的关系。该条目在 HN 上仅获得 3 分且无评论，正文内容未提供，因此只能从标题推断其属于对 AI 辅助开发实践的反思性评论。",
+  "key_points": [
+    "标题借用“Grug 脑”梗，暗示以简单直白的方式审视 AI 开发者行为",
+    "副标题“An LLM Appendix”表明内容与 LLM 使用经验或附录式补充讨论相关",
+    "来源为 Hacker News，但仅 3 分、0 评论，社区关注度很低",
+    "正文未提供，无法确认具体论点、案例或技术细节"
+  ],
+  "tags": [
+    "llm",
+    "ai-developer",
+    "hacker-news",
+    "commentary"
+  ],
+  "score": 2,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-25T14:59:14Z",
+  "collected_at": "2026-12-25T15:19:42Z",
+  "analyzed_at": "2026-12-25T15:20:07Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 3 # Comments: 0",
+    "pub_date_raw": "Fri, 25 Dec 2026 14:59:14 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261225-010",
+  "title": "A 2019 I2C Robotics Board, Revisited with AI Coding Agents",
+  "source": "hacker_news",
+  "source_url": "https://blog.herlein.com/post/rbot-robotics-board-with-ai-agents/",
+  "summary": "文章讲述作者用 AI 编程代理重新开发一块 2019 年的 I2C 机器人控制板，探索如何借助智能体完成嵌入式硬件项目的代码编写与调试。其价值在于展示 AI 编码代理在老旧硬件、底层驱动和 I2C 通信等传统嵌入式场景中的实际可用性与局限。",
+  "key_points": [
+    "以 2019 年的 I2C 机器人板为案例，回顾并重做嵌入式项目",
+    "使用 AI 编程代理辅助生成和调试底层硬件相关代码",
+    "涉及 I2C 通信、外设驱动等典型嵌入式开发任务",
+    "反映 AI 代理在硬件工程中的实用性与需要人工验证的边界"
+  ],
+  "tags": [
+    "ai-coding-agent",
+    "embedded",
+    "i2c",
+    "robotics",
+    "hardware"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-25T14:12:25Z",
+  "collected_at": "2026-12-25T15:19:42Z",
+  "analyzed_at": "2026-12-25T15:20:22Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://blog.herlein.com/post/rbot-robotics-board-with-ai-agents/ Comments URL: https://news.ycombinator.com/item?id=51049773 Points: 1 # Comments: 0",
+    "pub_date_raw": "Fri, 25 Dec 2026 14:12:25 +0000"
+  }
+}

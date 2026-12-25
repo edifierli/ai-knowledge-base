@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261225-003",
+  "title": "What's left for us after AI? China's thinkers have different answers",
+  "source": "hacker_news",
+  "source_url": "https://arnaudbertrand.substack.com/p/whats-left-for-us-after-ai-chinas",
+  "summary": "这是一篇来自 Hacker News 的链接条目，指向一篇 Substack 文章，讨论 AI 普及后人类还剩下什么价值，以及中国思想界对此的不同回答。该条目本身只有标题和链接，没有正文内容，HN 上仅 1 分、0 条评论，属于低热度讨论。其价值在于提供了一个跨文化视角，观察中国学者对 AI 与人类意义、劳动和主体性的思考。",
+  "key_points": [
+    "文章主题是 AI 时代人类剩余价值与意义的追问，聚焦中国思想界的多元回答。",
+    "来源为 Hacker News 链接帖，仅 1 分、0 条评论，社区关注度极低。",
+    "原始条目未包含正文，仅提供标题、链接和评论地址，无法核实具体论点。",
+    "话题属于 AI 社会影响与哲学讨论，而非具体技术实现或工程方案。"
+  ],
+  "tags": [
+    "ai-ethics",
+    "ai-society",
+    "future-of-work",
+    "china",
+    "philosophy"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-25T15:15:22Z",
+  "collected_at": "2026-12-25T15:19:42Z",
+  "analyzed_at": "2026-12-25T15:20:02Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://arnaudbertrand.substack.com/p/whats-left-for-us-after-ai-chinas Comments URL: https://news.ycombinator.com/item?id=51050356 Points: 1 # Comments: 0",
+    "pub_date_raw": "Fri, 25 Dec 2026 15:15:22 +0000"
+  }
+}

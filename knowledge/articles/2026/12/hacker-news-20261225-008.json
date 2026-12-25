@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261225-008",
+  "title": "King Video: Free AI Video Generator Online",
+  "source": "hacker_news",
+  "source_url": "https://www.kingvideo.org/",
+  "summary": "这是 Hacker News 上一条仅含标题和链接的推广式条目，指向名为 King Video 的免费在线 AI 视频生成器网站。条目本身没有正文、技术细节或社区讨论（1 分、0 评论），因此无法据此评估其模型能力、生成质量或商业模式。",
+  "key_points": [
+    "条目仅为标题加链接，无正文描述或技术说明",
+    "来源为 Hacker News，但仅 1 分且 0 评论，缺乏社区验证",
+    "指向的网站宣称提供免费在线 AI 视频生成服务",
+    "未披露底层模型、算力来源、水印或数据使用政策",
+    "信息量不足以判断其技术价值与可靠性"
+  ],
+  "tags": [
+    "ai-video",
+    "video-generation",
+    "generative-ai",
+    "hacker-news",
+    "promotional"
+  ],
+  "score": 10,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-25T14:49:14Z",
+  "collected_at": "2026-12-25T15:19:42Z",
+  "analyzed_at": "2026-12-25T15:20:16Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.kingvideo.org/ Comments URL: https://news.ycombinator.com/item?id=51050112 Points: 1 # Comments: 0",
+    "pub_date_raw": "Fri, 25 Dec 2026 14:49:14 +0000"
+  }
+}
