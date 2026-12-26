@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261226-009",
+  "title": "Smaller nations can verify U.S. and Chinese AI",
+  "source": "hacker_news",
+  "source_url": "https://restofworld.org/2026/ai-safety-verification-smaller-nations/",
+  "summary": "该条目是 Hacker News 上的一则链接分享，指向 Rest of World 的一篇报道，主题是较小国家如何对美中两国的 AI 系统进行安全验证。它关注 AI 安全治理中的第三方核查机制，以及中小国家在美中 AI 竞争格局下可能扮演的独立监督角色。该话题对 AI 治理、国际监管与技术透明度具有政策层面的参考价值，但条目本身仅含标题与链接，缺乏正文细节。",
+  "key_points": [
+    "报道探讨较小国家作为第三方对美中 AI 系统开展安全验证的可能性。",
+    "核心议题是 AI 安全治理中的独立核查与透明度机制。",
+    "涉及美中 AI 竞争背景下中小国家的监管与外交角色。",
+    "条目仅为 Hacker News 链接分享，热度低且无评论，缺少正文内容。"
+  ],
+  "tags": [
+    "ai-safety",
+    "ai-governance",
+    "verification",
+    "geopolitics",
+    "policy"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-26T13:39:32Z",
+  "collected_at": "2026-12-26T14:32:46Z",
+  "analyzed_at": "2026-12-26T14:33:14Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://restofworld.org/2026/ai-safety-verification-smaller-nations/ Comments URL: https://news.ycombinator.com/item?id=51060914 Points: 2 # Comments: 0",
+    "pub_date_raw": "Sat, 26 Dec 2026 13:39:32 +0000"
+  }
+}

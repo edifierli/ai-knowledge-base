@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261226-006",
+  "title": "AI writes code, so I started writing books",
+  "source": "hacker_news",
+  "source_url": "https://beekmann.substack.com/p/writing-books",
+  "summary": "这是一篇来自 Hacker News 的博客文章，作者以“AI 写代码，所以我开始写书”为题，讨论在 AI 大幅降低编程门槛后，个人创作者如何转向写作等更具人类独特性的工作。该条目在 HN 上仅获 2 分且无评论，属于低热度观点类内容，技术信息量有限，但反映了 AI 对职业与创作方式影响的社会讨论。",
+  "key_points": [
+    "文章标题主张 AI 承担编码工作后，作者转向写书这一创作方向",
+    "来源为个人 Substack 博客，属于观点随笔而非技术实现或研究",
+    "HN 条目仅 2 分、0 评论，社区关注度与技术讨论度都很低",
+    "主题涉及 AI 对开发者职业定位与人类创作价值的冲击",
+    "缺乏可验证的技术细节、数据或方法论，参考价值有限"
+  ],
+  "tags": [
+    "ai",
+    "coding",
+    "writing",
+    "career",
+    "opinion"
+  ],
+  "score": 2,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-26T14:07:01Z",
+  "collected_at": "2026-12-26T14:32:46Z",
+  "analyzed_at": "2026-12-26T14:33:05Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://beekmann.substack.com/p/writing-books Comments URL: https://news.ycombinator.com/item?id=51061155 Points: 2 # Comments: 0",
+    "pub_date_raw": "Sat, 26 Dec 2026 14:07:01 +0000"
+  }
+}

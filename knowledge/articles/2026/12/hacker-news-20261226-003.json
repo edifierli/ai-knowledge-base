@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261226-003",
+  "title": "Yet Another Agent Framework – Yaaf",
+  "source": "hacker_news",
+  "source_url": "https://github.com/kimayatech/yaaf",
+  "summary": "Yaaf（Yet Another Agent Framework）是 kimayatech 在 GitHub 上发布的一个新的 AI Agent 框架项目，通过 Hacker News 被提交但热度极低（1 分、0 评论）。该条目仅提供仓库链接，缺少功能描述、架构细节或基准测试，因此目前难以评估其技术差异化。对关注 Agent 框架生态的开发者而言，它可能值得作为候选方案浏览，但现阶段信息价值有限。",
+  "key_points": [
+    "Yaaf 是一个新发布的 Agent 框架开源仓库，托管于 GitHub。",
+    "条目来自 Hacker News，仅 1 分且无评论，社区关注度极低。",
+    "正文未包含功能说明、架构设计或性能对比等实质技术信息。",
+    "需要直接查看仓库 README 才能判断其与 LangChain、AutoGen 等框架的差异。"
+  ],
+  "tags": [
+    "agent",
+    "framework",
+    "llm",
+    "open-source",
+    "github"
+  ],
+  "score": 2,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-26T14:29:30Z",
+  "collected_at": "2026-12-26T14:32:46Z",
+  "analyzed_at": "2026-12-26T14:32:56Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://github.com/kimayatech/yaaf Comments URL: https://news.ycombinator.com/item?id=51061417 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sat, 26 Dec 2026 14:29:30 +0000"
+  }
+}

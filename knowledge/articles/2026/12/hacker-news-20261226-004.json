@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261226-004",
+  "title": "LARL-1.0: Limited AI Reciprocity License",
+  "source": "hacker_news",
+  "source_url": "https://fermi-paradox.space/blog/2026/12/25/larl-1.0/",
+  "summary": "该条目是 Hacker News 上的一则低热度链接，指向一篇提出“LARL-1.0：有限 AI 互惠许可证”的博客文章，讨论 AI 相关软件或模型许可中的互惠条款设计。由于正文未提供实质内容且仅 1 分、0 评论，其技术信息量有限，但 AI 许可证与开源合规是当前值得关注的治理议题。",
+  "key_points": [
+    "标题提出 LARL-1.0（Limited AI Reciprocity License），属于 AI 领域的许可证/许可条款提案。",
+    "来源为 Hacker News，链接指向 fermi-paradox.space 博客，但条目未包含文章正文。",
+    "该条目热度极低（1 分、0 评论），缺乏社区讨论与验证信息。",
+    "AI 互惠许可涉及模型或 AI 软件的使用条件与回馈义务，与开源合规和 AI 治理相关。"
+  ],
+  "tags": [
+    "ai-licensing",
+    "open-source",
+    "ai-governance",
+    "compliance",
+    "hacker-news"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-26T14:28:51Z",
+  "collected_at": "2026-12-26T14:32:46Z",
+  "analyzed_at": "2026-12-26T14:33:00Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://fermi-paradox.space/blog/2026/12/25/larl-1.0/ Comments URL: https://news.ycombinator.com/item?id=51061411 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sat, 26 Dec 2026 14:28:51 +0000"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261226-001",
+  "title": "Ask HN: Why do online retailers block AI access?",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=51061446",
+  "summary": "这是一条 Hacker News 上的 Ask HN 提问，用户反映让 LLM 推荐商品并附上链接时，零售商网站几乎总是拦截 AI 访问，并质疑零售商为何不欢迎这类机器人。该问题触及 AI 代理与电商网站之间的访问控制、反爬虫策略和商业利益冲突，是当前 agent 落地中的现实摩擦点。",
+  "key_points": [
+    "用户通过 LLM 获取商品推荐链接后，目标零售商站点普遍拦截 AI 访问。",
+    "提问者认为零售商应欢迎而非封锁各类机器人，反映出对 AI 导流价值的期待。",
+    "该条目仅有 1 分、0 条评论，属于低热度讨论，尚无社区共识或技术细节。",
+    "核心议题是反爬虫与 bot 防护策略如何区分搜索引擎、AI 代理与恶意抓取。",
+    "涉及 AI 代理访问网页时的身份识别、robots 协议与商业流量归属问题。"
+  ],
+  "tags": [
+    "ai-agents",
+    "web-scraping",
+    "ecommerce",
+    "bot-detection",
+    "llm"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-26T14:32:16Z",
+  "collected_at": "2026-12-26T14:32:46Z",
+  "analyzed_at": "2026-12-26T14:32:51Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "I ask my LLM which product to buy and give a link and almost always it says that site is blocked. I would have thought retailers would welcome instead of block robots of all sorts? Comments URL: https://news.ycombinator.com/item?id=51061446 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sat, 26 Dec 2026 14:32:16 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261226-005",
+  "title": "AI Disclosures Project: 2026 Year in Review",
+  "source": "hacker_news",
+  "source_url": "https://asimovaddendum.substack.com/p/ai-disclosures-project-2026-year",
+  "summary": "该条目是 Hacker News 上的一则链接分享，指向 Substack 文章《AI Disclosures Project: 2026 Year in Review》，讨论 AI 披露项目对 2026 年的年度回顾。条目本身仅包含标题、链接和极少的互动数据（1 分、0 评论），没有正文内容可供分析。其价值在于提示存在关于 AI 透明度与披露实践年度总结的讨论，但具体结论需访问原文才能判断。",
+  "key_points": [
+    "条目为 Hacker News 链接帖，指向 Substack 上的 AI 披露项目 2026 年度回顾文章。",
+    "帖子互动量极低（1 分、0 评论），未形成社区讨论。",
+    "主题涉及 AI 披露（AI disclosures）与透明度实践，属于 AI 治理与合规相关方向。",
+    "提供的描述中不含文章正文，无法提取具体数据、方法或结论。"
+  ],
+  "tags": [
+    "ai-governance",
+    "ai-transparency",
+    "disclosure",
+    "hacker-news",
+    "year-in-review"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-26T14:13:04Z",
+  "collected_at": "2026-12-26T14:32:46Z",
+  "analyzed_at": "2026-12-26T14:33:02Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://asimovaddendum.substack.com/p/ai-disclosures-project-2026-year Comments URL: https://news.ycombinator.com/item?id=51061229 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sat, 26 Dec 2026 14:13:04 +0000"
+  }
+}

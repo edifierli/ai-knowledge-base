@@ -1,0 +1,32 @@
+{
+  "id": "hacker-news-20261226-007",
+  "title": "If AI is so good, why is no one using it?",
+  "source": "hacker_news",
+  "source_url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+  "summary": "这是一篇《卫报》评论文章，讨论尽管 AI 能力被广泛宣传，实际采用率与生产力提升却低于预期，引发对 AI 投资回报和落地障碍的反思。文章在 Hacker News 上获得少量讨论，属于对 AI 经济影响的宏观观察，对评估技术落地现实有参考价值。",
+  "key_points": [
+    "文章质疑 AI 宣传热度与实际使用率之间的落差",
+    "探讨企业采用 AI 面临的成本、信任与工作流整合障碍",
+    "关注 AI 投资回报与生产力提升是否被高估",
+    "属于宏观评论而非技术细节，HN 讨论热度较低"
+  ],
+  "tags": [
+    "ai-adoption",
+    "ai-economics",
+    "productivity",
+    "industry-analysis"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-26T14:04:26Z",
+  "collected_at": "2026-12-26T14:32:46Z",
+  "analyzed_at": "2026-12-26T14:33:08Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy Comments URL: https://news.ycombinator.com/item?id=51061116 Points: 8 # Comments: 7",
+    "pub_date_raw": "Sat, 26 Dec 2026 14:04:26 +0000"
+  }
+}

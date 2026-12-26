@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261226-010",
+  "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=51060903",
+  "summary": "这是一条 Hacker News 上的 Ask HN 讨论帖，提问者询问大家最近一次遇到 AI 诚实回答“我不知道”是什么时候，并追问这种诚实性在现实中究竟有多重要、用户是否已经习惯 AI 编造内容、以及是否还有修复的希望。该讨论触及大模型幻觉与校准（calibration）这一核心可靠性问题，对评估 AI 在关键场景中的可信度具有参考价值。",
+  "key_points": [
+    "讨论聚焦大模型是否会诚实表达不确定性，而非强行给出答案。",
+    "提问者质疑用户是否已对 AI 幻觉习以为常，以及该问题能否被修复。",
+    "涉及幻觉、置信度校准与拒答机制等模型可靠性议题。",
+    "帖子获得 29 分、42 条评论，属于中等热度的社区讨论。",
+    "对高风险场景下 AI 可信度与产品设计有参考意义。"
+  ],
+  "tags": [
+    "llm",
+    "hallucination",
+    "calibration",
+    "ai-reliability",
+    "hacker-news"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-26T13:37:46Z",
+  "collected_at": "2026-12-26T14:32:46Z",
+  "analyzed_at": "2026-12-26T14:33:17Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "And how critical is it in reality? Are we already used to the fact that AI can make things up? Or there is still hope that it will be fixed? Comments URL: https://news.ycombinator.com/item?id=51060903 Points: 29 # Comments: 42",
+    "pub_date_raw": "Sat, 26 Dec 2026 13:37:46 +0000"
+  }
+}
