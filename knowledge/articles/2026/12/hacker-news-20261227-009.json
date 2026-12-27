@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261227-009",
+  "title": "Genealogy Agent Skills",
+  "source": "hacker_news",
+  "source_url": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills",
+  "summary": "这是一个名为 Genealogy Agent Skills 的 GitHub 项目，在 Hacker News 上被提交但热度很低（2 分、0 评论）。从名称看，它面向家谱/族谱研究场景，提供供 AI 智能体使用的技能（skills）集合，可能包含检索、推理或数据整理类的工作流封装。其价值在于把 agent 技能机制应用到垂直领域（家谱研究），但当前信息量极少，缺乏文档与实现细节，技术参考价值有限。",
+  "key_points": [
+    "项目托管于 GitHub，主题为家谱研究领域的 agent 技能集合",
+    "在 Hacker News 上仅获 2 分且无评论，社区关注度极低",
+    "属于将 agent skills 模式应用于垂直专业场景的尝试",
+    "缺少 README 摘要、实现细节与评测数据，难以评估实际效果"
+  ],
+  "tags": [
+    "agent",
+    "agent-skills",
+    "genealogy",
+    "vertical-ai",
+    "github"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-27T12:47:53Z",
+  "collected_at": "2026-12-27T14:56:32Z",
+  "analyzed_at": "2026-12-27T14:57:12Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "Article URL: https://github.com/ItIsCuthNotCup/genealogy-agent-skills Comments URL: https://news.ycombinator.com/item?id=51073264 Points: 2 # Comments: 0",
+    "pub_date_raw": "Sun, 27 Dec 2026 12:47:53 +0000"
+  }
+}

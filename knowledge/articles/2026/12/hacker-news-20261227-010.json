@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261227-010",
+  "title": "Same Work, 5× the Cost: How Agent Harnesses Silently Break Prompt Caching",
+  "source": "hacker_news",
+  "source_url": "https://ut-infraai.github.io/2026/12/22/hopt/",
+  "summary": "该条目是一篇技术文章，讨论 Agent Harness（智能体运行框架）如何在不易察觉的情况下破坏 Prompt Caching，导致相同工作量下成本最高可达 5 倍。文章揭示了提示缓存失效对 LLM 应用成本结构的显著影响，对构建和优化智能体系统的工程实践具有直接参考价值。",
+  "key_points": [
+    "Agent Harness 的某些实现方式会静默地使 Prompt Caching 失效，从而大幅推高调用成本。",
+    "相同任务在缓存失效时成本可达正常情况的 5 倍，说明缓存命中率是智能体成本优化的关键变量。",
+    "该问题具有隐蔽性，开发者往往难以从表面日志中察觉缓存未命中。",
+    "文章提供了针对智能体框架缓存友好性设计的分析与优化思路。"
+  ],
+  "tags": [
+    "llm",
+    "agent",
+    "prompt-caching",
+    "cost-optimization",
+    "infrastructure"
+  ],
+  "score": 7,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-27T10:15:53Z",
+  "collected_at": "2026-12-27T14:56:32Z",
+  "analyzed_at": "2026-12-27T14:57:15Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "Article URL: https://ut-infraai.github.io/2026/12/22/hopt/ Comments URL: https://news.ycombinator.com/item?id=51072340 Points: 4 # Comments: 0",
+    "pub_date_raw": "Sun, 27 Dec 2026 10:15:53 +0000"
+  }
+}

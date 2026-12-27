@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261227-002",
+  "title": "A sparse optimizer for 2.5x faster LLM fine-tuning on Apple Silicon",
+  "source": "hacker_news",
+  "source_url": "https://twitter.com/danveloper/status/2136945603066130838",
+  "summary": "该条目是 Hacker News 上的一条低热度链接，指向一条推文，宣称提出了一种稀疏优化器，可在 Apple Silicon 上实现 2.5 倍更快的 LLM 微调。由于正文仅有链接与元数据、无技术细节，其重要性在于提示了端侧/本地 LLM 微调性能优化的方向，但当前信息不足以验证其方法或效果。",
+  "key_points": [
+    "主题为面向 Apple Silicon 的稀疏优化器，声称将 LLM 微调速度提升约 2.5 倍。",
+    "来源为 Hacker News 转发的 Twitter 帖子，HN 仅 3 分、0 条评论，社区关注度很低。",
+    "条目未提供算法细节、基准测试条件或代码链接，无法评估其真实性与可复现性。",
+    "若属实，对本地端侧 LLM 微调与内存受限场景有潜在价值。"
+  ],
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "optimizer",
+    "apple-silicon",
+    "sparse-training"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-27T14:29:13Z",
+  "collected_at": "2026-12-27T14:56:32Z",
+  "analyzed_at": "2026-12-27T14:56:53Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "Article URL: https://twitter.com/danveloper/status/2136945603066130838 Comments URL: https://news.ycombinator.com/item?id=51074171 Points: 3 # Comments: 0",
+    "pub_date_raw": "Sun, 27 Dec 2026 14:29:13 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261227-006",
+  "title": "Six ways to give a coding agent your API rules",
+  "source": "hacker_news",
+  "source_url": "https://blog.russel.fr/blog/enforcing-guidelines-with-coding-agents/",
+  "summary": "这篇文章讨论了让编码代理遵守 API 规则的六种方法，聚焦于如何通过提示、配置或工具约束来确保 AI 编码助手遵循团队规范。该主题与 AI 辅助开发中的代码一致性和工程治理密切相关，对使用编码代理的团队具有实践参考价值。",
+  "key_points": [
+    "文章提出六种让编码代理遵循 API 规则的具体方法",
+    "核心问题是如何在 AI 辅助编码中强制执行团队规范",
+    "涉及编码代理的提示工程与约束机制设计",
+    "对提升 AI 生成代码的一致性和可维护性有实际意义"
+  ],
+  "tags": [
+    "coding-agent",
+    "api-design",
+    "prompt-engineering",
+    "ai-coding",
+    "developer-tools"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-27T13:29:42Z",
+  "collected_at": "2026-12-27T14:56:32Z",
+  "analyzed_at": "2026-12-27T14:57:04Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "Article URL: https://blog.russel.fr/blog/enforcing-guidelines-with-coding-agents/ Comments URL: https://news.ycombinator.com/item?id=51073601 Points: 2 # Comments: 1",
+    "pub_date_raw": "Sun, 27 Dec 2026 13:29:42 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261227-008",
+  "title": "Show HN: Browsewright – Pin web flows as APIs/Cron, or use live Browser MCP",
+  "source": "hacker_news",
+  "source_url": "https://github.com/Yuikij/browsewright",
+  "summary": "Browsewright 是一个开源浏览器自动化工具，可将网页操作流程固定为可复用的 API 或定时任务，也支持通过实时 Browser MCP 让 AI 代理直接操控浏览器。它把“录制/固化网页流程”与“MCP 实时控制”两种模式结合，降低了把网页操作接入自动化与智能体的门槛，对 RPA、数据抓取和 agent 工具链有一定参考价值。",
+  "key_points": [
+    "支持将网页操作流程固化为 API 或 Cron 定时任务，便于重复执行与调度。",
+    "提供 live Browser MCP 模式，可供 AI 代理实时驱动浏览器完成交互。",
+    "项目以开源形式发布在 GitHub，属于浏览器自动化与 agent 工具方向。",
+    "当前 HN 热度极低（1 分、0 评论），成熟度与社区验证尚不明确。"
+  ],
+  "tags": [
+    "browser-automation",
+    "mcp",
+    "agent",
+    "cron",
+    "open-source"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-27T12:49:25Z",
+  "collected_at": "2026-12-27T14:56:32Z",
+  "analyzed_at": "2026-12-27T14:57:09Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "Article URL: https://github.com/Yuikij/browsewright Comments URL: https://news.ycombinator.com/item?id=51073280 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sun, 27 Dec 2026 12:49:25 +0000"
+  }
+}

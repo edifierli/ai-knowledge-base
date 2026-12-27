@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261227-004",
+  "title": "Show HN: Stoker – open-source LLM inference engine optimized for AMD RDNA3 GPUs",
+  "source": "hacker_news",
+  "source_url": "https://github.com/TimGasch/stoker",
+  "summary": "Stoker 是一个面向 AMD RDNA3 GPU 的开源 LLM 推理引擎，旨在为 AMD 消费级显卡提供专门的推理优化。由于主流推理框架多优先适配 NVIDIA，该项目填补了 RDNA3 架构上的性能优化空白，对希望低成本本地部署大模型的用户具有参考价值。目前该条目在 Hacker News 上热度很低，尚无讨论，成熟度有待验证。",
+  "key_points": [
+    "开源 LLM 推理引擎，专门针对 AMD RDNA3 架构 GPU 做优化",
+    "填补主流推理框架对 AMD 消费级显卡支持不足的空白",
+    "有助于降低本地大模型推理的硬件门槛与成本",
+    "Hacker News 上仅 1 分、0 评论，社区关注度与项目成熟度尚不明确"
+  ],
+  "tags": [
+    "llm-inference",
+    "amd-gpu",
+    "rdna3",
+    "open-source",
+    "local-llm"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-27T13:39:26Z",
+  "collected_at": "2026-12-27T14:56:32Z",
+  "analyzed_at": "2026-12-27T14:56:58Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "Article URL: https://github.com/TimGasch/stoker Comments URL: https://news.ycombinator.com/item?id=51073679 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sun, 27 Dec 2026 13:39:26 +0000"
+  }
+}

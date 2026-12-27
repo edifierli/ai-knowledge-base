@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261227-003",
+  "title": "Show HN: ShardStow – Pack 5,676 ebooks (3.4 GB) into 627 MB with an int-only LLM",
+  "source": "hacker_news",
+  "source_url": "https://github.com/nandhinianandj/shardstow",
+  "summary": "ShardStow 是一个开源压缩工具，声称利用仅使用整数运算的 LLM 将 5,676 本电子书（3.4 GB）压缩至 627 MB，压缩比约 5.4:1。其价值在于探索用语言模型作为通用压缩器、并以 int-only 推理降低算力开销的可行性，但当前仅有极简描述、无基准对比与可复现细节，技术可信度有待验证。",
+  "key_points": [
+    "项目声称将 3.4 GB 电子书压缩到 627 MB，压缩比约 5.4:1，属于 LLM 辅助压缩方向。",
+    "核心卖点是 int-only LLM，即避免浮点运算以降低推理成本，可能便于在 CPU 或边缘设备上运行。",
+    "作者自述仅用数天完成，并以 AI 作为结对编程助手，属于快速原型而非成熟工程。",
+    "条目信息极少，缺少压缩/解压速度、模型规模、与 zstd/xz 等传统压缩器的对比数据。",
+    "HN 上仅 1 分、0 评论，社区尚未形成验证或讨论，需谨慎看待其宣称效果。"
+  ],
+  "tags": [
+    "llm",
+    "compression",
+    "int-only",
+    "open-source",
+    "prototype"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-27T14:08:07Z",
+  "collected_at": "2026-12-27T14:56:32Z",
+  "analyzed_at": "2026-12-27T14:56:56Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "I built this over the last few days, with using AI as the extreme programming style buddy and me as the strategist(not getting too deep into the details) Comments URL: https://news.ycombinator.com/item?id=51073952 Points: 1 # Comments: 0",
+    "pub_date_raw": "Sun, 27 Dec 2026 14:08:07 +0000"
+  }
+}

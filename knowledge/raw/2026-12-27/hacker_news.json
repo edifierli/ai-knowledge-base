@@ -1,0 +1,142 @@
+[
+  {
+    "source": "hacker_news",
+    "title": "Rust's LLM policy doesn't work",
+    "source_url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+    "content": "Article URL: https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/ Comments URL: https://news.ycombinator.com/item?id=51074176 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-27T14:29:52Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/ Comments URL: https://news.ycombinator.com/item?id=51074176 Points: 2 # Comments: 0",
+      "pub_date_raw": "Sun, 27 Dec 2026 14:29:52 +0000"
+    },
+    "collected_at": "2026-12-27T14:56:32Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "A sparse optimizer for 2.5x faster LLM fine-tuning on Apple Silicon",
+    "source_url": "https://twitter.com/danveloper/status/2136945603066130838",
+    "content": "Article URL: https://twitter.com/danveloper/status/2136945603066130838 Comments URL: https://news.ycombinator.com/item?id=51074171 Points: 3 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-27T14:29:13Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://twitter.com/danveloper/status/2136945603066130838 Comments URL: https://news.ycombinator.com/item?id=51074171 Points: 3 # Comments: 0",
+      "pub_date_raw": "Sun, 27 Dec 2026 14:29:13 +0000"
+    },
+    "collected_at": "2026-12-27T14:56:32Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: ShardStow – Pack 5,676 ebooks (3.4 GB) into 627 MB with an int-only LLM",
+    "source_url": "https://github.com/nandhinianandj/shardstow",
+    "content": "I built this over the last few days, with using AI as the extreme programming style buddy and me as the strategist(not getting too deep into the details) Comments URL: https://news.ycombinator.com/item?id=51073952 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-27T14:08:07Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "I built this over the last few days, with using AI as the extreme programming style buddy and me as the strategist(not getting too deep into the details) Comments URL: https://news.ycombinator.com/item?id=51073952 Points: 1 # Comments: 0",
+      "pub_date_raw": "Sun, 27 Dec 2026 14:08:07 +0000"
+    },
+    "collected_at": "2026-12-27T14:56:32Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Stoker – open-source LLM inference engine optimized for AMD RDNA3 GPUs",
+    "source_url": "https://github.com/TimGasch/stoker",
+    "content": "Article URL: https://github.com/TimGasch/stoker Comments URL: https://news.ycombinator.com/item?id=51073679 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-27T13:39:26Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://github.com/TimGasch/stoker Comments URL: https://news.ycombinator.com/item?id=51073679 Points: 1 # Comments: 0",
+      "pub_date_raw": "Sun, 27 Dec 2026 13:39:26 +0000"
+    },
+    "collected_at": "2026-12-27T14:56:32Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "AI coding agent isn't done just because it says so",
+    "source_url": "https://reggieescobar.com/posts/ai-agent-definition-of-done/",
+    "content": "Article URL: https://reggieescobar.com/posts/ai-agent-definition-of-done/ Comments URL: https://news.ycombinator.com/item?id=51073628 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-27T13:33:09Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://reggieescobar.com/posts/ai-agent-definition-of-done/ Comments URL: https://news.ycombinator.com/item?id=51073628 Points: 1 # Comments: 0",
+      "pub_date_raw": "Sun, 27 Dec 2026 13:33:09 +0000"
+    },
+    "collected_at": "2026-12-27T14:56:32Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Six ways to give a coding agent your API rules",
+    "source_url": "https://blog.russel.fr/blog/enforcing-guidelines-with-coding-agents/",
+    "content": "Article URL: https://blog.russel.fr/blog/enforcing-guidelines-with-coding-agents/ Comments URL: https://news.ycombinator.com/item?id=51073601 Points: 2 # Comments: 1",
+    "language": "en",
+    "published_at": "2026-12-27T13:29:42Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://blog.russel.fr/blog/enforcing-guidelines-with-coding-agents/ Comments URL: https://news.ycombinator.com/item?id=51073601 Points: 2 # Comments: 1",
+      "pub_date_raw": "Sun, 27 Dec 2026 13:29:42 +0000"
+    },
+    "collected_at": "2026-12-27T14:56:32Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Give your MCP service a suggestions endpoint",
+    "source_url": "https://blog.ragg.uk/posts/give-your-mcp-server-a-suggestions-endpoint/",
+    "content": "Article URL: https://blog.ragg.uk/posts/give-your-mcp-server-a-suggestions-endpoint/ Comments URL: https://news.ycombinator.com/item?id=51073512 Points: 1 # Comments: 1",
+    "language": "en",
+    "published_at": "2026-12-27T13:18:34Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://blog.ragg.uk/posts/give-your-mcp-server-a-suggestions-endpoint/ Comments URL: https://news.ycombinator.com/item?id=51073512 Points: 1 # Comments: 1",
+      "pub_date_raw": "Sun, 27 Dec 2026 13:18:34 +0000"
+    },
+    "collected_at": "2026-12-27T14:56:32Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Browsewright – Pin web flows as APIs/Cron, or use live Browser MCP",
+    "source_url": "https://github.com/Yuikij/browsewright",
+    "content": "Article URL: https://github.com/Yuikij/browsewright Comments URL: https://news.ycombinator.com/item?id=51073280 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-27T12:49:25Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://github.com/Yuikij/browsewright Comments URL: https://news.ycombinator.com/item?id=51073280 Points: 1 # Comments: 0",
+      "pub_date_raw": "Sun, 27 Dec 2026 12:49:25 +0000"
+    },
+    "collected_at": "2026-12-27T14:56:32Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Genealogy Agent Skills",
+    "source_url": "https://github.com/ItIsCuthNotCup/genealogy-agent-skills",
+    "content": "Article URL: https://github.com/ItIsCuthNotCup/genealogy-agent-skills Comments URL: https://news.ycombinator.com/item?id=51073264 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-27T12:47:53Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://github.com/ItIsCuthNotCup/genealogy-agent-skills Comments URL: https://news.ycombinator.com/item?id=51073264 Points: 2 # Comments: 0",
+      "pub_date_raw": "Sun, 27 Dec 2026 12:47:53 +0000"
+    },
+    "collected_at": "2026-12-27T14:56:32Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Same Work, 5× the Cost: How Agent Harnesses Silently Break Prompt Caching",
+    "source_url": "https://ut-infraai.github.io/2026/12/22/hopt/",
+    "content": "Article URL: https://ut-infraai.github.io/2026/12/22/hopt/ Comments URL: https://news.ycombinator.com/item?id=51072340 Points: 4 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-27T10:15:53Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://ut-infraai.github.io/2026/12/22/hopt/ Comments URL: https://news.ycombinator.com/item?id=51072340 Points: 4 # Comments: 0",
+      "pub_date_raw": "Sun, 27 Dec 2026 10:15:53 +0000"
+    },
+    "collected_at": "2026-12-27T14:56:32Z"
+  }
+]
