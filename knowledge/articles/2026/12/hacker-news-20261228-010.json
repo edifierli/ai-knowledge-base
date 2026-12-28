@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261228-010",
+  "title": "We Are Using AI Wrong [video]",
+  "source": "hacker_news",
+  "source_url": "https://www.youtube.com/watch?v=Bl9pC_nof8g",
+  "summary": "这是一条 Hacker News 上关于 YouTube 视频《We Are Using AI Wrong》的提交，讨论当前 AI 使用方式可能存在的误区。该条目仅有 2 分且无评论，缺乏正文细节，技术信息量有限，但主题涉及 AI 应用方法论，对关注 AI 实践与批判性讨论的读者有一定参考价值。",
+  "key_points": [
+    "标题主张当前对 AI 的使用方式存在偏差，属于观点性讨论而非技术实现。",
+    "来源为 Hacker News，链接指向 YouTube 视频，正文仅含链接与提交元数据。",
+    "提交仅获 2 分且 0 条评论，社区关注度低，缺乏可验证的细节或数据。",
+    "主题与 AI 应用方法论和批判性反思相关，但无法从现有信息判断其具体论点。"
+  ],
+  "tags": [
+    "ai",
+    "ai-usage",
+    "hacker-news",
+    "discussion",
+    "video"
+  ],
+  "score": 2,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-28T17:42:27Z",
+  "collected_at": "2026-12-28T18:18:03Z",
+  "analyzed_at": "2026-12-28T18:18:45Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.youtube.com/watch?v=Bl9pC_nof8g Comments URL: https://news.ycombinator.com/item?id=51091070 Points: 2 # Comments: 0",
+    "pub_date_raw": "Mon, 28 Dec 2026 17:42:27 +0000"
+  }
+}

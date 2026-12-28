@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261228-003",
+  "title": "Mistral AI discloses breach, asks users to rotate credentials",
+  "source": "hacker_news",
+  "source_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+  "summary": "Mistral AI 披露了一起安全入侵事件，并要求 Vibe Sandbox 用户轮换凭据。该事件凸显了 AI 平台沙箱环境中的凭据泄露风险，对使用该服务的开发者具有直接的安全处置意义。",
+  "key_points": [
+    "Mistral AI 公开披露安全入侵事件，并通知受影响用户轮换凭据。",
+    "受影响范围指向 Vibe Sandbox 用户，涉及沙箱环境中的访问凭据。",
+    "凭据轮换是降低泄露后未授权访问风险的关键应急措施。",
+    "该事件提醒 AI 服务用户关注第三方平台的安全公告与密钥管理。"
+  ],
+  "tags": [
+    "security",
+    "breach",
+    "credential-rotation",
+    "mistral-ai",
+    "sandbox"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-28T18:06:20Z",
+  "collected_at": "2026-12-28T18:18:03Z",
+  "analyzed_at": "2026-12-28T18:18:23Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 5 # Comments: 0",
+    "pub_date_raw": "Mon, 28 Dec 2026 18:06:20 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261228-007",
+  "title": "Show HN: 7MEX – trading system for AI agents (Zig, Agentic trading)",
+  "source": "hacker_news",
+  "source_url": "https://7mex.ai/",
+  "summary": "这是 Hacker News 上一条关于 7MEX 的 Show HN 帖子，7MEX 是一个面向 AI agent 的交易系统，使用 Zig 语言实现，主打 agentic trading 概念。该条目仅有 1 分且无评论，属于早期曝光、社区反馈尚未形成的项目，技术价值需结合其实际架构与安全性进一步验证。",
+  "key_points": [
+    "7MEX 定位为面向 AI agent 的交易系统，强调 agentic trading 场景。",
+    "系统使用 Zig 语言实现，属于较少见的系统编程语言选型。",
+    "帖子来自 Hacker News Show HN，仅 1 分、0 评论，社区关注度极低。",
+    "AI agent 直接参与交易涉及资金安全、风控与合规等高风险问题，需谨慎评估。"
+  ],
+  "tags": [
+    "ai-agents",
+    "trading",
+    "zig",
+    "show-hn",
+    "fintech"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-28T17:48:34Z",
+  "collected_at": "2026-12-28T18:18:03Z",
+  "analyzed_at": "2026-12-28T18:18:35Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://7mex.ai/ Comments URL: https://news.ycombinator.com/item?id=51091177 Points: 1 # Comments: 0",
+    "pub_date_raw": "Mon, 28 Dec 2026 17:48:34 +0000"
+  }
+}

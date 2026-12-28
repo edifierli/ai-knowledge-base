@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261228-004",
+  "title": "Show HN: Kivwick – Floating AI desktop assistant for Windows",
+  "source": "hacker_news",
+  "source_url": "https://kivwick.in/",
+  "summary": "Kivwick 是一款面向 Windows 的悬浮式 AI 桌面助手，主打在屏幕共享时不可见、不占任务栏、不抢焦点，并支持 BYOK、可调透明度以及 DSA、实时面试、系统设计等专用模式。它把 ChatGPT、Gemini、Claude 集成在同一置顶窗口中，还支持本地 Whisper 与 Ollama，目前处于免费公测。其价值在于展示多模型聚合与隐蔽悬浮交互的产品形态，但“屏幕共享不可见”的设计也带来明显的面试作弊与伦理争议。",
+  "key_points": [
+    "悬浮置顶窗口支持透明度调节，且不显示在任务栏、不改变焦点。",
+    "宣称在屏幕共享时不可见，这一特性可能被用于实时面试作弊，存在伦理与合规风险。",
+    "支持 BYOK 模式，并可在同一窗口切换 ChatGPT、Gemini、Claude 等多个模型。",
+    "内置 DSA、实时面试、系统设计等场景化模式，并集成本地 Whisper 与 Ollama。",
+    "目前仅支持 Windows，处于免费公开测试阶段，由独立开发者构建。"
+  ],
+  "tags": [
+    "desktop-app",
+    "ai-assistant",
+    "byok",
+    "multi-model",
+    "windows"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-28T18:05:29Z",
+  "collected_at": "2026-12-28T18:18:03Z",
+  "analyzed_at": "2026-12-28T18:18:26Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Hi, I am an independent software developer. For many months, I have been building an app that competes with apps like LockedIn AI, Cluely, MeetAssist, Final Round AI, etc. Kivwick opens on top of the screen and does not appear while sharing your screen. Its icon does not appear on the taskbar, and it does not change the focus. It offers adjustable transparency, BYOK, and modes specially designed for DSA, live interviews, and system design. Most importantly, it has ChatGPT, Gemini, and Claude in the same window that stays on top with the same opacity and shortcuts. It gives instant answers depending on the model you have chosen. It also has local Whisper and Ollama integration. Currently, it is in free public beta. It is available for Windows only as of now. Please share what you think about the features it provides with the BYOK concept. Comments URL: https://news.ycombinator.com/item?id=51091520 Points: 1 # Comments: 0",
+    "pub_date_raw": "Mon, 28 Dec 2026 18:05:29 +0000"
+  }
+}

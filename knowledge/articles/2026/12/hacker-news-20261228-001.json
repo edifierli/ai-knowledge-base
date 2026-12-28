@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261228-001",
+  "title": "South Korea is building AI to hunt down blocked sites",
+  "source": "hacker_news",
+  "source_url": "https://proton.me/blog/south-korea-ai-site-blocker",
+  "summary": "该条目报道韩国正在开发 AI 系统以识别并封锁被屏蔽网站，来源为 Proton 博客并在 Hacker News 上被讨论。它涉及 AI 在内容审查与网络治理中的应用，值得关注其对隐私、言论自由和网络中立性的影响。",
+  "key_points": [
+    "韩国正在构建用于发现和封锁受限网站的 AI 系统",
+    "该报道来自 Proton 博客，并在 Hacker News 上引发讨论",
+    "AI 被用于自动化内容识别与网络访问控制",
+    "此类系统可能影响隐私保护、言论自由和网络中立性"
+  ],
+  "tags": [
+    "ai-governance",
+    "censorship",
+    "privacy",
+    "network-policy",
+    "content-moderation"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-28T18:16:38Z",
+  "collected_at": "2026-12-28T18:18:03Z",
+  "analyzed_at": "2026-12-28T18:18:17Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://proton.me/blog/south-korea-ai-site-blocker Comments URL: https://news.ycombinator.com/item?id=51091702 Points: 3 # Comments: 0",
+    "pub_date_raw": "Mon, 28 Dec 2026 18:16:38 +0000"
+  }
+}

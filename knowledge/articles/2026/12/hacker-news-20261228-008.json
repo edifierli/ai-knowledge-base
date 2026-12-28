@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261228-008",
+  "title": "AI coding will increase your incident rate",
+  "source": "hacker_news",
+  "source_url": "https://www.sylvainkalache.com/blog/ai-coding-will-increase-your-incident-rate",
+  "summary": "这是一篇 Hacker News 上的博客文章，标题主张 AI 辅助编程会提高生产事故率。该文讨论 AI 生成代码在质量、可维护性与运维风险方面可能带来的负面影响，对正在大规模引入 AI 编码工具的工程团队具有警示意义。由于正文未提供，具体论据与数据无法核实。",
+  "key_points": [
+    "文章核心观点是 AI 编码工具可能推高线上事故发生率",
+    "讨论聚焦 AI 生成代码的质量、可维护性与运维风险",
+    "对采用 AI 辅助开发的团队具有风险提示价值",
+    "HN 条目互动量极低，缺乏社区讨论与验证"
+  ],
+  "tags": [
+    "ai-coding",
+    "software-engineering",
+    "reliability",
+    "incident-management",
+    "devtools"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-28T17:47:33Z",
+  "collected_at": "2026-12-28T18:18:03Z",
+  "analyzed_at": "2026-12-28T18:18:38Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.sylvainkalache.com/blog/ai-coding-will-increase-your-incident-rate Comments URL: https://news.ycombinator.com/item?id=51091160 Points: 1 # Comments: 0",
+    "pub_date_raw": "Mon, 28 Dec 2026 17:47:33 +0000"
+  }
+}

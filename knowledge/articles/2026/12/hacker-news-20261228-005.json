@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261228-005",
+  "title": "Sony PlayStation privacy policy says personal data may train AI",
+  "source": "hacker_news",
+  "source_url": "https://www.playstation.com/en-us/legal/privacy-policy/",
+  "summary": "索尼 PlayStation 隐私政策更新显示，用户的个人数据可能被用于训练 AI 模型，这一条款在 Hacker News 上引发关注。该条目本身信息量有限，但反映了消费级平台将用户数据纳入 AI 训练管线的普遍趋势，对隐私合规、数据治理和用户知情同意具有参考价值。",
+  "key_points": [
+    "PlayStation 隐私政策明确个人数据可能用于 AI 训练，属于条款层面的变化而非技术发布。",
+    "该条目来自 Hacker News，仅 1 分且无评论，说明社区讨论热度很低。",
+    "此类条款涉及用户知情同意、数据用途边界与隐私合规风险。",
+    "反映大型消费平台将用户数据纳入 AI 训练管线的行业趋势。"
+  ],
+  "tags": [
+    "privacy",
+    "ai-training",
+    "data-governance",
+    "policy",
+    "playstation"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-28T17:54:32Z",
+  "collected_at": "2026-12-28T18:18:03Z",
+  "analyzed_at": "2026-12-28T18:18:29Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.playstation.com/en-us/legal/privacy-policy/ Comments URL: https://news.ycombinator.com/item?id=51091300 Points: 1 # Comments: 0",
+    "pub_date_raw": "Mon, 28 Dec 2026 17:54:32 +0000"
+  }
+}

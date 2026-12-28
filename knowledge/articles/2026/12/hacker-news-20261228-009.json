@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261228-009",
+  "title": "AI agents struggle when you change your mind",
+  "source": "hacker_news",
+  "source_url": "https://arxiv.org/abs/2612.41016",
+  "summary": "该条目是 Hacker News 上对一篇 arXiv 论文的讨论，标题指出 AI 智能体在用户改变主意时表现不佳。它涉及智能体在动态、多轮交互中处理需求变更与意图修正的能力，属于 agent 可靠性与人机协作方向，对评估智能体的鲁棒性有参考价值。",
+  "key_points": [
+    "主题是 AI 智能体面对用户中途改变需求时的失败模式",
+    "来源为 arXiv 论文，经 Hacker News 提交讨论，热度较低（4 分、1 条评论）",
+    "关注点在于多轮交互中的意图追踪与计划修正能力",
+    "对智能体鲁棒性评估和人机协作设计具有参考意义"
+  ],
+  "tags": [
+    "ai-agents",
+    "llm",
+    "robustness",
+    "human-ai-interaction",
+    "arxiv"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-28T17:45:54Z",
+  "collected_at": "2026-12-28T18:18:03Z",
+  "analyzed_at": "2026-12-28T18:18:41Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://arxiv.org/abs/2612.41016 Comments URL: https://news.ycombinator.com/item?id=51091134 Points: 4 # Comments: 1",
+    "pub_date_raw": "Mon, 28 Dec 2026 17:45:54 +0000"
+  }
+}

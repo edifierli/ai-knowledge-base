@@ -1,0 +1,142 @@
+[
+  {
+    "source": "hacker_news",
+    "title": "South Korea is building AI to hunt down blocked sites",
+    "source_url": "https://proton.me/blog/south-korea-ai-site-blocker",
+    "content": "Article URL: https://proton.me/blog/south-korea-ai-site-blocker Comments URL: https://news.ycombinator.com/item?id=51091702 Points: 3 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-28T18:16:38Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://proton.me/blog/south-korea-ai-site-blocker Comments URL: https://news.ycombinator.com/item?id=51091702 Points: 3 # Comments: 0",
+      "pub_date_raw": "Mon, 28 Dec 2026 18:16:38 +0000"
+    },
+    "collected_at": "2026-12-28T18:18:03Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Evidence of distillation in AI models' outputs",
+    "source_url": "https://epoch.ai/publications/evidence-of-distillation",
+    "content": "Article URL: https://epoch.ai/publications/evidence-of-distillation Comments URL: https://news.ycombinator.com/item?id=51091548 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-28T18:07:07Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://epoch.ai/publications/evidence-of-distillation Comments URL: https://news.ycombinator.com/item?id=51091548 Points: 1 # Comments: 0",
+      "pub_date_raw": "Mon, 28 Dec 2026 18:07:07 +0000"
+    },
+    "collected_at": "2026-12-28T18:18:03Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "source_url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "content": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 5 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-28T18:06:20Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 5 # Comments: 0",
+      "pub_date_raw": "Mon, 28 Dec 2026 18:06:20 +0000"
+    },
+    "collected_at": "2026-12-28T18:18:03Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Kivwick – Floating AI desktop assistant for Windows",
+    "source_url": "https://kivwick.in/",
+    "content": "Hi, I am an independent software developer. For many months, I have been building an app that competes with apps like LockedIn AI, Cluely, MeetAssist, Final Round AI, etc. Kivwick opens on top of the screen and does not appear while sharing your screen. Its icon does not appear on the taskbar, and it does not change the focus. It offers adjustable transparency, BYOK, and modes specially designed for DSA, live interviews, and system design. Most importantly, it has ChatGPT, Gemini, and Claude in the same window that stays on top with the same opacity and shortcuts. It gives instant answers depending on the model you have chosen. It also has local Whisper and Ollama integration. Currently, it is in free public beta. It is available for Windows only as of now. Please share what you think about the features it provides with the BYOK concept. Comments URL: https://news.ycombinator.com/item?id=51091520 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-28T18:05:29Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Hi, I am an independent software developer. For many months, I have been building an app that competes with apps like LockedIn AI, Cluely, MeetAssist, Final Round AI, etc. Kivwick opens on top of the screen and does not appear while sharing your screen. Its icon does not appear on the taskbar, and it does not change the focus. It offers adjustable transparency, BYOK, and modes specially designed for DSA, live interviews, and system design. Most importantly, it has ChatGPT, Gemini, and Claude in the same window that stays on top with the same opacity and shortcuts. It gives instant answers depending on the model you have chosen. It also has local Whisper and Ollama integration. Currently, it is in free public beta. It is available for Windows only as of now. Please share what you think about the features it provides with the BYOK concept. Comments URL: https://news.ycombinator.com/item?id=51091520 Points: 1 # Comments: 0",
+      "pub_date_raw": "Mon, 28 Dec 2026 18:05:29 +0000"
+    },
+    "collected_at": "2026-12-28T18:18:03Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Sony PlayStation privacy policy says personal data may train AI",
+    "source_url": "https://www.playstation.com/en-us/legal/privacy-policy/",
+    "content": "Article URL: https://www.playstation.com/en-us/legal/privacy-policy/ Comments URL: https://news.ycombinator.com/item?id=51091300 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-28T17:54:32Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://www.playstation.com/en-us/legal/privacy-policy/ Comments URL: https://news.ycombinator.com/item?id=51091300 Points: 1 # Comments: 0",
+      "pub_date_raw": "Mon, 28 Dec 2026 17:54:32 +0000"
+    },
+    "collected_at": "2026-12-28T18:18:03Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "AI Is Making Everything Sound the Same",
+    "source_url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+    "content": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51091258 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-28T17:52:44Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51091258 Points: 1 # Comments: 0",
+      "pub_date_raw": "Mon, 28 Dec 2026 17:52:44 +0000"
+    },
+    "collected_at": "2026-12-28T18:18:03Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: 7MEX – trading system for AI agents (Zig, Agentic trading)",
+    "source_url": "https://7mex.ai/",
+    "content": "Article URL: https://7mex.ai/ Comments URL: https://news.ycombinator.com/item?id=51091177 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-28T17:48:34Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://7mex.ai/ Comments URL: https://news.ycombinator.com/item?id=51091177 Points: 1 # Comments: 0",
+      "pub_date_raw": "Mon, 28 Dec 2026 17:48:34 +0000"
+    },
+    "collected_at": "2026-12-28T18:18:03Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "AI coding will increase your incident rate",
+    "source_url": "https://www.sylvainkalache.com/blog/ai-coding-will-increase-your-incident-rate",
+    "content": "Article URL: https://www.sylvainkalache.com/blog/ai-coding-will-increase-your-incident-rate Comments URL: https://news.ycombinator.com/item?id=51091160 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-28T17:47:33Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://www.sylvainkalache.com/blog/ai-coding-will-increase-your-incident-rate Comments URL: https://news.ycombinator.com/item?id=51091160 Points: 1 # Comments: 0",
+      "pub_date_raw": "Mon, 28 Dec 2026 17:47:33 +0000"
+    },
+    "collected_at": "2026-12-28T18:18:03Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "AI agents struggle when you change your mind",
+    "source_url": "https://arxiv.org/abs/2612.41016",
+    "content": "Article URL: https://arxiv.org/abs/2612.41016 Comments URL: https://news.ycombinator.com/item?id=51091134 Points: 4 # Comments: 1",
+    "language": "en",
+    "published_at": "2026-12-28T17:45:54Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://arxiv.org/abs/2612.41016 Comments URL: https://news.ycombinator.com/item?id=51091134 Points: 4 # Comments: 1",
+      "pub_date_raw": "Mon, 28 Dec 2026 17:45:54 +0000"
+    },
+    "collected_at": "2026-12-28T18:18:03Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "We Are Using AI Wrong [video]",
+    "source_url": "https://www.youtube.com/watch?v=Bl9pC_nof8g",
+    "content": "Article URL: https://www.youtube.com/watch?v=Bl9pC_nof8g Comments URL: https://news.ycombinator.com/item?id=51091070 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-28T17:42:27Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+      "description": "Article URL: https://www.youtube.com/watch?v=Bl9pC_nof8g Comments URL: https://news.ycombinator.com/item?id=51091070 Points: 2 # Comments: 0",
+      "pub_date_raw": "Mon, 28 Dec 2026 17:42:27 +0000"
+    },
+    "collected_at": "2026-12-28T18:18:03Z"
+  }
+]

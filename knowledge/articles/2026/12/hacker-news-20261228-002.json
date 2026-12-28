@@ -1,0 +1,32 @@
+{
+  "id": "hacker-news-20261228-002",
+  "title": "Evidence of distillation in AI models' outputs",
+  "source": "hacker_news",
+  "source_url": "https://epoch.ai/publications/evidence-of-distillation",
+  "summary": "Epoch AI 发布研究，提出从 AI 模型输出中识别“蒸馏”痕迹的证据，即模型可能通过模仿其他模型输出进行训练。该议题关系到模型来源透明度、许可合规与评测可信度，对理解前沿模型能力来源和监管具有参考价值。",
+  "key_points": [
+    "研究聚焦于从模型输出中检测蒸馏信号，而非依赖内部权重或训练日志。",
+    "蒸馏证据可用于判断模型是否间接复用其他模型能力，涉及许可与合规风险。",
+    "该分析对模型评测、能力归因和 AI 治理透明度有直接影响。",
+    "条目来自 Hacker News，讨论热度低，属于早期传播阶段。"
+  ],
+  "tags": [
+    "model-distillation",
+    "ai-governance",
+    "model-evaluation",
+    "transparency"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-28T18:07:07Z",
+  "collected_at": "2026-12-28T18:18:03Z",
+  "analyzed_at": "2026-12-28T18:18:20Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://epoch.ai/publications/evidence-of-distillation Comments URL: https://news.ycombinator.com/item?id=51091548 Points: 1 # Comments: 0",
+    "pub_date_raw": "Mon, 28 Dec 2026 18:07:07 +0000"
+  }
+}
