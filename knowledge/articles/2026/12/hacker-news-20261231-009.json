@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261231-009",
+  "title": "Show HN: Afield, an MCP that lets your agents access your Safari tabs",
+  "source": "hacker_news",
+  "source_url": "https://afield.weichart.de",
+  "summary": "Afield 是一个面向 AI 智能体的 MCP 服务器，允许智能体访问用户 Safari 浏览器中的标签页内容。它把浏览器上下文接入 MCP 生态，使智能体能够读取用户当前浏览的网页信息，从而支持更贴近真实工作流的检索与自动化任务。该条目来自 Hacker News 的 Show HN，热度较低，但代表了 MCP 工具向本地浏览器数据扩展的趋势。",
+  "key_points": [
+    "提供 MCP 接口，让智能体读取 Safari 标签页内容",
+    "将本地浏览器上下文接入 AI 智能体工作流",
+    "属于 Show HN 展示的个人/早期项目，社区关注度低",
+    "体现 MCP 生态向浏览器与本地数据源扩展的方向"
+  ],
+  "tags": [
+    "mcp",
+    "agent",
+    "browser",
+    "safari",
+    "tool-use"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-31T10:30:46Z",
+  "collected_at": "2026-12-31T15:52:00Z",
+  "analyzed_at": "2026-12-31T15:52:50Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "Article URL: https://afield.weichart.de Comments URL: https://news.ycombinator.com/item?id=51130920 Points: 1 # Comments: 0",
+    "pub_date_raw": "Thu, 31 Dec 2026 10:30:46 +0000"
+  }
+}

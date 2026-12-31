@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261231-006",
+  "title": "MCP Toolbox for Databases",
+  "source": "hacker_news",
+  "source_url": "https://github.com/googleapis/mcp-toolbox",
+  "summary": "Google 开源的 MCP Toolbox for Databases 是一个面向数据库的 MCP 工具集，旨在让 AI 代理通过标准化协议安全访问数据库。它降低了将 LLM 与数据库集成时的工具封装与权限管理成本，对构建数据驱动的智能体应用具有参考价值。",
+  "key_points": [
+    "由 Google 开源，提供面向数据库的 MCP 工具实现",
+    "让 AI 代理以标准化方式查询和操作数据库",
+    "有助于统一工具封装、连接管理与访问控制",
+    "可作为构建数据驱动智能体应用的基础组件"
+  ],
+  "tags": [
+    "mcp",
+    "database",
+    "agent",
+    "llm",
+    "google"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-31T12:43:23Z",
+  "collected_at": "2026-12-31T15:52:00Z",
+  "analyzed_at": "2026-12-31T15:52:41Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "Article URL: https://github.com/googleapis/mcp-toolbox Comments URL: https://news.ycombinator.com/item?id=51132029 Points: 2 # Comments: 0",
+    "pub_date_raw": "Thu, 31 Dec 2026 12:43:23 +0000"
+  }
+}

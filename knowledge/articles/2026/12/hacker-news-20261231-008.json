@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261231-008",
+  "title": "Show HN: Rebut – $0-LLM Rust gate to catch weak or tampered AI-written tests",
+  "source": "hacker_news",
+  "source_url": "https://github.com/tensegral/rebut",
+  "summary": "Rebut 是一个用 Rust 编写的零 LLM 成本校验工具，用于拦截 AI 生成但质量薄弱或被篡改的测试。它通过确定性规则而非调用大模型来检查测试有效性，降低 CI 成本并提升测试可信度。该项目在 Hacker News 上以 Show HN 形式发布，关注度较低，但切中了 AI 辅助编码中测试质量难以保障的实际痛点。",
+  "key_points": [
+    "使用 Rust 实现，无需调用 LLM，运行成本为零且结果确定可复现。",
+    "目标是识别 AI 编写的弱测试或被篡改的测试，防止虚假通过。",
+    "可作为 CI 门禁集成，在代码合入前拦截低质量测试。",
+    "项目处于早期阶段，Hacker News 上仅获得 1 分和 1 条评论，社区验证有限。"
+  ],
+  "tags": [
+    "rust",
+    "testing",
+    "ai-code-review",
+    "ci",
+    "static-analysis"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-31T10:43:51Z",
+  "collected_at": "2026-12-31T15:52:00Z",
+  "analyzed_at": "2026-12-31T15:52:47Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "Article URL: https://github.com/tensegral/rebut Comments URL: https://news.ycombinator.com/item?id=51131030 Points: 1 # Comments: 1",
+    "pub_date_raw": "Thu, 31 Dec 2026 10:43:51 +0000"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261231-001",
+  "title": "I built and shut down an agent swarm harness (and then pivoted)",
+  "source": "hacker_news",
+  "source_url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness/",
+  "summary": "这是一篇 Hacker News 上分享的个人工程复盘文章，作者讲述自己构建并最终关停了一个多智能体集群（agent swarm）编排框架，随后转向其他方向。它属于多智能体系统实践中的失败经验分享，对评估 agent swarm 架构的实际可行性与常见陷阱有参考价值，但当前仅有点赞 2、评论 0，社区关注度很低。",
+  "key_points": [
+    "作者自建了 agent swarm harness（多智能体编排框架）并最终将其关停，随后进行了方向转型。",
+    "内容属于一线实践者的失败复盘，而非论文或产品发布，侧重工程取舍与踩坑经验。",
+    "涉及多智能体编排、任务分发与协作等 agent 基础设施话题。",
+    "Hacker News 上仅 2 分、0 评论，尚未形成社区讨论或验证。",
+    "正文未提供，具体技术细节与失败原因需访问原文确认。"
+  ],
+  "tags": [
+    "agent",
+    "multi-agent",
+    "orchestration",
+    "postmortem",
+    "llm"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-31T15:12:12Z",
+  "collected_at": "2026-12-31T15:52:00Z",
+  "analyzed_at": "2026-12-31T15:52:24Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "Article URL: https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness/ Comments URL: https://news.ycombinator.com/item?id=51133830 Points: 2 # Comments: 0",
+    "pub_date_raw": "Thu, 31 Dec 2026 15:12:12 +0000"
+  }
+}

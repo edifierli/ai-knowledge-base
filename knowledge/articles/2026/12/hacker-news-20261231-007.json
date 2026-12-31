@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20261231-007",
+  "title": "Show HN: Build a website in Blood or C++ in one file (with an AI agent)",
+  "source": "hacker_news",
+  "source_url": "https://github.com/skprasad-korture/blood-cpp-website-kit",
+  "summary": "这是一个在 Hacker News 上发布的 Show HN 项目，名为 blood-cpp-website-kit，宣称可以用 Blood 或 C++ 在单个文件中构建网站，并借助 AI agent 辅助开发。该项目属于小众编程语言与 AI 编码代理结合的实验性工具，技术价值有限，主要体现为趣味性和探索性。",
+  "key_points": [
+    "项目提供单文件方式用 Blood 或 C++ 构建网站的工具包",
+    "强调结合 AI agent 辅助生成或开发代码",
+    "Blood 是较为小众的编程语言，相关生态和资料较少",
+    "Hacker News 上仅获 2 分且无评论，社区关注度很低",
+    "属于实验性/趣味性项目，实际生产可用性存疑"
+  ],
+  "tags": [
+    "ai-agent",
+    "cpp",
+    "blood-lang",
+    "web-dev",
+    "show-hn"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-31T12:02:21Z",
+  "collected_at": "2026-12-31T15:52:00Z",
+  "analyzed_at": "2026-12-31T15:52:44Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "Article URL: https://github.com/skprasad-korture/blood-cpp-website-kit Comments URL: https://news.ycombinator.com/item?id=51131673 Points: 2 # Comments: 0",
+    "pub_date_raw": "Thu, 31 Dec 2026 12:02:21 +0000"
+  }
+}

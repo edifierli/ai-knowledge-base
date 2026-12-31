@@ -1,0 +1,142 @@
+[
+  {
+    "source": "hacker_news",
+    "title": "I built and shut down an agent swarm harness (and then pivoted)",
+    "source_url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness/",
+    "content": "Article URL: https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness/ Comments URL: https://news.ycombinator.com/item?id=51133830 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-31T15:12:12Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness/ Comments URL: https://news.ycombinator.com/item?id=51133830 Points: 2 # Comments: 0",
+      "pub_date_raw": "Thu, 31 Dec 2026 15:12:12 +0000"
+    },
+    "collected_at": "2026-12-31T15:52:00Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Neuro-symbolic MCP microkernel – 100% compliance on a local 14B LLM",
+    "source_url": "https://github.com/1timnightingale/neuroSymbolic",
+    "content": "Article URL: https://github.com/1timnightingale/neuroSymbolic Comments URL: https://news.ycombinator.com/item?id=51133678 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-31T15:01:48Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://github.com/1timnightingale/neuroSymbolic Comments URL: https://news.ycombinator.com/item?id=51133678 Points: 1 # Comments: 0",
+      "pub_date_raw": "Thu, 31 Dec 2026 15:01:48 +0000"
+    },
+    "collected_at": "2026-12-31T15:52:00Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Ask HN: Have you ever tried running an LLM backwards?",
+    "source_url": "https://news.ycombinator.com/item?id=51132714",
+    "content": "Comments URL: https://news.ycombinator.com/item?id=51132714 Points: 2 # Comments: 2",
+    "language": "en",
+    "published_at": "2026-12-31T13:52:08Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Comments URL: https://news.ycombinator.com/item?id=51132714 Points: 2 # Comments: 2",
+      "pub_date_raw": "Thu, 31 Dec 2026 13:52:08 +0000"
+    },
+    "collected_at": "2026-12-31T15:52:00Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Temperature and Beyond: Controlling What Your LLM Says",
+    "source_url": "https://vinithavn.substack.com/p/temperature-and-beyond-controlling",
+    "content": "Article URL: https://vinithavn.substack.com/p/temperature-and-beyond-controlling Comments URL: https://news.ycombinator.com/item?id=51132547 Points: 3 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-31T13:38:01Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://vinithavn.substack.com/p/temperature-and-beyond-controlling Comments URL: https://news.ycombinator.com/item?id=51132547 Points: 3 # Comments: 0",
+      "pub_date_raw": "Thu, 31 Dec 2026 13:38:01 +0000"
+    },
+    "collected_at": "2026-12-31T15:52:00Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Clay Engine – A game engine built for your coding agent",
+    "source_url": "https://clayengine.com/",
+    "content": "Article URL: https://clayengine.com/ Comments URL: https://news.ycombinator.com/item?id=51132291 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-31T13:11:59Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://clayengine.com/ Comments URL: https://news.ycombinator.com/item?id=51132291 Points: 1 # Comments: 0",
+      "pub_date_raw": "Thu, 31 Dec 2026 13:11:59 +0000"
+    },
+    "collected_at": "2026-12-31T15:52:00Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "MCP Toolbox for Databases",
+    "source_url": "https://github.com/googleapis/mcp-toolbox",
+    "content": "Article URL: https://github.com/googleapis/mcp-toolbox Comments URL: https://news.ycombinator.com/item?id=51132029 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-31T12:43:23Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://github.com/googleapis/mcp-toolbox Comments URL: https://news.ycombinator.com/item?id=51132029 Points: 2 # Comments: 0",
+      "pub_date_raw": "Thu, 31 Dec 2026 12:43:23 +0000"
+    },
+    "collected_at": "2026-12-31T15:52:00Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Build a website in Blood or C++ in one file (with an AI agent)",
+    "source_url": "https://github.com/skprasad-korture/blood-cpp-website-kit",
+    "content": "Article URL: https://github.com/skprasad-korture/blood-cpp-website-kit Comments URL: https://news.ycombinator.com/item?id=51131673 Points: 2 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-31T12:02:21Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://github.com/skprasad-korture/blood-cpp-website-kit Comments URL: https://news.ycombinator.com/item?id=51131673 Points: 2 # Comments: 0",
+      "pub_date_raw": "Thu, 31 Dec 2026 12:02:21 +0000"
+    },
+    "collected_at": "2026-12-31T15:52:00Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Rebut – $0-LLM Rust gate to catch weak or tampered AI-written tests",
+    "source_url": "https://github.com/tensegral/rebut",
+    "content": "Article URL: https://github.com/tensegral/rebut Comments URL: https://news.ycombinator.com/item?id=51131030 Points: 1 # Comments: 1",
+    "language": "en",
+    "published_at": "2026-12-31T10:43:51Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://github.com/tensegral/rebut Comments URL: https://news.ycombinator.com/item?id=51131030 Points: 1 # Comments: 1",
+      "pub_date_raw": "Thu, 31 Dec 2026 10:43:51 +0000"
+    },
+    "collected_at": "2026-12-31T15:52:00Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Show HN: Afield, an MCP that lets your agents access your Safari tabs",
+    "source_url": "https://afield.weichart.de",
+    "content": "Article URL: https://afield.weichart.de Comments URL: https://news.ycombinator.com/item?id=51130920 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-31T10:30:46Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://afield.weichart.de Comments URL: https://news.ycombinator.com/item?id=51130920 Points: 1 # Comments: 0",
+      "pub_date_raw": "Thu, 31 Dec 2026 10:30:46 +0000"
+    },
+    "collected_at": "2026-12-31T15:52:00Z"
+  },
+  {
+    "source": "hacker_news",
+    "title": "Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels",
+    "source_url": "https://arxiv.org/abs/2612.41668",
+    "content": "Article URL: https://arxiv.org/abs/2612.41668 Comments URL: https://news.ycombinator.com/item?id=51130858 Points: 1 # Comments: 0",
+    "language": "en",
+    "published_at": "2026-12-31T10:23:59Z",
+    "metadata": {
+      "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+      "description": "Article URL: https://arxiv.org/abs/2612.41668 Comments URL: https://news.ycombinator.com/item?id=51130858 Points: 1 # Comments: 0",
+      "pub_date_raw": "Thu, 31 Dec 2026 10:23:59 +0000"
+    },
+    "collected_at": "2026-12-31T15:52:00Z"
+  }
+]

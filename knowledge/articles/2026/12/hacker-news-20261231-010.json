@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261231-010",
+  "title": "Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels",
+  "source": "hacker_news",
+  "source_url": "https://arxiv.org/abs/2612.41668",
+  "summary": "该条目介绍了一篇 arXiv 论文，主题是通过固定 GPU 内核中的归约顺序来实现批处理不变（batch-invariant）的大模型推理服务。其核心意义在于消除因批大小变化导致的浮点归约顺序差异，从而让不同 batch 配置下的输出保持一致，提升推理服务的可复现性与稳定性。",
+  "key_points": [
+    "提出通过固定 GPU 内核中的归约顺序实现 batch-invariant 的 LLM 推理服务",
+    "针对批大小变化引起的浮点归约顺序差异导致的输出不一致问题",
+    "目标是提升推理结果的可复现性与服务稳定性",
+    "来源为 Hacker News 上的 arXiv 论文链接，当前热度很低（1 分、0 评论）"
+  ],
+  "tags": [
+    "llm-serving",
+    "gpu-kernels",
+    "numerical-stability",
+    "inference",
+    "reproducibility"
+  ],
+  "score": 6,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-31T10:23:59Z",
+  "collected_at": "2026-12-31T15:52:00Z",
+  "analyzed_at": "2026-12-31T15:52:53Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "Article URL: https://arxiv.org/abs/2612.41668 Comments URL: https://news.ycombinator.com/item?id=51130858 Points: 1 # Comments: 0",
+    "pub_date_raw": "Thu, 31 Dec 2026 10:23:59 +0000"
+  }
+}

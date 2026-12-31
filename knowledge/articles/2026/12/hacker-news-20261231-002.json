@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261231-002",
+  "title": "Show HN: Neuro-symbolic MCP microkernel – 100% compliance on a local 14B LLM",
+  "source": "hacker_news",
+  "source_url": "https://github.com/1timnightingale/neuroSymbolic",
+  "summary": "这是一个在 Hacker News 上发布的 Show HN 项目，提出神经符号 MCP 微内核，声称在本地 14B 参数 LLM 上实现 100% 合规。其核心思路是用符号化约束层约束神经模型的工具调用行为，以提升本地小模型在 MCP 场景下的可靠性。该条目仅有 1 分且无评论，属于早期低热度项目，技术价值需进一步验证。",
+  "key_points": [
+    "项目提出神经符号 MCP 微内核，将符号约束与神经模型结合以保障工具调用合规。",
+    "宣称在本地 14B LLM 上达到 100% 合规率，强调无需云端大模型即可可靠执行。",
+    "发布在 Hacker News 的 Show HN 板块，但仅获 1 分、0 评论，社区关注度极低。",
+    "仓库链接为 GitHub，具体实现细节与基准测试方法尚未在条目中给出。"
+  ],
+  "tags": [
+    "mcp",
+    "neuro-symbolic",
+    "llm",
+    "local-inference",
+    "tool-use"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-31T15:01:48Z",
+  "collected_at": "2026-12-31T15:52:00Z",
+  "analyzed_at": "2026-12-31T15:52:28Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "Article URL: https://github.com/1timnightingale/neuroSymbolic Comments URL: https://news.ycombinator.com/item?id=51133678 Points: 1 # Comments: 0",
+    "pub_date_raw": "Thu, 31 Dec 2026 15:01:48 +0000"
+  }
+}

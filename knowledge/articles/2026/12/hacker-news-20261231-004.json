@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261231-004",
+  "title": "Temperature and Beyond: Controlling What Your LLM Says",
+  "source": "hacker_news",
+  "source_url": "https://vinithavn.substack.com/p/temperature-and-beyond-controlling",
+  "summary": "这是一篇讨论如何控制大语言模型输出行为的文章，标题聚焦于温度参数及其他采样控制手段。它面向希望更精细地调节 LLM 生成结果的开发者，帮助理解随机性与可控性之间的权衡。由于仅提供了链接与极少的元数据，具体技术细节无法从原文核实。",
+  "key_points": [
+    "文章主题是 LLM 输出控制，核心切入点是 temperature 参数。",
+    "标题暗示除温度外还涉及其他采样或解码控制方法。",
+    "内容来自 Substack 技术博客，经 Hacker News 提交但热度很低（3 分、0 评论）。",
+    "对开发者理解生成随机性与输出可控性有参考价值，但缺乏可验证的细节。"
+  ],
+  "tags": [
+    "llm",
+    "sampling",
+    "temperature",
+    "prompt-engineering",
+    "inference"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-31T13:38:01Z",
+  "collected_at": "2026-12-31T15:52:00Z",
+  "analyzed_at": "2026-12-31T15:52:34Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "Article URL: https://vinithavn.substack.com/p/temperature-and-beyond-controlling Comments URL: https://news.ycombinator.com/item?id=51132547 Points: 3 # Comments: 0",
+    "pub_date_raw": "Thu, 31 Dec 2026 13:38:01 +0000"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20261231-003",
+  "title": "Ask HN: Have you ever tried running an LLM backwards?",
+  "source": "hacker_news",
+  "source_url": "https://news.ycombinator.com/item?id=51132714",
+  "summary": "这是一条 Hacker News 上的 Ask HN 讨论帖，提问者询问是否有人尝试过“反向运行 LLM”，即从输出端逆向执行语言模型。该话题涉及模型可逆性、逆向推理与生成过程的可解释性，属于对 LLM 内部机制的非主流探索，讨论热度很低（2 分、2 条评论），技术价值有限但概念有趣。",
+  "key_points": [
+    "帖子核心问题是能否将 LLM 的生成过程反向运行，即从输出反推输入或中间状态。",
+    "该问题触及模型可逆性、逆向推理与可解释性等基础性议题。",
+    "帖子热度极低，仅 2 分和 2 条评论，缺乏实质性技术讨论内容。",
+    "属于概念性提问，未提供具体实现、实验或结果。"
+  ],
+  "tags": [
+    "llm",
+    "reverse-inference",
+    "interpretability",
+    "hacker-news",
+    "discussion"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2026-12-31T13:52:08Z",
+  "collected_at": "2026-12-31T15:52:00Z",
+  "analyzed_at": "2026-12-31T15:52:31Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=LLM+OR+Agent+OR+MCP",
+    "description": "Comments URL: https://news.ycombinator.com/item?id=51132714 Points: 2 # Comments: 2",
+    "pub_date_raw": "Thu, 31 Dec 2026 13:52:08 +0000"
+  }
+}
