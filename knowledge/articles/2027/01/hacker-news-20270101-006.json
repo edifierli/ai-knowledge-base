@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20270101-006",
+  "title": "Show HN: SubsurfaceBench – 300 tests of what AI can infer before you dig",
+  "source": "hacker_news",
+  "source_url": "https://github.com/badgerbees/SubsurfaceBench",
+  "summary": "SubsurfaceBench 是一个在 Hacker News 上发布的基准测试项目，包含 300 个测试用例，用于评估 AI 在“挖掘之前”能从地下或地下结构相关线索中推断出什么。它关注的是 AI 在信息不完整、需要先验推理的场景下的表现，对地质、考古、工程探测等领域的 AI 应用具有参考价值。该项目目前热度很低，仅 1 分且无评论，属于早期或小众项目。",
+  "key_points": [
+    "项目提供 300 个测试用例，聚焦 AI 在挖掘前对地下信息的推断能力。",
+    "测试场景涉及信息不完整条件下的推理，可能适用于地质、考古或工程探测等应用。",
+    "以 GitHub 开源仓库形式发布，便于复现和扩展基准测试。",
+    "Hacker News 上仅获得 1 分且无评论，社区关注度极低。",
+    "作为领域专用基准，其价值取决于测试设计质量与数据真实性。"
+  ],
+  "tags": [
+    "benchmark",
+    "reasoning",
+    "geoscience",
+    "ai-evaluation",
+    "open-source"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2027-01-01T15:38:53Z",
+  "collected_at": "2027-01-01T16:12:12Z",
+  "analyzed_at": "2027-01-01T16:12:32Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://github.com/badgerbees/SubsurfaceBench Comments URL: https://news.ycombinator.com/item?id=51147862 Points: 1 # Comments: 0",
+    "pub_date_raw": "Fri, 01 Jan 2027 15:38:53 +0000"
+  }
+}

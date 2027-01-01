@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20270101-005",
+  "title": "The frustrations of Show HN in the AI age",
+  "source": "hacker_news",
+  "source_url": "https://timjansen.id/p/feed/post/21",
+  "summary": "这是一篇 Hacker News 讨论帖，作者吐槽在 AI 时代向 Show HN 提交作品时遇到的挫败感，涉及 AI 生成内容泛滥、注意力竞争加剧以及社区反馈质量下降等问题。该话题反映了 AI 时代技术社区内容分发与发现机制面临的现实挑战，对开发者推广产品和社区运营者都有参考价值。",
+  "key_points": [
+    "作者指出 AI 时代 Show HN 的曝光与反馈体验明显变差",
+    "AI 生成内容激增导致优质项目更难获得关注",
+    "社区对真实性与原创性的判断成本上升",
+    "HN 讨论区对该现象存在共鸣，但评论数较少（8 条）"
+  ],
+  "tags": [
+    "show-hn",
+    "ai-content",
+    "community",
+    "hacker-news",
+    "developer-marketing"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2027-01-01T15:42:20Z",
+  "collected_at": "2027-01-01T16:12:12Z",
+  "analyzed_at": "2027-01-01T16:12:29Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 27 # Comments: 8",
+    "pub_date_raw": "Fri, 01 Jan 2027 15:42:20 +0000"
+  }
+}

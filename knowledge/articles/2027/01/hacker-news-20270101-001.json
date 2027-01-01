@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20270101-001",
+  "title": "Show HN: Temmo helps you ship all night with the safe agent factory",
+  "source": "hacker_news",
+  "source_url": "https://github.com/bcmyguest/temmo",
+  "summary": "Temmo 是一个在 Hacker News 上以 Show HN 形式发布的 GitHub 项目，定位为“安全 agent 工厂”，宣称可帮助开发者整夜持续交付。该条目仅有 1 分且无评论，缺乏技术细节与社区验证，目前只能视为一个早期或低关注度的 agent 工具尝试。",
+  "key_points": [
+    "项目名为 Temmo，主打“safe agent factory”概念，面向持续交付场景",
+    "来源为 Hacker News Show HN，链接指向 GitHub 仓库",
+    "条目仅 1 分、0 评论，几乎没有社区讨论与验证",
+    "正文未提供架构、安全机制或使用方式等实质技术信息"
+  ],
+  "tags": [
+    "agent",
+    "ai-tooling",
+    "show-hn",
+    "github",
+    "early-stage"
+  ],
+  "score": 2,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2027-01-01T16:10:39Z",
+  "collected_at": "2027-01-01T16:12:12Z",
+  "analyzed_at": "2027-01-01T16:12:17Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://github.com/bcmyguest/temmo Comments URL: https://news.ycombinator.com/item?id=51148209 Points: 1 # Comments: 0",
+    "pub_date_raw": "Fri, 01 Jan 2027 16:10:39 +0000"
+  }
+}

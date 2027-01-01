@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20270101-003",
+  "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+  "source": "hacker_news",
+  "source_url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+  "summary": "该条目是《卫报》一篇报道的链接，称中国提出一项旨在约束失控 AI 模型的法律草案，并引发外界对中美达成 AI 安全协议的期待。由于正文仅有链接与 HN 元数据（2 分、0 评论），缺乏具体条款细节，其价值主要在于提示 AI 治理与跨国监管协调这一政策动向。",
+  "key_points": [
+    "中国提出针对失控 AI 模型的法律草案，属于 AI 安全监管层面的政策动向。",
+    "报道认为该立法可能为中美 AI 安全协议创造契机，涉及跨国治理协调。",
+    "条目仅包含文章链接与 Hacker News 元数据，无具体法律条款或技术细节。",
+    "HN 讨论热度极低（2 分、0 评论），社区关注度有限。"
+  ],
+  "tags": [
+    "ai-governance",
+    "ai-safety",
+    "regulation",
+    "china",
+    "policy"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2027-01-01T15:58:56Z",
+  "collected_at": "2027-01-01T16:12:12Z",
+  "analyzed_at": "2027-01-01T16:12:23Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact Comments URL: https://news.ycombinator.com/item?id=51148084 Points: 2 # Comments: 0",
+    "pub_date_raw": "Fri, 01 Jan 2027 15:58:56 +0000"
+  }
+}

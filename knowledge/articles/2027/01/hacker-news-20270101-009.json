@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20270101-009",
+  "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+  "source": "hacker_news",
+  "source_url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+  "summary": "这是一篇来自 MIT Press Reader 的评论文章，讨论硅谷对人工智能的狂热如何呈现出类似宗教的特征，包括对技术救赎的信仰、末日叙事和教派式话语。该文在 Hacker News 上获得 75 分和 18 条评论，引发关于 AI 炒作、技术决定论与行业文化反思的讨论。",
+  "key_points": [
+    "文章将硅谷对 AI 的痴迷类比为宗教现象，指出其包含信仰、救赎与末日叙事。",
+    "讨论涉及技术决定论和行业话语如何塑造公众对 AI 的期待与恐惧。",
+    "该条目在 Hacker News 获得 75 分和 18 条评论，属于中等热度的文化评论类讨论。",
+    "内容偏重社会文化批判而非具体技术实现，对 AI 治理与伦理讨论有参考价值。"
+  ],
+  "tags": [
+    "ai-hype",
+    "tech-culture",
+    "ai-ethics",
+    "silicon-valley",
+    "criticism"
+  ],
+  "score": 5,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2027-01-01T15:04:49Z",
+  "collected_at": "2027-01-01T16:12:12Z",
+  "analyzed_at": "2027-01-01T16:12:41Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 75 # Comments: 18",
+    "pub_date_raw": "Fri, 01 Jan 2027 15:04:49 +0000"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20270101-004",
+  "title": "AIL v2.0 – a transparency framework for labeling AI in content creation",
+  "source": "hacker_news",
+  "source_url": "https://danielmiessler.com/blog/ai-influence-level-ail",
+  "summary": "Daniel Miessler 提出 AIL v2.0（AI Influence Level），一个用于标注内容创作中 AI 参与程度的透明化分级框架。该框架试图为 AI 生成或辅助内容提供统一的影响等级标签，以应对 AI 内容泛滥带来的溯源与信任问题。其价值在于为平台、创作者和监管方提供可讨论的标准化披露思路，但目前仍属概念性提案，缺乏强制力与实证验证。",
+  "key_points": [
+    "AIL v2.0 是一个面向内容创作的 AI 影响程度分级标注框架，由 Daniel Miessler 提出。",
+    "核心目标是提升 AI 参与内容生产的透明度，帮助读者识别内容中 AI 的介入程度。",
+    "该提案回应了 AI 生成内容激增背景下的溯源、信任与信息披露需求。",
+    "目前仅为博客层面的概念性方案，尚无行业采纳、技术实现或效果验证。",
+    "HN 讨论热度极低（1 分、0 评论），实际影响力与成熟度有限。"
+  ],
+  "tags": [
+    "ai-transparency",
+    "content-labeling",
+    "ai-governance",
+    "provenance",
+    "disclosure"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2027-01-01T15:45:49Z",
+  "collected_at": "2027-01-01T16:12:12Z",
+  "analyzed_at": "2027-01-01T16:12:26Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://danielmiessler.com/blog/ai-influence-level-ail Comments URL: https://news.ycombinator.com/item?id=51147950 Points: 1 # Comments: 0",
+    "pub_date_raw": "Fri, 01 Jan 2027 15:45:49 +0000"
+  }
+}

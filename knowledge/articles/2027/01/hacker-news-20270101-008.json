@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20270101-008",
+  "title": "Quo Vadis, AI? Product Model 2027, AI Backlash? – Food for Agile Thought 576",
+  "source": "hacker_news",
+  "source_url": "https://age-of-product.com/food-agile-thought-576-quo-vadis-ai/",
+  "summary": "这是 Age of Product 的敏捷思想周刊第 576 期，主题围绕“AI 将走向何方”、2027 年产品模型以及可能出现的 AI 反弹情绪。内容属于观点综述类通讯，而非技术实现或研究论文，对关注 AI 产品战略与组织实践的人有参考价值，但技术深度有限。",
+  "key_points": [
+    "属于敏捷与产品管理领域的定期观点通讯，非技术实现类内容",
+    "讨论 AI 发展方向、2027 年产品模型预测及 AI 反弹（backlash）现象",
+    "来源为 Hacker News，但仅 1 分、0 评论，社区关注度极低",
+    "适合作为产品与组织战略层面的思考素材，缺乏可验证的技术细节"
+  ],
+  "tags": [
+    "ai-strategy",
+    "product-management",
+    "agile",
+    "industry-trends",
+    "opinion"
+  ],
+  "score": 3,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2027-01-01T15:11:15Z",
+  "collected_at": "2027-01-01T16:12:12Z",
+  "analyzed_at": "2027-01-01T16:12:38Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://age-of-product.com/food-agile-thought-576-quo-vadis-ai/ Comments URL: https://news.ycombinator.com/item?id=51147604 Points: 1 # Comments: 0",
+    "pub_date_raw": "Fri, 01 Jan 2027 15:11:15 +0000"
+  }
+}

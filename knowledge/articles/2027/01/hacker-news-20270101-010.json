@@ -1,0 +1,33 @@
+{
+  "id": "hacker-news-20270101-010",
+  "title": "Catching AI agent failures before the first line of code",
+  "source": "hacker_news",
+  "source_url": "https://arxiv.org/abs/2612.51150",
+  "summary": "该条目是 Hacker News 上对一篇 arXiv 论文的链接分享，标题为“在写第一行代码之前捕获 AI agent 失败”，指向 arXiv:2612.51150。其核心议题是在 AI 编码 agent 真正生成代码前识别潜在失败，属于 agent 可靠性、评测与前置防护方向。当前条目仅有 2 分、0 条评论，缺少摘要与讨论，因此只能确认主题相关性，无法判断论文方法与结论的具体价值。",
+  "key_points": [
+    "条目为 Hacker News 链接帖，指向 arXiv 论文 2612.51150，标题聚焦在编码前捕获 AI agent 失败。",
+    "主题涉及 AI 编码 agent 的失败预测、前置校验或可靠性防护，而非单纯的代码生成能力。",
+    "帖子热度很低（2 分、0 评论），未提供论文摘要、方法细节或实验结果。",
+    "对 agent 工程实践有潜在参考意义，但需打开原文核实其技术路线与有效性。"
+  ],
+  "tags": [
+    "ai-agents",
+    "coding-agent",
+    "reliability",
+    "evaluation",
+    "arxiv"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2027-01-01T14:55:42Z",
+  "collected_at": "2027-01-01T16:12:12Z",
+  "analyzed_at": "2027-01-01T16:12:44Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://arxiv.org/abs/2612.51150 Comments URL: https://news.ycombinator.com/item?id=51147458 Points: 2 # Comments: 0",
+    "pub_date_raw": "Fri, 01 Jan 2027 14:55:42 +0000"
+  }
+}

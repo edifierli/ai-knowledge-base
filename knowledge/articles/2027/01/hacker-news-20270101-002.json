@@ -1,0 +1,34 @@
+{
+  "id": "hacker-news-20270101-002",
+  "title": "Show HN: TokenCap – budget caps and cache for AI API costs",
+  "source": "hacker_news",
+  "source_url": "https://tokencap.omidahn.workers.dev/demo",
+  "summary": "TokenCap 是一个在 Hacker News 上展示的 AI API 成本控制工具，主打为模型调用设置预算上限并提供缓存，以减少重复请求带来的费用。它面向使用多家 AI API 的开发者，试图把成本治理与响应缓存结合起来。该条目热度很低（1 分、0 评论），信息量有限，技术价值主要取决于其实现细节与可靠性。",
+  "key_points": [
+    "提供 AI API 调用的预算上限（budget cap）机制，用于防止费用失控",
+    "内置缓存以减少重复请求的 token 消耗与延迟",
+    "以 demo 形式发布在 Cloudflare Workers 域名下，属于轻量级开源/演示项目",
+    "Hacker News 上仅 1 分且无评论，社区关注度与验证信息极少",
+    "与 LLM 成本治理、网关限流类工具方向相关，但缺少实现与基准细节"
+  ],
+  "tags": [
+    "llm",
+    "cost-control",
+    "caching",
+    "api-gateway",
+    "cloudflare-workers"
+  ],
+  "score": 4,
+  "status": "draft",
+  "language": "en",
+  "published_at": "2027-01-01T16:02:55Z",
+  "collected_at": "2027-01-01T16:12:12Z",
+  "analyzed_at": "2027-01-01T16:12:20Z",
+  "model": "deepseek-flash",
+  "distribution": {},
+  "metadata": {
+    "feed_url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Agent",
+    "description": "Article URL: https://tokencap.omidahn.workers.dev/demo Comments URL: https://news.ycombinator.com/item?id=51148127 Points: 1 # Comments: 0",
+    "pub_date_raw": "Fri, 01 Jan 2027 16:02:55 +0000"
+  }
+}
